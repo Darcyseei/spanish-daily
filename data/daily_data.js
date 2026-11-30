@@ -3,11 +3,11 @@ const DAILY_STORIES = [
   {
     "id": "story_1",
     "tag": "八卦 / 名人",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "title": {
-      "es": "Tu horóscopo diario: domingo 29 de noviembre de 2026",
-      "en": "Your daily horoscope: Sunday, November 29, 2026",
-      "cn": "01. 您的每日星座运势：2026 年 11 月 29 日星期日"
+      "es": "Tu horóscopo diario: lunes 30 de noviembre de 2026",
+      "en": "Your daily horoscope: Monday, November 30, 2026",
+      "cn": "01. 您的每日星座运势：2026 年 11 月 30 日星期一"
     },
     "intro": "在 20minutos.es 中查看昨天、今天和明天的星座运势",
     "sentences": [
@@ -20,9 +20,9 @@ const DAILY_STORIES = [
       },
       {
         "id": 2,
-        "es": "Tu horóscopo diario: domingo 29 de noviembre de 2026",
-        "en": "Your daily horoscope: Sunday, November 29, 2026",
-        "cn": "您的每日星座运势：2026 年 11 月 29 日星期日",
+        "es": "Tu horóscopo diario: lunes 30 de noviembre de 2026",
+        "en": "Your daily horoscope: Monday, November 30, 2026",
+        "cn": "您的每日星座运势：2026 年 11 月 30 日星期一",
         "audio": "./assets/audios/story_1_s2.mp3"
       }
     ],
@@ -40,7 +40,7 @@ const DAILY_STORIES = [
         "pos": "voc.",
         "cn": "日记",
         "en": "diary",
-        "example": "Tu horóscopo diario: domingo 29 de noviembre de 2026",
+        "example": "Tu horóscopo diario: lunes 30 de noviembre de 2026",
         "audio": "./assets/audios/vocab_story_1_2.mp3"
       }
     ],
@@ -64,60 +64,60 @@ const DAILY_STORIES = [
   {
     "id": "story_2",
     "tag": "八卦 / 名人",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "title": {
-      "es": "Muere Georges Pierre Santa-Maria, impulsor de Aqualandia, Mundomar y Terra Mítica",
-      "en": "Georges Pierre Santa-Maria, promoter of Aqualandia, Mundomar and Terra Mítica, dies",
-      "cn": "02. Aqualandia、Mundomar 和 Terra Mítica 的发起人 Georges Pierre Santa-Maria 去世"
+      "es": "Cayetano Rivera ofrece su coche para ir a votar: \"Prohibido hablar de Pedro Sánchez\"",
+      "en": "Cayetano Rivera offers his car to go vote: \"It is forbidden to talk about Pedro Sánchez\"",
+      "cn": "02. 卡亚塔诺·里维拉（Cayetano Rivera）提供他的汽车去投票：“禁止谈论佩德罗·桑切斯”"
     },
-    "intro": "这位去世享年 93 岁的商人是贝尼多姆旅游业发展的关键人物，他推动了贝尼多姆的项目",
+    "intro": "这位右撇子提供了两个从塞维利亚到马德里的免费座位，尽管有一个特殊的条件：“禁止",
     "sentences": [
       {
         "id": 1,
-        "es": "El empresario, fallecido a los 93 años, fue una figura clave del desarrollo turístico de Benidorm, donde impulsó proyectos de ocio y hoteleros durante más de cuatro décadas.",
-        "en": "The businessman, who died at the age of 93, was a key figure in the tourism development of Benidorm, where he promoted leisure and hotel projects for more than four decades.",
-        "cn": "这位去世享年93岁的商人是贝尼多姆旅游业发展的关键人物，四十多年来他一直在贝尼多姆推动休闲和酒店项目。",
+        "es": "El diestro ha ofrecido dos plazas gratuitas para viajar de Sevilla a Madrid, aunque con una peculiar condición: \"Prohibido hablar de política\".",
+        "en": "The right-hander has offered two free seats to travel from Seville to Madrid, although with a peculiar condition: \"Talking about politics is prohibited.\"",
+        "cn": "这位右撇子提供了两个从塞维利亚到马德里的免费座位，尽管有一个特殊的条件：“禁止谈论政治”。",
         "audio": "./assets/audios/story_2_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Muere Georges Pierre Santa-Maria, impulsor de Aqualandia, Mundomar y Terra Mítica",
-        "en": "Georges Pierre Santa-Maria, promoter of Aqualandia, Mundomar and Terra Mítica, dies",
-        "cn": "Aqualandia、Mundomar 和 Terra Mítica 的发起人 Georges Pierre Santa-Maria 去世",
+        "es": "Cayetano Rivera ofrece su coche para ir a votar: \"Prohibido hablar de Pedro Sánchez\"",
+        "en": "Cayetano Rivera offers his car to go vote: \"It is forbidden to talk about Pedro Sánchez\"",
+        "cn": "卡亚塔诺·里维拉（Cayetano Rivera）提供他的汽车去投票：“禁止谈论佩德罗·桑切斯”",
         "audio": "./assets/audios/story_2_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "muere",
+        "word": "cayetano",
         "pos": "voc.",
-        "cn": "死",
-        "en": "die",
-        "example": "El empresario, fallecido a los 93 años, fue una figura clave del desarrollo turístico de Benidorm, donde impulsó proyectos de ocio y hoteleros durante más de cuatro décadas.",
+        "cn": "卡耶坦",
+        "en": "cayetan",
+        "example": "El diestro ha ofrecido dos plazas gratuitas para viajar de Sevilla a Madrid, aunque con una peculiar condición: \"Prohibido hablar de política\".",
         "audio": "./assets/audios/vocab_story_2_1.mp3"
       },
       {
-        "word": "georges",
+        "word": "rivera",
         "pos": "voc.",
-        "cn": "乔治",
-        "en": "George",
-        "example": "Muere Georges Pierre Santa-Maria, impulsor de Aqualandia, Mundomar y Terra Mítica",
+        "cn": "里维拉",
+        "en": "rivera",
+        "example": "Cayetano Rivera ofrece su coche para ir a votar: \"Prohibido hablar de Pedro Sánchez\"",
         "audio": "./assets/audios/vocab_story_2_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「muere」在文中的表达",
-      "detail": "「muere」在本文语境下表示“死”，是地道西语新闻常用表达。"
+      "point": "核心词汇「cayetano」在文中的表达",
+      "detail": "「cayetano」在本文语境下表示“卡耶坦”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「muere」在文中的中文含义是？",
+      "question": "西语单词「cayetano」在文中的中文含义是？",
       "options": [
-        "A. 死",
+        "A. 卡耶坦",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「muere」在此处意为：死。"
+      "explanation": "「cayetano」在此处意为：卡耶坦。"
     },
     "audio_full_normal": "./assets/audios/story_2_normal.mp3",
     "audio_full_slow": "./assets/audios/story_2_slow.mp3"
@@ -125,60 +125,60 @@ const DAILY_STORIES = [
   {
     "id": "story_3",
     "tag": "八卦 / 名人",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "title": {
-      "es": "La hija mayor de Bruce Willis comparte una foto con su padre después de que su hermana borrara otra por ser demasiado \"íntima\"",
-      "en": "Bruce Willis' eldest daughter shares photo with her father after her sister deleted another for being too 'intimate'",
-      "cn": "03. 布鲁斯·威利斯的大女儿与父亲分享了一张照片，此前她的姐姐因过于“亲密”而删除了另一张照片"
+      "es": "Selena vuelve a estallar contra Sonia Madoc: \"Falta de respeto y de consideración\"",
+      "en": "Selena explodes again against Sonia Madoc: \"Lack of respect and consideration\"",
+      "cn": "03. 赛琳娜再次怒斥索尼娅·马多克：“缺乏尊重和体贴”"
     },
-    "intro": "鲁默·威利斯 (Rumer Willis) 在他的 Instagram 帐户上发布了这张照片，并附上了一条信息：“感激不尽。”",
+    "intro": "“我对这些方式感到惊讶，”赛琳娜谈到团体的解散时说道。",
     "sentences": [
       {
         "id": 1,
-        "es": "Rumer Willis acompaña la foto, publicada en su cuenta de Instagram, con un mensaje: \"Agradecida\".",
-        "en": "Rumer Willis accompanies the photo, published on his Instagram account, with a message: \"Grateful.\"",
-        "cn": "鲁默·威利斯 (Rumer Willis) 在他的 Instagram 帐户上发布了这张照片，并附上了一条信息：“感激不尽。”",
+        "es": "\"Me sorprendieron las formas\", dice Selena sobre la ruptura como grupo.",
+        "en": "\"I was surprised by the ways,\" says Selena about the breakup as a group.",
+        "cn": "“我对这些方式感到惊讶，”赛琳娜谈到团体的解散时说道。",
         "audio": "./assets/audios/story_3_s1.mp3"
       },
       {
         "id": 2,
-        "es": "La hija mayor de Bruce Willis comparte una foto con su padre después de que su hermana borrara otra por ser demasiado \"íntima\"",
-        "en": "Bruce Willis' eldest daughter shares photo with her father after her sister deleted another for being too 'intimate'",
-        "cn": "布鲁斯·威利斯的大女儿与父亲分享了一张照片，此前她的姐姐因过于“亲密”而删除了另一张照片",
+        "es": "Selena vuelve a estallar contra Sonia Madoc: \"Falta de respeto y de consideración\"",
+        "en": "Selena explodes again against Sonia Madoc: \"Lack of respect and consideration\"",
+        "cn": "赛琳娜再次怒斥索尼娅·马多克：“缺乏尊重和体贴”",
         "audio": "./assets/audios/story_3_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "mayor",
+        "word": "selena",
         "pos": "voc.",
-        "cn": "老年",
-        "en": "elderly",
-        "example": "Rumer Willis acompaña la foto, publicada en su cuenta de Instagram, con un mensaje: \"Agradecida\".",
+        "cn": "赛琳娜",
+        "en": "selena",
+        "example": "\"Me sorprendieron las formas\", dice Selena sobre la ruptura como grupo.",
         "audio": "./assets/audios/vocab_story_3_1.mp3"
       },
       {
-        "word": "bruce",
+        "word": "vuelve",
         "pos": "voc.",
-        "cn": "布鲁斯",
-        "en": "Bruce",
-        "example": "La hija mayor de Bruce Willis comparte una foto con su padre después de que su hermana borrara otra por ser demasiado \"íntima\"",
+        "cn": "回来了",
+        "en": "comes back",
+        "example": "Selena vuelve a estallar contra Sonia Madoc: \"Falta de respeto y de consideración\"",
         "audio": "./assets/audios/vocab_story_3_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「mayor」在文中的表达",
-      "detail": "「mayor」在本文语境下表示“老年”，是地道西语新闻常用表达。"
+      "point": "核心词汇「selena」在文中的表达",
+      "detail": "「selena」在本文语境下表示“赛琳娜”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「mayor」在文中的中文含义是？",
+      "question": "西语单词「selena」在文中的中文含义是？",
       "options": [
-        "A. 老年",
+        "A. 赛琳娜",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「mayor」在此处意为：老年。"
+      "explanation": "「selena」在此处意为：赛琳娜。"
     },
     "audio_full_normal": "./assets/audios/story_3_normal.mp3",
     "audio_full_slow": "./assets/audios/story_3_slow.mp3"
@@ -186,60 +186,60 @@ const DAILY_STORIES = [
   {
     "id": "story_4",
     "tag": "体育 / 赛事",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "title": {
-      "es": "Carlos Alcaraz y Rafa Jódar sellan el pase a la final de la Copa Davis y España buscará la revancha ante Italia",
-      "en": "Carlos Alcaraz and Rafa Jódar seal the pass to the Davis Cup final and Spain will seek revenge against Italy",
-      "cn": "04. 卡洛斯·阿尔卡拉斯和拉法·霍达尔锁定戴维斯杯决赛资格，西班牙将向意大利复仇"
+      "es": "Marc Márquez se despide de MotoGP con un segundo puesto en un GP de Valencia",
+      "en": "Marc Márquez says goodbye to MotoGP with a second place in a Valencia GP",
+      "cn": "04. 马克·马尔克斯 (Marc Márquez) 在瓦伦西亚大奖赛中获得第二名，告别 MotoGP"
     },
-    "intro": "阿尔卡拉斯和霍达尔的胜利让西班牙队进入戴维斯杯决赛。",
+    "intro": "劳尔·费尔南德斯 (Raúl Fernández) 取得胜利，佩德罗·阿科斯塔 (Pedro Acosta) 登上领奖台，阿普里利亚 (Aprilia) 追平曼城 (Mun)",
     "sentences": [
       {
         "id": 1,
-        "es": "Los triunfos de Alcaraz y Jódar dan el pase a la final de la Davis a España.",
-        "en": "The triumphs of Alcaraz and Jódar give Spain a pass to the Davis Cup final.",
-        "cn": "阿尔卡拉斯和霍达尔的胜利让西班牙队进入戴维斯杯决赛。",
+        "es": "Raúl Fernández se ha alzado con la victoria, mientras que Pedro Acosta ha completado el podio, con Aprilia atando el Mundial de Constructores.",
+        "en": "Raúl Fernández took victory, while Pedro Acosta completed the podium, with Aprilia tying up the Constructors' World Championship.",
+        "cn": "劳尔·费尔南德斯 (Raúl Fernández) 取得胜利，佩德罗·阿科斯塔 (Pedro Acosta) 登上领奖台，而阿普利亚 (Aprilia) 则获得了车队世界冠军。",
         "audio": "./assets/audios/story_4_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Carlos Alcaraz y Rafa Jódar sellan el pase a la final de la Copa Davis y España buscará la revancha ante Italia",
-        "en": "Carlos Alcaraz and Rafa Jódar seal the pass to the Davis Cup final and Spain will seek revenge against Italy",
-        "cn": "卡洛斯·阿尔卡拉斯和拉法·霍达尔锁定戴维斯杯决赛资格，西班牙将向意大利复仇",
+        "es": "Marc Márquez se despide de MotoGP con un segundo puesto en un GP de Valencia",
+        "en": "Marc Márquez says goodbye to MotoGP with a second place in a Valencia GP",
+        "cn": "马克·马尔克斯 (Marc Márquez) 在瓦伦西亚大奖赛中获得第二名，告别 MotoGP",
         "audio": "./assets/audios/story_4_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "carlos",
+        "word": "márquez",
         "pos": "voc.",
-        "cn": "卡洛斯",
-        "en": "Carlos",
-        "example": "Los triunfos de Alcaraz y Jódar dan el pase a la final de la Davis a España.",
+        "cn": "马尔克斯",
+        "en": "marquez",
+        "example": "Raúl Fernández se ha alzado con la victoria, mientras que Pedro Acosta ha completado el podio, con Aprilia atando el Mundial de Constructores.",
         "audio": "./assets/audios/vocab_story_4_1.mp3"
       },
       {
-        "word": "alcaraz",
+        "word": "despide",
         "pos": "voc.",
-        "cn": "阿尔卡拉斯",
-        "en": "alcaraz",
-        "example": "Carlos Alcaraz y Rafa Jódar sellan el pase a la final de la Copa Davis y España buscará la revancha ante Italia",
+        "cn": "告别",
+        "en": "say goodbye",
+        "example": "Marc Márquez se despide de MotoGP con un segundo puesto en un GP de Valencia",
         "audio": "./assets/audios/vocab_story_4_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「carlos」在文中的表达",
-      "detail": "「carlos」在本文语境下表示“卡洛斯”，是地道西语新闻常用表达。"
+      "point": "核心词汇「márquez」在文中的表达",
+      "detail": "「márquez」在本文语境下表示“马尔克斯”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「carlos」在文中的中文含义是？",
+      "question": "西语单词「márquez」在文中的中文含义是？",
       "options": [
-        "A. 卡洛斯",
+        "A. 马尔克斯",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「carlos」在此处意为：卡洛斯。"
+      "explanation": "「márquez」在此处意为：马尔克斯。"
     },
     "audio_full_normal": "./assets/audios/story_4_normal.mp3",
     "audio_full_slow": "./assets/audios/story_4_slow.mp3"
@@ -247,60 +247,60 @@ const DAILY_STORIES = [
   {
     "id": "story_5",
     "tag": "体育 / 赛事",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "title": {
-      "es": "Real Madrid - Alavés de LaLiga, en directo: última hora, goles y resultado de la jornada 14",
-      "en": "Real Madrid - Alavés from LaLiga, live: last minute, goals and result of matchday 14",
-      "cn": "05. 皇家马德里 - 来自西甲的阿拉维斯，直播：第 14 场比赛最后一分钟、进球和结果"
+      "es": "España no puede con Italia y dice adiós al sueño de la séptima Ensaladera",
+      "en": "Spain cannot handle Italy and says goodbye to the dream of the seventh Salad Bowl",
+      "cn": "05. 西班牙无法对付意大利，告别了第七个沙拉碗的梦想"
     },
-    "intro": "桑切斯·弗洛雷斯的球队以 1-2 击败了白人俱乐部。",
+    "intro": "这对西班牙组合未能战胜意大利队，并在一年内继续保持在冠军的边缘。",
     "sentences": [
       {
         "id": 1,
-        "es": "El combinado de Sánchez Flores venció al club blanco por 1-2.",
-        "en": "Sánchez Flores' team beat the white club 1-2.",
-        "cn": "桑切斯·弗洛雷斯的球队以 1-2 击败了白人俱乐部。",
+        "es": "La pareja española no pudo superar al combinado italiano y se quedan a las puertas del título otro año más.",
+        "en": "The Spanish couple could not overcome the Italian team and remain on the verge of the title for another year.",
+        "cn": "这对西班牙组合未能战胜意大利队，并在一年内继续保持在冠军的边缘。",
         "audio": "./assets/audios/story_5_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Real Madrid - Alavés de LaLiga, en directo: última hora, goles y resultado de la jornada 14",
-        "en": "Real Madrid - Alavés from LaLiga, live: last minute, goals and result of matchday 14",
-        "cn": "皇家马德里 - 来自西甲的阿拉维斯，直播：第 14 场比赛最后一分钟、进球和结果",
+        "es": "España no puede con Italia y dice adiós al sueño de la séptima Ensaladera",
+        "en": "Spain cannot handle Italy and says goodbye to the dream of the seventh Salad Bowl",
+        "cn": "西班牙无法对付意大利，告别了第七个沙拉碗的梦想",
         "audio": "./assets/audios/story_5_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "madrid",
+        "word": "españa",
         "pos": "voc.",
-        "cn": "马德里",
-        "en": "Madrid",
-        "example": "El combinado de Sánchez Flores venció al club blanco por 1-2.",
+        "cn": "西班牙",
+        "en": "Spain",
+        "example": "La pareja española no pudo superar al combinado italiano y se quedan a las puertas del título otro año más.",
         "audio": "./assets/audios/vocab_story_5_1.mp3"
       },
       {
-        "word": "alavés",
+        "word": "puede",
         "pos": "voc.",
-        "cn": "阿拉维斯",
-        "en": "Alaves",
-        "example": "Real Madrid - Alavés de LaLiga, en directo: última hora, goles y resultado de la jornada 14",
+        "cn": "能",
+        "en": "can",
+        "example": "España no puede con Italia y dice adiós al sueño de la séptima Ensaladera",
         "audio": "./assets/audios/vocab_story_5_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「madrid」在文中的表达",
-      "detail": "「madrid」在本文语境下表示“马德里”，是地道西语新闻常用表达。"
+      "point": "核心词汇「españa」在文中的表达",
+      "detail": "「españa」在本文语境下表示“西班牙”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「madrid」在文中的中文含义是？",
+      "question": "西语单词「españa」在文中的中文含义是？",
       "options": [
-        "A. 马德里",
+        "A. 西班牙",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「madrid」在此处意为：马德里。"
+      "explanation": "「españa」在此处意为：西班牙。"
     },
     "audio_full_normal": "./assets/audios/story_5_normal.mp3",
     "audio_full_slow": "./assets/audios/story_5_slow.mp3"
@@ -308,7 +308,7 @@ const DAILY_STORIES = [
   {
     "id": "story_6",
     "tag": "体育 / 赛事",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "title": {
       "es": "Horario y dónde ver por TV y online la última carrera en MotoGP de Marc Márquez en el GP Valencia",
       "en": "Schedule and where to watch Marc Márquez's last MotoGP race at the Valencia GP on TV and online",
@@ -369,60 +369,60 @@ const DAILY_STORIES = [
   {
     "id": "story_7",
     "tag": "文化 / 艺术",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "title": {
-      "es": "Tremendismo español desde el siglo XXI",
-      "en": "Spanish tremendousism from the 21st century",
-      "cn": "07. 21世纪的西班牙巨大主义"
+      "es": "Estopa llena el Roig Arena de Valencia para poner el broche de oro a las celebraciones musicales del 125 aniversario de Iberdrola",
+      "en": "Estopa fills the Roig Arena in Valencia to put the finishing touch to the musical celebrations of Iberdrola's 125th anniversary",
+      "cn": "07. Estopa 填满巴伦西亚的 Roig Arena，为 Iberdrola 125 周年的音乐庆典画上最后的一笔"
     },
-    "intro": "我们的每日面包作者 Domingo Alberto Martínez（PRAMES，2026）",
+    "intro": "通过购买门票，您为社会项目做出了贡献，例如抗击癌症和饥饿或帮助",
     "sentences": [
       {
         "id": 1,
-        "es": "El pan nuestro de cada día autor de Domingo Alberto Martínez (PRAMES, 2026).",
-        "en": "Our daily bread author of Domingo Alberto Martínez (PRAMES, 2026).",
-        "cn": "我们的每日面包作者 Domingo Alberto Martínez（PRAMES，2026）。",
+        "es": "Con la compra de las entradas se contribuyó a proyectos sociales como la lucha contra el cáncer y el hambre o la ayuda a familias afectadas por la dana.",
+        "en": "With the purchase of tickets, we contributed to social projects such as the fight against cancer and hunger or helping families affected by dana.",
+        "cn": "通过购买门票，我们为抗击癌症和饥饿或帮助受布施影响的家庭等社会项目做出了贡献。",
         "audio": "./assets/audios/story_7_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Tremendismo español desde el siglo XXI",
-        "en": "Spanish tremendousism from the 21st century",
-        "cn": "21世纪的西班牙巨大主义",
+        "es": "Estopa llena el Roig Arena de Valencia para poner el broche de oro a las celebraciones musicales del 125 aniversario de Iberdrola",
+        "en": "Estopa fills the Roig Arena in Valencia to put the finishing touch to the musical celebrations of Iberdrola's 125th anniversary",
+        "cn": "Estopa 填满巴伦西亚的 Roig Arena，为 Iberdrola 125 周年的音乐庆典画上最后的一笔",
         "audio": "./assets/audios/story_7_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "tremendismo",
+        "word": "estopa",
         "pos": "voc.",
-        "cn": "巨大性",
-        "en": "tremendousness",
-        "example": "El pan nuestro de cada día autor de Domingo Alberto Martínez (PRAMES, 2026).",
+        "cn": "拖",
+        "en": "tow",
+        "example": "Con la compra de las entradas se contribuyó a proyectos sociales como la lucha contra el cáncer y el hambre o la ayuda a familias afectadas por la dana.",
         "audio": "./assets/audios/vocab_story_7_1.mp3"
       },
       {
-        "word": "español",
+        "word": "llena",
         "pos": "voc.",
-        "cn": "西班牙语",
-        "en": "Spanish",
-        "example": "Tremendismo español desde el siglo XXI",
+        "cn": "满的",
+        "en": "full",
+        "example": "Estopa llena el Roig Arena de Valencia para poner el broche de oro a las celebraciones musicales del 125 aniversario de Iberdrola",
         "audio": "./assets/audios/vocab_story_7_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「tremendismo」在文中的表达",
-      "detail": "「tremendismo」在本文语境下表示“巨大性”，是地道西语新闻常用表达。"
+      "point": "核心词汇「estopa」在文中的表达",
+      "detail": "「estopa」在本文语境下表示“拖”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「tremendismo」在文中的中文含义是？",
+      "question": "西语单词「estopa」在文中的中文含义是？",
       "options": [
-        "A. 巨大性",
+        "A. 拖",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「tremendismo」在此处意为：巨大性。"
+      "explanation": "「estopa」在此处意为：拖。"
     },
     "audio_full_normal": "./assets/audios/story_7_normal.mp3",
     "audio_full_slow": "./assets/audios/story_7_slow.mp3"
@@ -430,60 +430,60 @@ const DAILY_STORIES = [
   {
     "id": "story_8",
     "tag": "文化 / 艺术",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "title": {
-      "es": "Aitana cumple uno de sus sueños: la cantante debuta en Nueva York con su gira 'Cuarto Azul World Tour'",
-      "en": "Aitana fulfills one of her dreams: the singer debuts in New York with her 'Cuarto Azul World Tour'",
-      "cn": "08. 艾塔娜 (Aitana) 实现了她的梦想之一：这位歌手在纽约首次亮相“Cuarto Azul 世界巡演”"
+      "es": "Muere a los 85 años Mike Love, uno de los últimos miembros de los Beach Boys",
+      "en": "Mike Love, one of the last members of the Beach Boys, dies at 85",
+      "cn": "08. 海滩男孩最后一批成员之一迈克·洛夫 (Mike Love) 去世，享年 85 岁"
     },
-    "intro": "这位歌手分享了一些与她母亲在机场的照片，她的母亲将陪伴她度过这段旅程",
+    "intro": "他与他的堂兄弟布赖恩、卡尔和丹尼斯·威尔逊一起创立了该乐队，他是热门歌曲的主唱。",
     "sentences": [
       {
         "id": 1,
-        "es": "La cantante ha compartido unas imágenes en el aeropuerto junto a su madre, quien va a acompañarla durante esta travesía americana.",
-        "en": "The singer has shared some images at the airport with her mother, who will accompany her during this American journey.",
-        "cn": "这位歌手与她的母亲分享了一些在机场的照片，她的母亲将陪伴她度过这次美国之旅。",
+        "es": "Fundador del grupo junto a sus primos, los hermanos Brian, Carl y Dennis Wilson, era el vocalista principal de éxitos como 'Surfin' USA' o 'California Girls'.",
+        "en": "Founder of the group along with his cousins, brothers Brian, Carl and Dennis Wilson, he was the lead vocalist of hits like 'Surfin' USA' and 'California Girls'.",
+        "cn": "他与他的表兄弟布赖恩·威尔逊、卡尔·威尔逊和丹尼斯·威尔逊兄弟共同创立了该乐队，并担任《Surfin' USA》和《California Girls》等热门歌曲的主唱。",
         "audio": "./assets/audios/story_8_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Aitana cumple uno de sus sueños: la cantante debuta en Nueva York con su gira 'Cuarto Azul World Tour'",
-        "en": "Aitana fulfills one of her dreams: the singer debuts in New York with her 'Cuarto Azul World Tour'",
-        "cn": "艾塔娜 (Aitana) 实现了她的梦想之一：这位歌手在纽约首次亮相“Cuarto Azul 世界巡演”",
+        "es": "Muere a los 85 años Mike Love, uno de los últimos miembros de los Beach Boys",
+        "en": "Mike Love, one of the last members of the Beach Boys, dies at 85",
+        "cn": "海滩男孩最后一批成员之一迈克·洛夫 (Mike Love) 去世，享年 85 岁",
         "audio": "./assets/audios/story_8_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "aitana",
+        "word": "muere",
         "pos": "voc.",
-        "cn": "艾塔纳",
-        "en": "aitana",
-        "example": "La cantante ha compartido unas imágenes en el aeropuerto junto a su madre, quien va a acompañarla durante esta travesía americana.",
+        "cn": "死",
+        "en": "die",
+        "example": "Fundador del grupo junto a sus primos, los hermanos Brian, Carl y Dennis Wilson, era el vocalista principal de éxitos como 'Surfin' USA' o 'California Girls'.",
         "audio": "./assets/audios/vocab_story_8_1.mp3"
       },
       {
-        "word": "cumple",
+        "word": "últimos",
         "pos": "voc.",
-        "cn": "遇见",
-        "en": "meets",
-        "example": "Aitana cumple uno de sus sueños: la cantante debuta en Nueva York con su gira 'Cuarto Azul World Tour'",
+        "cn": "最后的",
+        "en": "last",
+        "example": "Muere a los 85 años Mike Love, uno de los últimos miembros de los Beach Boys",
         "audio": "./assets/audios/vocab_story_8_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「aitana」在文中的表达",
-      "detail": "「aitana」在本文语境下表示“艾塔纳”，是地道西语新闻常用表达。"
+      "point": "核心词汇「muere」在文中的表达",
+      "detail": "「muere」在本文语境下表示“死”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「aitana」在文中的中文含义是？",
+      "question": "西语单词「muere」在文中的中文含义是？",
       "options": [
-        "A. 艾塔纳",
+        "A. 死",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「aitana」在此处意为：艾塔纳。"
+      "explanation": "「muere」在此处意为：死。"
     },
     "audio_full_normal": "./assets/audios/story_8_normal.mp3",
     "audio_full_slow": "./assets/audios/story_8_slow.mp3"
@@ -491,60 +491,60 @@ const DAILY_STORIES = [
   {
     "id": "story_9",
     "tag": "生活 / 资讯",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "title": {
-      "es": "Los 'feudos' que pueden decidir este 29N: la batalla en Cataluña y Madrid... y el peso del alza de Vox en provincias pequeñas",
-      "en": "The 'fiefdoms' that can decide this 29N: the battle in Catalonia and Madrid... and the weight of the rise of Vox in small provinces",
-      "cn": "09. 决定这个 29N 的“领地”：加泰罗尼亚和马德里的战斗……以及 Vox 在小省份崛起的分量"
+      "es": "España vota cambio: PP gana y podrá gobernar con Vox",
+      "en": "Spain votes for change: PP wins and will be able to govern with Vox",
+      "cn": "09. 西班牙投票支持变革：PP获胜并将能够与Vox一起执政"
     },
-    "intro": "过去的结果和民意调查概述了一些可能决定选举的关键选区。",
+    "intro": "人民党和 Vox 拥有 186 名代表中的绝对多数席位，并将在八年后驱逐桑切斯·德拉蒙克洛亚",
     "sentences": [
       {
         "id": 1,
-        "es": "Los resultados pasados y las encuestas dibujan algunas circunscripciones clave que podrían decidir las elecciones.",
-        "en": "Past results and polls outline some key constituencies that could decide the elections.",
-        "cn": "过去的结果和民意调查概述了一些可能决定选举的关键选区。",
+        "es": "El PP y Vox suman una holgada mayoría absoluta de 186 diputados y desalojarán a Sánchez de la Moncloa después de ocho años.",
+        "en": "The PP and Vox have a comfortable absolute majority of 186 deputies and will oust Sánchez de la Moncloa after eight years.",
+        "cn": "人民党和 Vox 拥有 186 名代表中的绝对多数席位，并将在八年后罢免桑切斯·德拉蒙克洛亚。",
         "audio": "./assets/audios/story_9_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Los 'feudos' que pueden decidir este 29N: la batalla en Cataluña y Madrid... y el peso del alza de Vox en provincias pequeñas",
-        "en": "The 'fiefdoms' that can decide this 29N: the battle in Catalonia and Madrid... and the weight of the rise of Vox in small provinces",
-        "cn": "决定这个 29N 的“领地”：加泰罗尼亚和马德里的战斗……以及 Vox 在小省份崛起的分量",
+        "es": "El presidente saliente no aclara su futuro y avisa de que el PSOE no va a \"dejar pasar ni una\" desde la oposición a Feijóo y Abascal.",
+        "en": "The outgoing president does not clarify his future and warns that the PSOE is not going to \"let a single pass\" from the opposition to Feijóo and Abascal.",
+        "cn": "即将卸任的总统没有明确自己的未来，并警告说，西班牙社会工人党不会“放过任何反对派”给费乔和阿巴斯卡尔。",
         "audio": "./assets/audios/story_9_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "feudos",
+        "word": "españa",
         "pos": "voc.",
-        "cn": "封地",
-        "en": "fiefdoms",
-        "example": "Los resultados pasados y las encuestas dibujan algunas circunscripciones clave que podrían decidir las elecciones.",
+        "cn": "西班牙",
+        "en": "Spain",
+        "example": "El PP y Vox suman una holgada mayoría absoluta de 186 diputados y desalojarán a Sánchez de la Moncloa después de ocho años.",
         "audio": "./assets/audios/vocab_story_9_1.mp3"
       },
       {
-        "word": "pueden",
+        "word": "cambio",
         "pos": "voc.",
-        "cn": "他们可以",
-        "en": "they can",
-        "example": "Los 'feudos' que pueden decidir este 29N: la batalla en Cataluña y Madrid... y el peso del alza de Vox en provincias pequeñas",
+        "cn": "改变",
+        "en": "change",
+        "example": "El presidente saliente no aclara su futuro y avisa de que el PSOE no va a \"dejar pasar ni una\" desde la oposición a Feijóo y Abascal.",
         "audio": "./assets/audios/vocab_story_9_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「feudos」在文中的表达",
-      "detail": "「feudos」在本文语境下表示“封地”，是地道西语新闻常用表达。"
+      "point": "核心词汇「españa」在文中的表达",
+      "detail": "「españa」在本文语境下表示“西班牙”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「feudos」在文中的中文含义是？",
+      "question": "西语单词「españa」在文中的中文含义是？",
       "options": [
-        "A. 封地",
+        "A. 西班牙",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「feudos」在此处意为：封地。"
+      "explanation": "「españa」在此处意为：西班牙。"
     },
     "audio_full_normal": "./assets/audios/story_9_normal.mp3",
     "audio_full_slow": "./assets/audios/story_9_slow.mp3"
@@ -552,60 +552,60 @@ const DAILY_STORIES = [
   {
     "id": "story_10",
     "tag": "生活 / 资讯",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "title": {
-      "es": "Feijóo cumple su promesa a Juan Vivas y pasa el día de reflexión junto a él en Ceuta",
-      "en": "Feijóo keeps his promise to Juan Vivas and spends the day of reflection with him in Ceuta",
-      "cn": "10. Feijóo 履行了对 Juan Vivas 的承诺，并在休达与他一起度过了反思的一天"
+      "es": "Mapa del voto en España: resultados de las elecciones generales por provincias",
+      "en": "Voting map in Spain: results of the general elections by province",
+      "cn": "10. 西班牙投票地图：各省大选结果"
     },
-    "intro": "人民党候选人参观了非洲圣母朝圣地，走过了自治区市中心",
+    "intro": "今年 29N 的大选结果绘制了西班牙地图，在以下方面几乎没有什么惊喜",
     "sentences": [
       {
         "id": 1,
-        "es": "El candidato del PP ha visitado el santuario de Nuestra Señora de África, ha paseado por el centro de la ciudad autónoma y se ha tomado un café.",
-        "en": "The PP candidate visited the sanctuary of Our Lady of Africa, walked through the center of the autonomous city and had a coffee.",
-        "cn": "人民党候选人参观了非洲圣母圣殿，步行穿过自治城市中心并喝了咖啡。",
+        "es": "Los resultados de las elecciones generales de este 29N, dibujan un mapa de España con pocas sorpresas en lo que respecta a la fuerza política dominante.",
+        "en": "The results of the general elections of this 29N draw a map of Spain with few surprises regarding the dominant political force.",
+        "cn": "今年 29 月的大选结果描绘了西班牙的版图，关于主导政治力量的情况并没有什么意外。",
         "audio": "./assets/audios/story_10_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Feijóo cumple su promesa a Juan Vivas y pasa el día de reflexión junto a él en Ceuta",
-        "en": "Feijóo keeps his promise to Juan Vivas and spends the day of reflection with him in Ceuta",
-        "cn": "Feijóo 履行了对 Juan Vivas 的承诺，并在休达与他一起度过了反思的一天",
+        "es": "Mapa del voto en España: resultados de las elecciones generales por provincias",
+        "en": "Voting map in Spain: results of the general elections by province",
+        "cn": "西班牙投票地图：各省大选结果",
         "audio": "./assets/audios/story_10_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "feijóo",
+        "word": "españa",
         "pos": "voc.",
-        "cn": "费乔",
-        "en": "feijoo",
-        "example": "El candidato del PP ha visitado el santuario de Nuestra Señora de África, ha paseado por el centro de la ciudad autónoma y se ha tomado un café.",
+        "cn": "西班牙",
+        "en": "Spain",
+        "example": "Los resultados de las elecciones generales de este 29N, dibujan un mapa de España con pocas sorpresas en lo que respecta a la fuerza política dominante.",
         "audio": "./assets/audios/vocab_story_10_1.mp3"
       },
       {
-        "word": "cumple",
+        "word": "resultados",
         "pos": "voc.",
-        "cn": "遇见",
-        "en": "meets",
-        "example": "Feijóo cumple su promesa a Juan Vivas y pasa el día de reflexión junto a él en Ceuta",
+        "cn": "结果",
+        "en": "results",
+        "example": "Mapa del voto en España: resultados de las elecciones generales por provincias",
         "audio": "./assets/audios/vocab_story_10_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「feijóo」在文中的表达",
-      "detail": "「feijóo」在本文语境下表示“费乔”，是地道西语新闻常用表达。"
+      "point": "核心词汇「españa」在文中的表达",
+      "detail": "「españa」在本文语境下表示“西班牙”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「feijóo」在文中的中文含义是？",
+      "question": "西语单词「españa」在文中的中文含义是？",
       "options": [
-        "A. 费乔",
+        "A. 西班牙",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「feijóo」在此处意为：费乔。"
+      "explanation": "「españa」在此处意为：西班牙。"
     },
     "audio_full_normal": "./assets/audios/story_10_normal.mp3",
     "audio_full_slow": "./assets/audios/story_10_slow.mp3"
