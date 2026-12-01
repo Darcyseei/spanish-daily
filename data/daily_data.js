@@ -3,60 +3,60 @@ const DAILY_STORIES = [
   {
     "id": "story_1",
     "tag": "八卦 / 名人",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "title": {
-      "es": "Tu horóscopo diario: lunes 30 de noviembre de 2026",
-      "en": "Your daily horoscope: Monday, November 30, 2026",
-      "cn": "01. 您的每日星座运势：2026 年 11 月 30 日星期一"
+      "es": "Pocholo explica sus imágenes enseñando sus bolsos en plena calle: \"Me dijeron que eran bonitos y yo me fui al coche\"",
+      "en": "Pocholo explains his images showing his bags in the street: \"They told me they were pretty and I went to the car\"",
+      "cn": "01. Pocholo 解释了他在街上展示他的包的照片：“他们告诉我这些包很漂亮，然后我就上了车”"
     },
-    "intro": "在 20minutos.es 中查看昨天、今天和明天的星座运势",
+    "intro": "据这位贵族说，他把袋子拿给朋友，以便他可以选择他想送的礼物，然后他就把剩下的拿走了，",
     "sentences": [
       {
         "id": 1,
-        "es": "Consultar el horóscopo de ayer, hoy y mañana en 20minutos.",
-        "en": "Consult the horoscope for yesterday, today and tomorrow in 20 minutes.",
-        "cn": "20 分钟内查看昨天、今天和明天的星座运势。",
+        "es": "Según el aristócrata, tras llevarle bolsos a un amigo para que eligiera los que quería para regalar, se llevó el resto y unas mujeres que estaban en la terraza le pidieron verlos.",
+        "en": "According to the aristocrat, after taking bags to a friend so that he could choose the ones he wanted to give as a gift, he took the rest and some women who were on the terrace asked him to see them.",
+        "cn": "据这位贵族说，他把袋子拿给朋友，以便他可以选择他想送的礼物，然后他就把剩下的拿走了，露台上的一些妇女要求他看看这些袋子。",
         "audio": "./assets/audios/story_1_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Tu horóscopo diario: lunes 30 de noviembre de 2026",
-        "en": "Your daily horoscope: Monday, November 30, 2026",
-        "cn": "您的每日星座运势：2026 年 11 月 30 日星期一",
+        "es": "Pocholo explica sus imágenes enseñando sus bolsos en plena calle: \"Me dijeron que eran bonitos y yo me fui al coche\"",
+        "en": "Pocholo explains his images showing his bags in the street: \"They told me they were pretty and I went to the car\"",
+        "cn": "Pocholo 解释了他在街上展示他的包的照片：“他们告诉我这些包很漂亮，然后我就上了车”",
         "audio": "./assets/audios/story_1_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "horóscopo",
+        "word": "pocholo",
         "pos": "voc.",
-        "cn": "星座运势",
-        "en": "horoscope",
-        "example": "Consultar el horóscopo de ayer, hoy y mañana en 20minutos.",
+        "cn": "波乔洛",
+        "en": "pocholo",
+        "example": "Según el aristócrata, tras llevarle bolsos a un amigo para que eligiera los que quería para regalar, se llevó el resto y unas mujeres que estaban en la terraza le pidieron verlos.",
         "audio": "./assets/audios/vocab_story_1_1.mp3"
       },
       {
-        "word": "diario",
+        "word": "explica",
         "pos": "voc.",
-        "cn": "日记",
-        "en": "diary",
-        "example": "Tu horóscopo diario: lunes 30 de noviembre de 2026",
+        "cn": "解释",
+        "en": "explains",
+        "example": "Pocholo explica sus imágenes enseñando sus bolsos en plena calle: \"Me dijeron que eran bonitos y yo me fui al coche\"",
         "audio": "./assets/audios/vocab_story_1_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「horóscopo」在文中的表达",
-      "detail": "「horóscopo」在本文语境下表示“星座运势”，是地道西语新闻常用表达。"
+      "point": "核心词汇「pocholo」在文中的表达",
+      "detail": "「pocholo」在本文语境下表示“波乔洛”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「horóscopo」在文中的中文含义是？",
+      "question": "西语单词「pocholo」在文中的中文含义是？",
       "options": [
-        "A. 星座运势",
+        "A. 波乔洛",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「horóscopo」在此处意为：星座运势。"
+      "explanation": "「pocholo」在此处意为：波乔洛。"
     },
     "audio_full_normal": "./assets/audios/story_1_normal.mp3",
     "audio_full_slow": "./assets/audios/story_1_slow.mp3"
@@ -64,60 +64,60 @@ const DAILY_STORIES = [
   {
     "id": "story_2",
     "tag": "八卦 / 名人",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "title": {
-      "es": "Cayetano Rivera ofrece su coche para ir a votar: \"Prohibido hablar de Pedro Sánchez\"",
-      "en": "Cayetano Rivera offers his car to go vote: \"It is forbidden to talk about Pedro Sánchez\"",
-      "cn": "02. 卡亚塔诺·里维拉（Cayetano Rivera）提供他的汽车去投票：“禁止谈论佩德罗·桑切斯”"
+      "es": "La emoción de Patricia Pérez a los progresos de su marido, Lluís Canut, tres años después de perder la visión: \"Ya sabe...\"",
+      "en": "Patricia Pérez's emotion at the progress of her husband, Lluís Canut, three years after losing her vision: \"You know...\"",
+      "cn": "02. 帕特里夏·佩雷斯 (Patricia Pérez) 在失去视力三年后，对丈夫路易斯·卡努特 (Lluís Canut) 的进步感慨万千：“你知道……”"
     },
-    "intro": "这位右撇子提供了两个从塞维利亚到马德里的免费座位，尽管有一个特殊的条件：“禁止",
+    "intro": "三年前，这位记者被诊断出患有隐球菌性脑膜炎，导致他丧失了 95% 的视力。",
     "sentences": [
       {
         "id": 1,
-        "es": "El diestro ha ofrecido dos plazas gratuitas para viajar de Sevilla a Madrid, aunque con una peculiar condición: \"Prohibido hablar de política\".",
-        "en": "The right-hander has offered two free seats to travel from Seville to Madrid, although with a peculiar condition: \"Talking about politics is prohibited.\"",
-        "cn": "这位右撇子提供了两个从塞维利亚到马德里的免费座位，尽管有一个特殊的条件：“禁止谈论政治”。",
+        "es": "Hace tres años al periodista le diagnosticaron una meningitis criptocócica que le provocó una pérdida del 95% de la visión.",
+        "en": "Three years ago the journalist was diagnosed with cryptococcal meningitis that caused him to lose 95% of his vision.",
+        "cn": "三年前，这位记者被诊断出患有隐球菌性脑膜炎，导致他丧失了 95% 的视力。",
         "audio": "./assets/audios/story_2_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Cayetano Rivera ofrece su coche para ir a votar: \"Prohibido hablar de Pedro Sánchez\"",
-        "en": "Cayetano Rivera offers his car to go vote: \"It is forbidden to talk about Pedro Sánchez\"",
-        "cn": "卡亚塔诺·里维拉（Cayetano Rivera）提供他的汽车去投票：“禁止谈论佩德罗·桑切斯”",
+        "es": "La emoción de Patricia Pérez a los progresos de su marido, Lluís Canut, tres años después de perder la visión: \"Ya sabe...\"",
+        "en": "Patricia Pérez's emotion at the progress of her husband, Lluís Canut, three years after losing her vision: \"You know...\"",
+        "cn": "帕特里夏·佩雷斯 (Patricia Pérez) 在失去视力三年后，对丈夫路易斯·卡努特 (Lluís Canut) 的进步感慨万千：“你知道……”",
         "audio": "./assets/audios/story_2_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "cayetano",
+        "word": "emoción",
         "pos": "voc.",
-        "cn": "卡耶坦",
-        "en": "cayetan",
-        "example": "El diestro ha ofrecido dos plazas gratuitas para viajar de Sevilla a Madrid, aunque con una peculiar condición: \"Prohibido hablar de política\".",
+        "cn": "情感",
+        "en": "emotion",
+        "example": "Hace tres años al periodista le diagnosticaron una meningitis criptocócica que le provocó una pérdida del 95% de la visión.",
         "audio": "./assets/audios/vocab_story_2_1.mp3"
       },
       {
-        "word": "rivera",
+        "word": "patricia",
         "pos": "voc.",
-        "cn": "里维拉",
-        "en": "rivera",
-        "example": "Cayetano Rivera ofrece su coche para ir a votar: \"Prohibido hablar de Pedro Sánchez\"",
+        "cn": "帕特里夏",
+        "en": "patricia",
+        "example": "La emoción de Patricia Pérez a los progresos de su marido, Lluís Canut, tres años después de perder la visión: \"Ya sabe...\"",
         "audio": "./assets/audios/vocab_story_2_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「cayetano」在文中的表达",
-      "detail": "「cayetano」在本文语境下表示“卡耶坦”，是地道西语新闻常用表达。"
+      "point": "核心词汇「emoción」在文中的表达",
+      "detail": "「emoción」在本文语境下表示“情感”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「cayetano」在文中的中文含义是？",
+      "question": "西语单词「emoción」在文中的中文含义是？",
       "options": [
-        "A. 卡耶坦",
+        "A. 情感",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「cayetano」在此处意为：卡耶坦。"
+      "explanation": "「emoción」在此处意为：情感。"
     },
     "audio_full_normal": "./assets/audios/story_2_normal.mp3",
     "audio_full_slow": "./assets/audios/story_2_slow.mp3"
@@ -125,60 +125,60 @@ const DAILY_STORIES = [
   {
     "id": "story_3",
     "tag": "八卦 / 名人",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "title": {
-      "es": "Selena vuelve a estallar contra Sonia Madoc: \"Falta de respeto y de consideración\"",
-      "en": "Selena explodes again against Sonia Madoc: \"Lack of respect and consideration\"",
-      "cn": "03. 赛琳娜再次怒斥索尼娅·马多克：“缺乏尊重和体贴”"
+      "es": "Mariah Carey, la 'reina' de la Navidad, en 10 fotos que quizás no has visto",
+      "en": "Mariah Carey, the 'queen' of Christmas, in 10 photos you may not have seen",
+      "cn": "03. 玛丽亚凯莉，圣诞“女王”，十张你可能没见过的照片"
     },
-    "intro": "“我对这些方式感到惊讶，”赛琳娜谈到团体的解散时说道。",
+    "intro": "被吉尼斯世界纪录誉为“最高歌鸟”的玛丽亚·凯莉的音乐再次响起，",
     "sentences": [
       {
         "id": 1,
-        "es": "\"Me sorprendieron las formas\", dice Selena sobre la ruptura como grupo.",
-        "en": "\"I was surprised by the ways,\" says Selena about the breakup as a group.",
-        "cn": "“我对这些方式感到惊讶，”赛琳娜谈到团体的解散时说道。",
+        "es": "La música de Mariah Carey, conocida como el 'ave cantora suprema' por el Libro Guinness de los récords, vuelve a sonar en todas partes gracias a su ya icónico 'All I Want for Christmas Is You'.",
+        "en": "The music of Mariah Carey, known as the 'supreme songbird' by the Guinness Book of Records, is once again playing everywhere thanks to her now iconic 'All I Want for Christmas Is You'.",
+        "cn": "被吉尼斯世界纪录誉为“最高歌鸟”的玛丽亚·凯莉（Mariah Carey）的音乐再次传遍世界各地，这要归功于她如今的标志性歌曲“All I Want for Christmas Is You”。",
         "audio": "./assets/audios/story_3_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Selena vuelve a estallar contra Sonia Madoc: \"Falta de respeto y de consideración\"",
-        "en": "Selena explodes again against Sonia Madoc: \"Lack of respect and consideration\"",
-        "cn": "赛琳娜再次怒斥索尼娅·马多克：“缺乏尊重和体贴”",
+        "es": "Repasamos algunas fotos conocidas de la 'reina de Navidad'.",
+        "en": "We review some well-known photos of the 'Christmas queen'.",
+        "cn": "我们回顾一下“圣诞女王”的一些著名照片。",
         "audio": "./assets/audios/story_3_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "selena",
+        "word": "mariah",
         "pos": "voc.",
-        "cn": "赛琳娜",
-        "en": "selena",
-        "example": "\"Me sorprendieron las formas\", dice Selena sobre la ruptura como grupo.",
+        "cn": "玛丽亚",
+        "en": "mariah",
+        "example": "La música de Mariah Carey, conocida como el 'ave cantora suprema' por el Libro Guinness de los récords, vuelve a sonar en todas partes gracias a su ya icónico 'All I Want for Christmas Is You'.",
         "audio": "./assets/audios/vocab_story_3_1.mp3"
       },
       {
-        "word": "vuelve",
+        "word": "carey",
         "pos": "voc.",
-        "cn": "回来了",
-        "en": "comes back",
-        "example": "Selena vuelve a estallar contra Sonia Madoc: \"Falta de respeto y de consideración\"",
+        "cn": "龟甲",
+        "en": "tortoiseshell",
+        "example": "Repasamos algunas fotos conocidas de la 'reina de Navidad'.",
         "audio": "./assets/audios/vocab_story_3_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「selena」在文中的表达",
-      "detail": "「selena」在本文语境下表示“赛琳娜”，是地道西语新闻常用表达。"
+      "point": "核心词汇「mariah」在文中的表达",
+      "detail": "「mariah」在本文语境下表示“玛丽亚”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「selena」在文中的中文含义是？",
+      "question": "西语单词「mariah」在文中的中文含义是？",
       "options": [
-        "A. 赛琳娜",
+        "A. 玛丽亚",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「selena」在此处意为：赛琳娜。"
+      "explanation": "「mariah」在此处意为：玛丽亚。"
     },
     "audio_full_normal": "./assets/audios/story_3_normal.mp3",
     "audio_full_slow": "./assets/audios/story_3_slow.mp3"
@@ -186,60 +186,60 @@ const DAILY_STORIES = [
   {
     "id": "story_4",
     "tag": "体育 / 赛事",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "title": {
-      "es": "Marc Márquez se despide de MotoGP con un segundo puesto en un GP de Valencia",
-      "en": "Marc Márquez says goodbye to MotoGP with a second place in a Valencia GP",
-      "cn": "04. 马克·马尔克斯 (Marc Márquez) 在瓦伦西亚大奖赛中获得第二名，告别 MotoGP"
+      "es": "El mensaje de Carlos Alcaraz tras perder la Copa Davis: \"¡Volveremos con más fuerza a representar la bandera de España!\"",
+      "en": "Carlos Alcaraz's message after losing the Davis Cup: \"We will return with more strength to represent the flag of Spain!\"",
+      "cn": "04. 卡洛斯·阿尔卡拉斯在戴维斯杯失利后的留言：“我们将带着更多的力量回来代表西班牙国旗！”"
     },
-    "intro": "劳尔·费尔南德斯 (Raúl Fernández) 取得胜利，佩德罗·阿科斯塔 (Pedro Acosta) 登上领奖台，阿普里利亚 (Aprilia) 追平曼城 (Mun)",
+    "intro": "西班牙队在决赛中失利一天后，这位埃尔帕尔马网球运动员在他的社交网络上分享了一条信息。",
     "sentences": [
       {
         "id": 1,
-        "es": "Raúl Fernández se ha alzado con la victoria, mientras que Pedro Acosta ha completado el podio, con Aprilia atando el Mundial de Constructores.",
-        "en": "Raúl Fernández took victory, while Pedro Acosta completed the podium, with Aprilia tying up the Constructors' World Championship.",
-        "cn": "劳尔·费尔南德斯 (Raúl Fernández) 取得胜利，佩德罗·阿科斯塔 (Pedro Acosta) 登上领奖台，而阿普利亚 (Aprilia) 则获得了车队世界冠军。",
+        "es": "El tenista de El Palmar compartió un mensaje en sus redes sociales un día después de la derrota de España en la final de la Copa Davis ante Italia.",
+        "en": "The El Palmar tennis player shared a message on his social networks one day after Spain's defeat in the Davis Cup final against Italy.",
+        "cn": "西班牙队在戴维斯杯决赛中输给意大利队一天后，这位埃尔帕尔马网球运动员在他的社交网络上分享了一条信息。",
         "audio": "./assets/audios/story_4_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Marc Márquez se despide de MotoGP con un segundo puesto en un GP de Valencia",
-        "en": "Marc Márquez says goodbye to MotoGP with a second place in a Valencia GP",
-        "cn": "马克·马尔克斯 (Marc Márquez) 在瓦伦西亚大奖赛中获得第二名，告别 MotoGP",
+        "es": "El mensaje de Carlos Alcaraz tras perder la Copa Davis: \"¡Volveremos con más fuerza a representar la bandera de España!\"",
+        "en": "Carlos Alcaraz's message after losing the Davis Cup: \"We will return with more strength to represent the flag of Spain!\"",
+        "cn": "卡洛斯·阿尔卡拉斯在戴维斯杯失利后的留言：“我们将带着更多的力量回来代表西班牙国旗！”",
         "audio": "./assets/audios/story_4_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "márquez",
+        "word": "mensaje",
         "pos": "voc.",
-        "cn": "马尔克斯",
-        "en": "marquez",
-        "example": "Raúl Fernández se ha alzado con la victoria, mientras que Pedro Acosta ha completado el podio, con Aprilia atando el Mundial de Constructores.",
+        "cn": "信息",
+        "en": "message",
+        "example": "El tenista de El Palmar compartió un mensaje en sus redes sociales un día después de la derrota de España en la final de la Copa Davis ante Italia.",
         "audio": "./assets/audios/vocab_story_4_1.mp3"
       },
       {
-        "word": "despide",
+        "word": "carlos",
         "pos": "voc.",
-        "cn": "告别",
-        "en": "say goodbye",
-        "example": "Marc Márquez se despide de MotoGP con un segundo puesto en un GP de Valencia",
+        "cn": "卡洛斯",
+        "en": "Carlos",
+        "example": "El mensaje de Carlos Alcaraz tras perder la Copa Davis: \"¡Volveremos con más fuerza a representar la bandera de España!\"",
         "audio": "./assets/audios/vocab_story_4_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「márquez」在文中的表达",
-      "detail": "「márquez」在本文语境下表示“马尔克斯”，是地道西语新闻常用表达。"
+      "point": "核心词汇「mensaje」在文中的表达",
+      "detail": "「mensaje」在本文语境下表示“信息”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「márquez」在文中的中文含义是？",
+      "question": "西语单词「mensaje」在文中的中文含义是？",
       "options": [
-        "A. 马尔克斯",
+        "A. 信息",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「márquez」在此处意为：马尔克斯。"
+      "explanation": "「mensaje」在此处意为：信息。"
     },
     "audio_full_normal": "./assets/audios/story_4_normal.mp3",
     "audio_full_slow": "./assets/audios/story_4_slow.mp3"
@@ -247,60 +247,60 @@ const DAILY_STORIES = [
   {
     "id": "story_5",
     "tag": "体育 / 赛事",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "title": {
-      "es": "España no puede con Italia y dice adiós al sueño de la séptima Ensaladera",
-      "en": "Spain cannot handle Italy and says goodbye to the dream of the seventh Salad Bowl",
-      "cn": "05. 西班牙无法对付意大利，告别了第七个沙拉碗的梦想"
+      "es": "El último baile de Marc Márquez: estrenará la Ducati de 850cc en el test de Valencia junto a Pedro Acosta",
+      "en": "Marc Márquez's last dance: he will debut the 850cc Ducati in the Valencia test together with Pedro Acosta",
+      "cn": "05. 马克·马尔克斯的最后一支舞：他将与佩德罗·阿科斯塔一起在瓦伦西亚测试中首次亮相 850cc 杜卡迪"
     },
-    "intro": "这对西班牙组合未能战胜意大利队，并在一年内继续保持在冠军的边缘。",
+    "intro": "Cervera 车手将于本周二参加两场预定的比赛，分别于晚上 10:00 和下午 1:20 开始。",
     "sentences": [
       {
         "id": 1,
-        "es": "La pareja española no pudo superar al combinado italiano y se quedan a las puertas del título otro año más.",
-        "en": "The Spanish couple could not overcome the Italian team and remain on the verge of the title for another year.",
-        "cn": "这对西班牙组合未能战胜意大利队，并在一年内继续保持在冠军的边缘。",
+        "es": "El piloto de Cervera participará este martes en las dos sesiones previstas, que arrancan a las 10.",
+        "en": "The Cervera driver will participate this Tuesday in the two scheduled sessions, which start at 10.",
+        "cn": "Cervera 车手将于周二参加 10 点开始的两场预定比赛。",
         "audio": "./assets/audios/story_5_s1.mp3"
       },
       {
         "id": 2,
-        "es": "España no puede con Italia y dice adiós al sueño de la séptima Ensaladera",
-        "en": "Spain cannot handle Italy and says goodbye to the dream of the seventh Salad Bowl",
-        "cn": "西班牙无法对付意大利，告别了第七个沙拉碗的梦想",
+        "es": "00 y a las 13.",
+        "en": "00 and 13.",
+        "cn": "00 和 13。",
         "audio": "./assets/audios/story_5_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "españa",
+        "word": "último",
         "pos": "voc.",
-        "cn": "西班牙",
-        "en": "Spain",
-        "example": "La pareja española no pudo superar al combinado italiano y se quedan a las puertas del título otro año más.",
+        "cn": "最后的",
+        "en": "last",
+        "example": "El piloto de Cervera participará este martes en las dos sesiones previstas, que arrancan a las 10.",
         "audio": "./assets/audios/vocab_story_5_1.mp3"
       },
       {
-        "word": "puede",
+        "word": "baile",
         "pos": "voc.",
-        "cn": "能",
-        "en": "can",
-        "example": "España no puede con Italia y dice adiós al sueño de la séptima Ensaladera",
+        "cn": "舞蹈",
+        "en": "dance",
+        "example": "00 y a las 13.",
         "audio": "./assets/audios/vocab_story_5_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「españa」在文中的表达",
-      "detail": "「españa」在本文语境下表示“西班牙”，是地道西语新闻常用表达。"
+      "point": "核心词汇「último」在文中的表达",
+      "detail": "「último」在本文语境下表示“最后的”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「españa」在文中的中文含义是？",
+      "question": "西语单词「último」在文中的中文含义是？",
       "options": [
-        "A. 西班牙",
+        "A. 最后的",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「españa」在此处意为：西班牙。"
+      "explanation": "「último」在此处意为：最后的。"
     },
     "audio_full_normal": "./assets/audios/story_5_normal.mp3",
     "audio_full_slow": "./assets/audios/story_5_slow.mp3"
@@ -308,60 +308,60 @@ const DAILY_STORIES = [
   {
     "id": "story_6",
     "tag": "体育 / 赛事",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "title": {
-      "es": "Horario y dónde ver por TV y online la última carrera en MotoGP de Marc Márquez en el GP Valencia",
-      "en": "Schedule and where to watch Marc Márquez's last MotoGP race at the Valencia GP on TV and online",
-      "cn": "06. 时间表以及在哪里通过电视和在线观看马克·马尔克斯在巴伦西亚大奖赛上的最后一场 MotoGP 比赛"
+      "es": "Las reacciones de Marcos Llorente, Borja Iglesias y Dani Carvajal tras la victoria de Feijóo: \"España ha pedido un cambio\"",
+      "en": "The reactions of Marcos Llorente, Borja Iglesias and Dani Carvajal after Feijóo's victory: \"Spain has asked for a change\"",
+      "cn": "06. 马科斯·略伦特、博尔哈·伊格莱西亚斯和丹尼·卡瓦哈尔在费约获胜后的反应：“西班牙要求改变”"
     },
-    "intro": "了解西班牙人在 MotoGP 上最后一场比赛的时间和日期。",
+    "intro": "得知周日的选举结果后，足球运动员们在社交网络上发布了一条消息。",
     "sentences": [
       {
         "id": 1,
-        "es": "Descubre el horario y el día de la última carrera del español en MotoGP.",
-        "en": "Discover the time and day of the Spaniard's last race in MotoGP.",
-        "cn": "了解西班牙人在 MotoGP 上最后一场比赛的时间和日期。",
+        "es": "Los futbolistas han publicado un mensaje en sus redes sociales tras conocer el resultado electoral de este domingo.",
+        "en": "The footballers have published a message on their social networks after learning of this Sunday's election result.",
+        "cn": "得知周日的选举结果后，足球运动员们在社交网络上发布了一条消息。",
         "audio": "./assets/audios/story_6_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Horario y dónde ver por TV y online la última carrera en MotoGP de Marc Márquez en el GP Valencia",
-        "en": "Schedule and where to watch Marc Márquez's last MotoGP race at the Valencia GP on TV and online",
-        "cn": "时间表以及在哪里通过电视和在线观看马克·马尔克斯在巴伦西亚大奖赛上的最后一场 MotoGP 比赛",
+        "es": "Las reacciones de Marcos Llorente, Borja Iglesias y Dani Carvajal tras la victoria de Feijóo: \"España ha pedido un cambio\"",
+        "en": "The reactions of Marcos Llorente, Borja Iglesias and Dani Carvajal after Feijóo's victory: \"Spain has asked for a change\"",
+        "cn": "马科斯·略伦特、博尔哈·伊格莱西亚斯和丹尼·卡瓦哈尔在费约获胜后的反应：“西班牙要求改变”",
         "audio": "./assets/audios/story_6_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "horario",
+        "word": "reacciones",
         "pos": "voc.",
-        "cn": "日程",
-        "en": "schedule",
-        "example": "Descubre el horario y el día de la última carrera del español en MotoGP.",
+        "cn": "反应",
+        "en": "reactions",
+        "example": "Los futbolistas han publicado un mensaje en sus redes sociales tras conocer el resultado electoral de este domingo.",
         "audio": "./assets/audios/vocab_story_6_1.mp3"
       },
       {
-        "word": "dónde",
+        "word": "marcos",
         "pos": "voc.",
-        "cn": "在哪里",
-        "en": "where",
-        "example": "Horario y dónde ver por TV y online la última carrera en MotoGP de Marc Márquez en el GP Valencia",
+        "cn": "框架",
+        "en": "frames",
+        "example": "Las reacciones de Marcos Llorente, Borja Iglesias y Dani Carvajal tras la victoria de Feijóo: \"España ha pedido un cambio\"",
         "audio": "./assets/audios/vocab_story_6_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「horario」在文中的表达",
-      "detail": "「horario」在本文语境下表示“日程”，是地道西语新闻常用表达。"
+      "point": "核心词汇「reacciones」在文中的表达",
+      "detail": "「reacciones」在本文语境下表示“反应”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「horario」在文中的中文含义是？",
+      "question": "西语单词「reacciones」在文中的中文含义是？",
       "options": [
-        "A. 日程",
+        "A. 反应",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「horario」在此处意为：日程。"
+      "explanation": "「reacciones」在此处意为：反应。"
     },
     "audio_full_normal": "./assets/audios/story_6_normal.mp3",
     "audio_full_slow": "./assets/audios/story_6_slow.mp3"
@@ -369,60 +369,60 @@ const DAILY_STORIES = [
   {
     "id": "story_7",
     "tag": "文化 / 艺术",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "title": {
-      "es": "Estopa llena el Roig Arena de Valencia para poner el broche de oro a las celebraciones musicales del 125 aniversario de Iberdrola",
-      "en": "Estopa fills the Roig Arena in Valencia to put the finishing touch to the musical celebrations of Iberdrola's 125th anniversary",
-      "cn": "07. Estopa 填满巴伦西亚的 Roig Arena，为 Iberdrola 125 周年的音乐庆典画上最后的一笔"
+      "es": "¿De dónde surgió la famosa expresión ‘Ni están todos los que son, ni son todos los que están’?",
+      "en": "Where did the famous expression 'Not all those who are, nor are they all who exist' come from?",
+      "cn": "07. “不是所有存在者，也不是所有存在者”这句名言出自哪里？"
     },
-    "intro": "通过购买门票，您为社会项目做出了贡献，例如抗击癌症和饥饿或帮助",
+    "intro": "“不是所有在那里的人都在那里，也不是所有在那里的人”是一句与庇护所和随之而来的疯狂联系在一起的老话。",
     "sentences": [
       {
         "id": 1,
-        "es": "Con la compra de las entradas se contribuyó a proyectos sociales como la lucha contra el cáncer y el hambre o la ayuda a familias afectadas por la dana.",
-        "en": "With the purchase of tickets, we contributed to social projects such as the fight against cancer and hunger or helping families affected by dana.",
-        "cn": "通过购买门票，我们为抗击癌症和饥饿或帮助受布施影响的家庭等社会项目做出了贡献。",
+        "es": "«Ni están todos los que son, ni son todos los que están» es un antiguo refrán ligado a los manicomios y la locura que acabó convirtiéndose en una expresión de uso y significado mucho más amplio.",
+        "en": "\"Not all those who are there are, nor are they all those who are there\" is an old saying linked to asylums and madness that ended up becoming an expression of much broader use and meaning.",
+        "cn": "“并非所有在那里的人都在那里，也不是所有在那里的人”是一句与庇护和疯狂相关的老话，最终成为一种具有更广泛用途和意义的表达方式。",
         "audio": "./assets/audios/story_7_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Estopa llena el Roig Arena de Valencia para poner el broche de oro a las celebraciones musicales del 125 aniversario de Iberdrola",
-        "en": "Estopa fills the Roig Arena in Valencia to put the finishing touch to the musical celebrations of Iberdrola's 125th anniversary",
-        "cn": "Estopa 填满巴伦西亚的 Roig Arena，为 Iberdrola 125 周年的音乐庆典画上最后的一笔",
+        "es": "¿De dónde surgió la famosa expresión ‘Ni están todos los que son, ni son todos los que están’?",
+        "en": "Where did the famous expression 'Not all those who are, nor are they all who exist' come from?",
+        "cn": "“不是所有存在者，也不是所有存在者”这句名言出自哪里？",
         "audio": "./assets/audios/story_7_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "estopa",
+        "word": "dónde",
         "pos": "voc.",
-        "cn": "拖",
-        "en": "tow",
-        "example": "Con la compra de las entradas se contribuyó a proyectos sociales como la lucha contra el cáncer y el hambre o la ayuda a familias afectadas por la dana.",
+        "cn": "在哪里",
+        "en": "where",
+        "example": "«Ni están todos los que son, ni son todos los que están» es un antiguo refrán ligado a los manicomios y la locura que acabó convirtiéndose en una expresión de uso y significado mucho más amplio.",
         "audio": "./assets/audios/vocab_story_7_1.mp3"
       },
       {
-        "word": "llena",
+        "word": "surgió",
         "pos": "voc.",
-        "cn": "满的",
-        "en": "full",
-        "example": "Estopa llena el Roig Arena de Valencia para poner el broche de oro a las celebraciones musicales del 125 aniversario de Iberdrola",
+        "cn": "出现",
+        "en": "arose",
+        "example": "¿De dónde surgió la famosa expresión ‘Ni están todos los que son, ni son todos los que están’?",
         "audio": "./assets/audios/vocab_story_7_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「estopa」在文中的表达",
-      "detail": "「estopa」在本文语境下表示“拖”，是地道西语新闻常用表达。"
+      "point": "核心词汇「dónde」在文中的表达",
+      "detail": "「dónde」在本文语境下表示“在哪里”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「estopa」在文中的中文含义是？",
+      "question": "西语单词「dónde」在文中的中文含义是？",
       "options": [
-        "A. 拖",
+        "A. 在哪里",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「estopa」在此处意为：拖。"
+      "explanation": "「dónde」在此处意为：在哪里。"
     },
     "audio_full_normal": "./assets/audios/story_7_normal.mp3",
     "audio_full_slow": "./assets/audios/story_7_slow.mp3"
@@ -430,60 +430,60 @@ const DAILY_STORIES = [
   {
     "id": "story_8",
     "tag": "文化 / 艺术",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "title": {
-      "es": "Muere a los 85 años Mike Love, uno de los últimos miembros de los Beach Boys",
-      "en": "Mike Love, one of the last members of the Beach Boys, dies at 85",
-      "cn": "08. 海滩男孩最后一批成员之一迈克·洛夫 (Mike Love) 去世，享年 85 岁"
+      "es": "Marwán: \"No sé manejarme con la vida, a veces mi interior no es un lugar muy apacible y necesito ir al psicólogo\"",
+      "en": "Marwán: \"I don't know how to deal with life, sometimes my interior is not a very peaceful place and I need to go to the psychologist\"",
+      "cn": "08. Marwán：“我不知道如何应对生活，有时我的内心并不是一个很平静的地方，我需要去看心理学家”"
     },
-    "intro": "他与他的堂兄弟布赖恩、卡尔和丹尼斯·威尔逊一起创立了该乐队，他是热门歌曲的主唱。",
+    "intro": "这位马德里歌手兼作曲家带着他的新专辑《Adrenalina》重返情歌，该专辑与诗集《Memo》相伴。",
     "sentences": [
       {
         "id": 1,
-        "es": "Fundador del grupo junto a sus primos, los hermanos Brian, Carl y Dennis Wilson, era el vocalista principal de éxitos como 'Surfin' USA' o 'California Girls'.",
-        "en": "Founder of the group along with his cousins, brothers Brian, Carl and Dennis Wilson, he was the lead vocalist of hits like 'Surfin' USA' and 'California Girls'.",
-        "cn": "他与他的表兄弟布赖恩·威尔逊、卡尔·威尔逊和丹尼斯·威尔逊兄弟共同创立了该乐队，并担任《Surfin' USA》和《California Girls》等热门歌曲的主唱。",
+        "es": "El cantautor madrileño regresa a las canciones de amor con 'Adrenalina', su nuevo disco, que acompaña del poemario 'Memorias de un amor superlativo'.",
+        "en": "The Madrid singer-songwriter returns to love songs with 'Adrenalina', his new album, which accompanies the collection of poems 'Memories of a superlative love'.",
+        "cn": "这位马德里歌手兼词曲作家带着他的新专辑《Adrenalina》重返情歌，该专辑与诗集《Memories of a Superlative Love》相伴。",
         "audio": "./assets/audios/story_8_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Muere a los 85 años Mike Love, uno de los últimos miembros de los Beach Boys",
-        "en": "Mike Love, one of the last members of the Beach Boys, dies at 85",
-        "cn": "海滩男孩最后一批成员之一迈克·洛夫 (Mike Love) 去世，享年 85 岁",
+        "es": "Marwán: \"No sé manejarme con la vida, a veces mi interior no es un lugar muy apacible y necesito ir al psicólogo\"",
+        "en": "Marwán: \"I don't know how to deal with life, sometimes my interior is not a very peaceful place and I need to go to the psychologist\"",
+        "cn": "Marwán：“我不知道如何应对生活，有时我的内心并不是一个很平静的地方，我需要去看心理学家”",
         "audio": "./assets/audios/story_8_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "muere",
+        "word": "marwán",
         "pos": "voc.",
-        "cn": "死",
-        "en": "die",
-        "example": "Fundador del grupo junto a sus primos, los hermanos Brian, Carl y Dennis Wilson, era el vocalista principal de éxitos como 'Surfin' USA' o 'California Girls'.",
+        "cn": "马尔万",
+        "en": "marwan",
+        "example": "El cantautor madrileño regresa a las canciones de amor con 'Adrenalina', su nuevo disco, que acompaña del poemario 'Memorias de un amor superlativo'.",
         "audio": "./assets/audios/vocab_story_8_1.mp3"
       },
       {
-        "word": "últimos",
+        "word": "manejarme",
         "pos": "voc.",
-        "cn": "最后的",
-        "en": "last",
-        "example": "Muere a los 85 años Mike Love, uno de los últimos miembros de los Beach Boys",
+        "cn": "处理我",
+        "en": "handle me",
+        "example": "Marwán: \"No sé manejarme con la vida, a veces mi interior no es un lugar muy apacible y necesito ir al psicólogo\"",
         "audio": "./assets/audios/vocab_story_8_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「muere」在文中的表达",
-      "detail": "「muere」在本文语境下表示“死”，是地道西语新闻常用表达。"
+      "point": "核心词汇「marwán」在文中的表达",
+      "detail": "「marwán」在本文语境下表示“马尔万”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「muere」在文中的中文含义是？",
+      "question": "西语单词「marwán」在文中的中文含义是？",
       "options": [
-        "A. 死",
+        "A. 马尔万",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「muere」在此处意为：死。"
+      "explanation": "「marwán」在此处意为：马尔万。"
     },
     "audio_full_normal": "./assets/audios/story_8_normal.mp3",
     "audio_full_slow": "./assets/audios/story_8_slow.mp3"
@@ -491,60 +491,60 @@ const DAILY_STORIES = [
   {
     "id": "story_9",
     "tag": "生活 / 资讯",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "title": {
-      "es": "España vota cambio: PP gana y podrá gobernar con Vox",
-      "en": "Spain votes for change: PP wins and will be able to govern with Vox",
-      "cn": "09. 西班牙投票支持变革：PP获胜并将能够与Vox一起执政"
+      "es": "Feijóo sentará hoy las bases del \"derribo del muro\" ante la cúpula del PP mientras Vox no descarta ningún escenario",
+      "en": "Feijóo will lay the foundations for the \"demolition of the wall\" today before the PP leadership while Vox does not rule out any scenario",
+      "cn": "09. Feijóo 今天将在人民党领导层面前为“拆除隔离墙”奠定基础，而 Vox 不排除任何情况"
     },
-    "intro": "人民党和 Vox 拥有 186 名代表中的绝对多数席位，并将在八年后驱逐桑切斯·德拉蒙克洛亚",
+    "intro": "这位受欢迎的领导人将于周二在热那亚与国家董事会会面，展示“一种新的政治方式”",
     "sentences": [
       {
         "id": 1,
-        "es": "El PP y Vox suman una holgada mayoría absoluta de 186 diputados y desalojarán a Sánchez de la Moncloa después de ocho años.",
-        "en": "The PP and Vox have a comfortable absolute majority of 186 deputies and will oust Sánchez de la Moncloa after eight years.",
-        "cn": "人民党和 Vox 拥有 186 名代表中的绝对多数席位，并将在八年后罢免桑切斯·德拉蒙克洛亚。",
+        "es": "El líder popular reúne este martes en Génova a la Junta Directiva Nacional para exhibir \"una nueva forma de hacer política\", aunque no se prevé que se refiera a las negociaciones con Vox.",
+        "en": "The popular leader meets this Tuesday in Genoa with the National Board of Directors to exhibit \"a new way of doing politics\", although it is not expected that he will refer to the negotiations with Vox.",
+        "cn": "这位受欢迎的领导人将于周二在热那亚与国家董事会会面，展示“一种新的政治方式”，尽管预计他不会提及与 Vox 的谈判。",
         "audio": "./assets/audios/story_9_s1.mp3"
       },
       {
         "id": 2,
-        "es": "El presidente saliente no aclara su futuro y avisa de que el PSOE no va a \"dejar pasar ni una\" desde la oposición a Feijóo y Abascal.",
-        "en": "The outgoing president does not clarify his future and warns that the PSOE is not going to \"let a single pass\" from the opposition to Feijóo and Abascal.",
-        "cn": "即将卸任的总统没有明确自己的未来，并警告说，西班牙社会工人党不会“放过任何反对派”给费乔和阿巴斯卡尔。",
+        "es": "Feijóo sentará hoy las bases del \"derribo del muro\" ante la cúpula del PP mientras Vox no descarta ningún escenario",
+        "en": "Feijóo will lay the foundations for the \"demolition of the wall\" today before the PP leadership while Vox does not rule out any scenario",
+        "cn": "Feijóo 今天将在人民党领导层面前为“拆除隔离墙”奠定基础，而 Vox 不排除任何情况",
         "audio": "./assets/audios/story_9_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "españa",
+        "word": "feijóo",
         "pos": "voc.",
-        "cn": "西班牙",
-        "en": "Spain",
-        "example": "El PP y Vox suman una holgada mayoría absoluta de 186 diputados y desalojarán a Sánchez de la Moncloa después de ocho años.",
+        "cn": "费乔",
+        "en": "feijoo",
+        "example": "El líder popular reúne este martes en Génova a la Junta Directiva Nacional para exhibir \"una nueva forma de hacer política\", aunque no se prevé que se refiera a las negociaciones con Vox.",
         "audio": "./assets/audios/vocab_story_9_1.mp3"
       },
       {
-        "word": "cambio",
+        "word": "sentará",
         "pos": "voc.",
-        "cn": "改变",
-        "en": "change",
-        "example": "El presidente saliente no aclara su futuro y avisa de que el PSOE no va a \"dejar pasar ni una\" desde la oposición a Feijóo y Abascal.",
+        "cn": "会坐",
+        "en": "will sit",
+        "example": "Feijóo sentará hoy las bases del \"derribo del muro\" ante la cúpula del PP mientras Vox no descarta ningún escenario",
         "audio": "./assets/audios/vocab_story_9_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「españa」在文中的表达",
-      "detail": "「españa」在本文语境下表示“西班牙”，是地道西语新闻常用表达。"
+      "point": "核心词汇「feijóo」在文中的表达",
+      "detail": "「feijóo」在本文语境下表示“费乔”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「españa」在文中的中文含义是？",
+      "question": "西语单词「feijóo」在文中的中文含义是？",
       "options": [
-        "A. 西班牙",
+        "A. 费乔",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「españa」在此处意为：西班牙。"
+      "explanation": "「feijóo」在此处意为：费乔。"
     },
     "audio_full_normal": "./assets/audios/story_9_normal.mp3",
     "audio_full_slow": "./assets/audios/story_9_slow.mp3"
@@ -552,60 +552,60 @@ const DAILY_STORIES = [
   {
     "id": "story_10",
     "tag": "生活 / 资讯",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "title": {
-      "es": "Mapa del voto en España: resultados de las elecciones generales por provincias",
-      "en": "Voting map in Spain: results of the general elections by province",
-      "cn": "10. 西班牙投票地图：各省大选结果"
+      "es": "Miles de personas exigen en Barcelona que el nuevo Gobierno no dé \"ni un paso atrás\" en vivienda",
+      "en": "Thousands of people in Barcelona demand that the new Government not take \"one step back\" in housing",
+      "cn": "10. 巴塞罗那数千人要求新政府在住房问题上不要“后退一步”"
     },
-    "intro": "今年 29N 的大选结果绘制了西班牙地图，在以下方面几乎没有什么惊喜",
+    "intro": "据城市警卫队称，周一约有 5,500 人聚集在辛迪克人的圣海梅广场 (Plaza Sant Jaume)",
     "sentences": [
       {
         "id": 1,
-        "es": "Los resultados de las elecciones generales de este 29N, dibujan un mapa de España con pocas sorpresas en lo que respecta a la fuerza política dominante.",
-        "en": "The results of the general elections of this 29N draw a map of Spain with few surprises regarding the dominant political force.",
-        "cn": "今年 29 月的大选结果描绘了西班牙的版图，关于主导政治力量的情况并没有什么意外。",
+        "es": "500 personas —según la Guardia Urbana— se concentraron este lunes en la plaza Sant Jaume convocados por el Sindicat de Llogateres.",
+        "en": "500 people—according to the Urban Guard—gathered this Monday in Plaza Sant Jaume called by the Llogateres Union.",
+        "cn": "据城市警卫队称，周一有 500 人聚集在洛加特雷斯联盟 (Llogateres Union) 召集的圣海梅广场 (Plaza Sant Jaume)。",
         "audio": "./assets/audios/story_10_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Mapa del voto en España: resultados de las elecciones generales por provincias",
-        "en": "Voting map in Spain: results of the general elections by province",
-        "cn": "西班牙投票地图：各省大选结果",
+        "es": "Miles de personas exigen en Barcelona que el nuevo Gobierno no dé \"ni un paso atrás\" en vivienda",
+        "en": "Thousands of people in Barcelona demand that the new Government not take \"one step back\" in housing",
+        "cn": "巴塞罗那数千人要求新政府在住房问题上不要“后退一步”",
         "audio": "./assets/audios/story_10_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "españa",
+        "word": "miles",
         "pos": "voc.",
-        "cn": "西班牙",
-        "en": "Spain",
-        "example": "Los resultados de las elecciones generales de este 29N, dibujan un mapa de España con pocas sorpresas en lo que respecta a la fuerza política dominante.",
+        "cn": "数千",
+        "en": "thousands",
+        "example": "500 personas —según la Guardia Urbana— se concentraron este lunes en la plaza Sant Jaume convocados por el Sindicat de Llogateres.",
         "audio": "./assets/audios/vocab_story_10_1.mp3"
       },
       {
-        "word": "resultados",
+        "word": "personas",
         "pos": "voc.",
-        "cn": "结果",
-        "en": "results",
-        "example": "Mapa del voto en España: resultados de las elecciones generales por provincias",
+        "cn": "人们",
+        "en": "people",
+        "example": "Miles de personas exigen en Barcelona que el nuevo Gobierno no dé \"ni un paso atrás\" en vivienda",
         "audio": "./assets/audios/vocab_story_10_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「españa」在文中的表达",
-      "detail": "「españa」在本文语境下表示“西班牙”，是地道西语新闻常用表达。"
+      "point": "核心词汇「miles」在文中的表达",
+      "detail": "「miles」在本文语境下表示“数千”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「españa」在文中的中文含义是？",
+      "question": "西语单词「miles」在文中的中文含义是？",
       "options": [
-        "A. 西班牙",
+        "A. 数千",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「españa」在此处意为：西班牙。"
+      "explanation": "「miles」在此处意为：数千。"
     },
     "audio_full_normal": "./assets/audios/story_10_normal.mp3",
     "audio_full_slow": "./assets/audios/story_10_slow.mp3"
