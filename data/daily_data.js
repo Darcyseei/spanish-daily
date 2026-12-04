@@ -5,58 +5,58 @@ const DAILY_STORIES = [
     "tag": "八卦 / 名人",
     "date": "2026-12-04",
     "title": {
-      "es": "Tu horóscopo diario: viernes 4 de diciembre de 2026",
-      "en": "Your daily horoscope: Friday, December 4, 2026",
-      "cn": "01. 您的每日星座运势：2026 年 12 月 4 日星期五"
+      "es": "Charlie Sheen, de 61 años, revela que lleva nueve sin una relación seria: \"Pasé buena parte de mis cincuenta pidiendo perdón\"",
+      "en": "Charlie Sheen, 61, reveals that he has been without a serious relationship for nine years: \"I spent a good part of my fifties asking for forgiveness\"",
+      "cn": "01. 61 岁的查理·辛 (Charlie Sheen) 透露，他已经九年没有认真谈恋爱了：“我五十多岁的大部分时间都在寻求原谅”"
     },
-    "intro": "在 20minutos.es 中查看昨天、今天和明天的星座运势",
+    "intro": "这位演员解释说，自从他戒酒后，他就致力于修复被毒瘾破坏的纽带，",
     "sentences": [
       {
         "id": 1,
-        "es": "Consultar el horóscopo de ayer, hoy y mañana en 20minutos.",
-        "en": "Consult the horoscope for yesterday, today and tomorrow in 20 minutes.",
-        "cn": "20 分钟内查看昨天、今天和明天的星座运势。",
+        "es": "El actor ha explicado que desde que dejó de beber se ha dedicado a reparar los vínculos que las adicciones destruyeron y no ha tenido \"energía\" para más.",
+        "en": "The actor has explained that since he stopped drinking he has dedicated himself to repairing the bonds that addictions destroyed and he has not had \"energy\" for more.",
+        "cn": "这位演员解释说，自从他戒酒后，他就致力于修复被酒瘾破坏的纽带，但他没有“精力”去做更多。",
         "audio": "./assets/audios/story_1_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Tu horóscopo diario: viernes 4 de diciembre de 2026",
-        "en": "Your daily horoscope: Friday, December 4, 2026",
-        "cn": "您的每日星座运势：2026 年 12 月 4 日星期五",
+        "es": "Charlie Sheen, de 61 años, revela que lleva nueve sin una relación seria: \"Pasé buena parte de mis cincuenta pidiendo perdón\"",
+        "en": "Charlie Sheen, 61, reveals that he has been without a serious relationship for nine years: \"I spent a good part of my fifties asking for forgiveness\"",
+        "cn": "61 岁的查理·辛 (Charlie Sheen) 透露，他已经九年没有认真谈恋爱了：“我五十多岁的大部分时间都在寻求原谅”",
         "audio": "./assets/audios/story_1_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "horóscopo",
+        "word": "charlie",
         "pos": "voc.",
-        "cn": "星座运势",
-        "en": "horoscope",
-        "example": "Consultar el horóscopo de ayer, hoy y mañana en 20minutos.",
+        "cn": "查理",
+        "en": "Charlie",
+        "example": "El actor ha explicado que desde que dejó de beber se ha dedicado a reparar los vínculos que las adicciones destruyeron y no ha tenido \"energía\" para más.",
         "audio": "./assets/audios/vocab_story_1_1.mp3"
       },
       {
-        "word": "diario",
+        "word": "sheen",
         "pos": "voc.",
-        "cn": "日记",
-        "en": "diary",
-        "example": "Tu horóscopo diario: viernes 4 de diciembre de 2026",
+        "cn": "光泽",
+        "en": "sheen",
+        "example": "Charlie Sheen, de 61 años, revela que lleva nueve sin una relación seria: \"Pasé buena parte de mis cincuenta pidiendo perdón\"",
         "audio": "./assets/audios/vocab_story_1_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「horóscopo」在文中的表达",
-      "detail": "「horóscopo」在本文语境下表示“星座运势”，是地道西语新闻常用表达。"
+      "point": "核心词汇「charlie」在文中的表达",
+      "detail": "「charlie」在本文语境下表示“查理”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「horóscopo」在文中的中文含义是？",
+      "question": "西语单词「charlie」在文中的中文含义是？",
       "options": [
-        "A. 星座运势",
+        "A. 查理",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「horóscopo」在此处意为：星座运势。"
+      "explanation": "「charlie」在此处意为：查理。"
     },
     "audio_full_normal": "./assets/audios/story_1_normal.mp3",
     "audio_full_slow": "./assets/audios/story_1_slow.mp3"
@@ -66,58 +66,58 @@ const DAILY_STORIES = [
     "tag": "八卦 / 名人",
     "date": "2026-12-04",
     "title": {
-      "es": "Ana Obregón resuelve el misterio de su romance con Alberto de Mónaco: \"Ahí hubo meneíllo\"",
-      "en": "Ana Obregón solves the mystery of her romance with Alberto de Mónaco: \"There was a mess there\"",
-      "cn": "02. 安娜·奥布雷贡 (Ana Obregón) 解开了她与阿尔贝托·德·莫纳科 (Alberto de Mónaco) 的浪漫之谜：“那里一团糟”"
+      "es": "Sonsoles Ónega explica por qué no hubo tarta en su cumpleaños: \"He cogido 11 kilos al no fumar, mi madre dice que estoy muy gorda\"",
+      "en": "Sonsoles Ónega explains why there was no cake on her birthday: \"I have gained 11 kilos by not smoking, my mother says I am very fat\"",
+      "cn": "02. Sonsoles Ónega 解释了生日那天没有蛋糕的原因：“不抽烟我体重增加了 11 公斤，我妈妈说我很胖”"
     },
-    "intro": "《现在的 Sonsoles》中对伊莎贝尔·迪亚兹·阿尤索和米格尔·拉戈之间虚假恋情的评论导致了意想不到的结果",
+    "intro": "11 月 30 日，这位主持人在节目《现在是 Sonsoles》中庆祝了自己的 49 岁生日。",
     "sentences": [
       {
         "id": 1,
-        "es": "Un comentario sobre el falso idilio entre Isabel Díaz Ayuso y Miguel Lago en 'Y ahora Sonsoles' ha propiciado una inesperada confesión de la actriz sobre su pasado amoroso.",
-        "en": "A comment about the false love affair between Isabel Díaz Ayuso and Miguel Lago in 'And now Sonsoles' has led to an unexpected confession from the actress about her romantic past.",
-        "cn": "《现在的松索斯》中对伊莎贝尔·迪亚斯·阿尤索和米格尔·拉戈之间虚假恋情的评论导致这位女演员意外地坦白了她的浪漫过去。",
+        "es": "La presentadora celebró su 49 cumpleaños, que cumplió el pasado 30 de noviembre, en su programa, 'Y ahora Sonsoles'.",
+        "en": "The presenter celebrated her 49th birthday, which she celebrated on November 30, on her program, 'And now Sonsoles'.",
+        "cn": "11 月 30 日，这位主持人在节目《现在是 Sonsoles》中庆祝了自己的 49 岁生日。",
         "audio": "./assets/audios/story_2_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Ana Obregón resuelve el misterio de su romance con Alberto de Mónaco: \"Ahí hubo meneíllo\"",
-        "en": "Ana Obregón solves the mystery of her romance with Alberto de Mónaco: \"There was a mess there\"",
-        "cn": "安娜·奥布雷贡 (Ana Obregón) 解开了她与阿尔贝托·德·莫纳科 (Alberto de Mónaco) 的浪漫之谜：“那里一团糟”",
+        "es": "Sonsoles Ónega explica por qué no hubo tarta en su cumpleaños: \"He cogido 11 kilos al no fumar, mi madre dice que estoy muy gorda\"",
+        "en": "Sonsoles Ónega explains why there was no cake on her birthday: \"I have gained 11 kilos by not smoking, my mother says I am very fat\"",
+        "cn": "Sonsoles Ónega 解释了生日那天没有蛋糕的原因：“不抽烟我体重增加了 11 公斤，我妈妈说我很胖”",
         "audio": "./assets/audios/story_2_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "obregón",
+        "word": "sonsoles",
         "pos": "voc.",
-        "cn": "奥夫雷贡",
-        "en": "obregon",
-        "example": "Un comentario sobre el falso idilio entre Isabel Díaz Ayuso y Miguel Lago en 'Y ahora Sonsoles' ha propiciado una inesperada confesión de la actriz sobre su pasado amoroso.",
+        "cn": "松索斯",
+        "en": "sonsoles",
+        "example": "La presentadora celebró su 49 cumpleaños, que cumplió el pasado 30 de noviembre, en su programa, 'Y ahora Sonsoles'.",
         "audio": "./assets/audios/vocab_story_2_1.mp3"
       },
       {
-        "word": "resuelve",
+        "word": "ónega",
         "pos": "voc.",
-        "cn": "解决",
-        "en": "solve",
-        "example": "Ana Obregón resuelve el misterio de su romance con Alberto de Mónaco: \"Ahí hubo meneíllo\"",
+        "cn": "奥涅加",
+        "en": "onega",
+        "example": "Sonsoles Ónega explica por qué no hubo tarta en su cumpleaños: \"He cogido 11 kilos al no fumar, mi madre dice que estoy muy gorda\"",
         "audio": "./assets/audios/vocab_story_2_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「obregón」在文中的表达",
-      "detail": "「obregón」在本文语境下表示“奥夫雷贡”，是地道西语新闻常用表达。"
+      "point": "核心词汇「sonsoles」在文中的表达",
+      "detail": "「sonsoles」在本文语境下表示“松索斯”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「obregón」在文中的中文含义是？",
+      "question": "西语单词「sonsoles」在文中的中文含义是？",
       "options": [
-        "A. 奥夫雷贡",
+        "A. 松索斯",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「obregón」在此处意为：奥夫雷贡。"
+      "explanation": "「sonsoles」在此处意为：松索斯。"
     },
     "audio_full_normal": "./assets/audios/story_2_normal.mp3",
     "audio_full_slow": "./assets/audios/story_2_slow.mp3"
@@ -127,58 +127,58 @@ const DAILY_STORIES = [
     "tag": "八卦 / 名人",
     "date": "2026-12-04",
     "title": {
-      "es": "La reflexión de Sara Carbonero sobre la magia de la Navidad tras un año complicado: \"Para la ilusión no hay edad\"",
-      "en": "Sara Carbonero's reflection on the magic of Christmas after a complicated year: \"There is no age for illusion\"",
-      "cn": "03. 经过复杂的一年后，萨拉·卡博内罗 (Sara Carbonero) 对圣诞节魔力的反思：“幻想不分年龄”"
+      "es": "AuronPlay, TheGreft y otros 'influencers' reaccionan a la polémica de Ester Expósito, ElXokas y Kylian Mbappé: \"Una vergüenza\"",
+      "en": "AuronPlay, TheGreft and other 'influencers' react to the controversy of Ester Expósito, ElXokas and Kylian Mbappé: \"A shame\"",
+      "cn": "03. AuronPlay、TheGreft 和其他“影响者”对 Ester Expósito、ElXokas 和 Kylian Mbappé 的争议做出反应：“耻辱”"
     },
-    "intro": "这位记者在 Instagram 上分享了一篇感人的文字，内容涉及时间的流逝、与孩子们的传统以及",
+    "intro": "在姆巴佩为其搭档辩护而引起网络骚动之后，一些人谈到了“流媒体”的言论。",
     "sentences": [
       {
         "id": 1,
-        "es": "La periodista ha compartido un emotivo texto en Instagram sobre el paso del tiempo, las tradiciones con sus hijos y las ausencias que marcarán estas fiestas.",
-        "en": "The journalist has shared an emotional text on Instagram about the passage of time, the traditions with her children and the absences that will mark these holidays.",
-        "cn": "这位记者在 Instagram 上分享了一篇感人的文字，内容涉及时间的流逝、与孩子们的传统以及这些节日​​的缺席。",
+        "es": "Tras el revuelo en redes por la defensa de Mbappé a su pareja, varios se han pronunciado sobre las palabras del 'streamer' y sobre el tuit del futbolista.",
+        "en": "After the commotion on social media over Mbappé's defense of his partner, several have spoken out about the streamer's words and about the footballer's tweet.",
+        "cn": "在社交媒体上因姆巴佩为其搭档辩护而引发骚动后，一些人对主播的言论和这位足球运动员的推文发表了评论。",
         "audio": "./assets/audios/story_3_s1.mp3"
       },
       {
         "id": 2,
-        "es": "La reflexión de Sara Carbonero sobre la magia de la Navidad tras un año complicado: \"Para la ilusión no hay edad\"",
-        "en": "Sara Carbonero's reflection on the magic of Christmas after a complicated year: \"There is no age for illusion\"",
-        "cn": "经过复杂的一年后，萨拉·卡博内罗 (Sara Carbonero) 对圣诞节魔力的反思：“幻想不分年龄”",
+        "es": "AuronPlay, TheGreft y otros 'influencers' reaccionan a la polémica de Ester Expósito, ElXokas y Kylian Mbappé: \"Una vergüenza\"",
+        "en": "AuronPlay, TheGreft and other 'influencers' react to the controversy of Ester Expósito, ElXokas and Kylian Mbappé: \"A shame\"",
+        "cn": "AuronPlay、TheGreft 和其他“影响者”对 Ester Expósito、ElXokas 和 Kylian Mbappé 的争议做出反应：“耻辱”",
         "audio": "./assets/audios/story_3_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "reflexión",
+        "word": "auronplay",
         "pos": "voc.",
-        "cn": "反射",
-        "en": "reflection",
-        "example": "La periodista ha compartido un emotivo texto en Instagram sobre el paso del tiempo, las tradiciones con sus hijos y las ausencias que marcarán estas fiestas.",
+        "cn": "奥龙游戏",
+        "en": "auronplay",
+        "example": "Tras el revuelo en redes por la defensa de Mbappé a su pareja, varios se han pronunciado sobre las palabras del 'streamer' y sobre el tuit del futbolista.",
         "audio": "./assets/audios/vocab_story_3_1.mp3"
       },
       {
-        "word": "carbonero",
+        "word": "thegreft",
         "pos": "voc.",
-        "cn": "山雀",
-        "en": "titmouse",
-        "example": "La reflexión de Sara Carbonero sobre la magia de la Navidad tras un año complicado: \"Para la ilusión no hay edad\"",
+        "cn": "格雷夫特",
+        "en": "thegreft",
+        "example": "AuronPlay, TheGreft y otros 'influencers' reaccionan a la polémica de Ester Expósito, ElXokas y Kylian Mbappé: \"Una vergüenza\"",
         "audio": "./assets/audios/vocab_story_3_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「reflexión」在文中的表达",
-      "detail": "「reflexión」在本文语境下表示“反射”，是地道西语新闻常用表达。"
+      "point": "核心词汇「auronplay」在文中的表达",
+      "detail": "「auronplay」在本文语境下表示“奥龙游戏”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「reflexión」在文中的中文含义是？",
+      "question": "西语单词「auronplay」在文中的中文含义是？",
       "options": [
-        "A. 反射",
+        "A. 奥龙游戏",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「reflexión」在此处意为：反射。"
+      "explanation": "「auronplay」在此处意为：奥龙游戏。"
     },
     "audio_full_normal": "./assets/audios/story_3_normal.mp3",
     "audio_full_slow": "./assets/audios/story_3_slow.mp3"
@@ -314,7 +314,7 @@ const DAILY_STORIES = [
       "en": "San Sebastián renounces hosting the 2030 World Cup",
       "cn": "06. 圣塞巴斯蒂安放弃主办 2030 年世界杯"
     },
-    "intro": "圣塞瓦斯蒂安市市长乔恩·因绍斯蒂（Jon Insausti）确认辞职，原因是“日常生活中的重要问题”",
+    "intro": "圣塞巴斯蒂安市市长乔恩·因绍斯蒂（Jon Insausti）确认辞职，原因是“日常生活中的重要问题”",
     "sentences": [
       {
         "id": 1,
@@ -371,58 +371,58 @@ const DAILY_STORIES = [
     "tag": "文化 / 艺术",
     "date": "2026-12-04",
     "title": {
-      "es": "Bad Bunny afirma que 2026 le hizo \"crecer como ser humano\"",
-      "en": "Bad Bunny affirms that 2026 made him \"grow as a human being\"",
-      "cn": "07. 坏兔子确认 2026 年让他“作为一个人成长”"
+      "es": "Luis Miguel, novio de Paloma Cuevas, saca nuevo disco, 'Mi gran amor', nueve años después del último",
+      "en": "Luis Miguel, Paloma Cuevas' boyfriend, releases a new album, 'Mi gran amor', nine years after the last one",
+      "cn": "07. 帕洛玛·奎瓦斯 (Paloma Cuevas) 的男友路易斯·米格尔 (Luis Miguel) 在上一张专辑九年后发行了一张新专辑《Mi gran amor》"
     },
-    "intro": "这位波多黎各艺术家连续第二年成为 Spotify 上收听次数最多的艺术家。",
+    "intro": "他的最后一张录音室专辑是 2017 年的“México por siempre!”。",
     "sentences": [
       {
         "id": 1,
-        "es": "El artista puertorriqueño se ha alzado por segundo año consecutivo como el artista más escuchado en Spotify.",
-        "en": "The Puerto Rican artist has risen for the second consecutive year as the most listened to artist on Spotify.",
-        "cn": "这位波多黎各艺术家连续第二年成为 Spotify 上收听次数最多的艺术家。",
+        "es": "Su último álbum de estudio fue 2017 '¡México por siempre.",
+        "en": "His last studio album was 2017 'Mexico por siempre.",
+        "cn": "他的最后一张录音室专辑是 2017 年的《Mexico por siempre》。",
         "audio": "./assets/audios/story_7_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Bad Bunny afirma que 2026 le hizo \"crecer como ser humano\"",
-        "en": "Bad Bunny affirms that 2026 made him \"grow as a human being\"",
-        "cn": "坏兔子确认 2026 年让他“作为一个人成长”",
+        "es": "Luis Miguel, novio de Paloma Cuevas, saca nuevo disco, 'Mi gran amor', nueve años después del último",
+        "en": "Luis Miguel, Paloma Cuevas' boyfriend, releases a new album, 'Mi gran amor', nine years after the last one",
+        "cn": "帕洛玛·奎瓦斯 (Paloma Cuevas) 的男友路易斯·米格尔 (Luis Miguel) 在上一张专辑九年后发行了一张新专辑《Mi gran amor》",
         "audio": "./assets/audios/story_7_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "bunny",
+        "word": "miguel",
         "pos": "voc.",
-        "cn": "兔子",
-        "en": "bunny",
-        "example": "El artista puertorriqueño se ha alzado por segundo año consecutivo como el artista más escuchado en Spotify.",
+        "cn": "米格尔",
+        "en": "Miguel",
+        "example": "Su último álbum de estudio fue 2017 '¡México por siempre.",
         "audio": "./assets/audios/vocab_story_7_1.mp3"
       },
       {
-        "word": "afirma",
+        "word": "novio",
         "pos": "voc.",
-        "cn": "肯定",
-        "en": "affirms",
-        "example": "Bad Bunny afirma que 2026 le hizo \"crecer como ser humano\"",
+        "cn": "男朋友",
+        "en": "boyfriend",
+        "example": "Luis Miguel, novio de Paloma Cuevas, saca nuevo disco, 'Mi gran amor', nueve años después del último",
         "audio": "./assets/audios/vocab_story_7_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「bunny」在文中的表达",
-      "detail": "「bunny」在本文语境下表示“兔子”，是地道西语新闻常用表达。"
+      "point": "核心词汇「miguel」在文中的表达",
+      "detail": "「miguel」在本文语境下表示“米格尔”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「bunny」在文中的中文含义是？",
+      "question": "西语单词「miguel」在文中的中文含义是？",
       "options": [
-        "A. 兔子",
+        "A. 米格尔",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「bunny」在此处意为：兔子。"
+      "explanation": "「miguel」在此处意为：米格尔。"
     },
     "audio_full_normal": "./assets/audios/story_7_normal.mp3",
     "audio_full_slow": "./assets/audios/story_7_slow.mp3"
@@ -493,58 +493,58 @@ const DAILY_STORIES = [
     "tag": "生活 / 资讯",
     "date": "2026-12-04",
     "title": {
-      "es": "La juez imputa a la número dos de Marlaska por la entrada masiva de inmigrantes a Ceuta en julio y la cita a declarar el miércoles",
-      "en": "The judge charges Marlaska's number two for the massive entry of immigrants to Ceuta in July and summons her to testify on Wednesday",
-      "cn": "09. 法官指控马拉斯卡的二号人物在七月份大量移民进入休达，并传唤她在周三作证"
+      "es": "Los equilibrios de fiscales y juez: el aforamiento les impide investigar a Sánchez e ir al Supremo exige \"indicios sólidos\"",
+      "en": "The balance of prosecutors and judges: the capacity prevents them from investigating Sánchez and going to the Supreme Court requires \"solid evidence\"",
+      "cn": "09. 检察官和法官的平衡：能力阻止他们调查桑切斯，上最高法院需要“确凿证据”"
     },
-    "intro": "讲师给予她被告身份，因为“这构成了保证”，并要求她就答案作证",
+    "intro": "教练将在一月份听取 Santos Cerdán、Leire Díez 和 Javier Pérez Dolset 的陈述，然后再决定 Sánchez 是否",
     "sentences": [
       {
         "id": 1,
-        "es": "La instructora, que le da condición de imputada porque \"constituye una garantía\", la llama a declarar sobre la respuesta de Interior a los avisos de la Delegación del Gobierno de Ceuta ante la entrada masiva de migrantes a la ciudad autónoma.",
-        "en": "The instructor, who gives her status as a defendant because \"it constitutes a guarantee,\" calls her to testify about the Interior's response to the notices from the Delegation of the Government of Ceuta regarding the massive entry of migrants to the autonomous city.",
-        "cn": "该讲师将她列为被告，因为“这构成了一种保证”，并要求她就内政部对休达政府代表团关于大量移民进入该自治市的通知的反应作证。",
+        "es": "El instructor tomará declaración a Santos Cerdán, Leire Díez y Javier Pérez Dolset en enero, antes de decidir si Sánchez debe ser imputado por el vínculo con las cloacas que le atribuye la UCO.",
+        "en": "The instructor will take statements from Santos Cerdán, Leire Díez and Javier Pérez Dolset in January, before deciding whether Sánchez should be charged for the link with the sewers that the UCO attributes to him.",
+        "cn": "教员将于一月份听取 Santos Cerdán、Leire Díez 和 Javier Pérez Dolset 的陈述，然后决定是否应因 UCO 认定桑切斯与下水道的连接而对桑切斯收取费用。",
         "audio": "./assets/audios/story_9_s1.mp3"
       },
       {
         "id": 2,
-        "es": "La juez imputa a la número dos de Marlaska por la entrada masiva de inmigrantes a Ceuta en julio y la cita a declarar el miércoles",
-        "en": "The judge charges Marlaska's number two for the massive entry of immigrants to Ceuta in July and summons her to testify on Wednesday",
-        "cn": "法官指控马拉斯卡的二号人物在七月份大量移民进入休达，并传唤她在周三作证",
+        "es": "Los equilibrios de fiscales y juez: el aforamiento les impide investigar a Sánchez e ir al Supremo exige \"indicios sólidos\"",
+        "en": "The balance of prosecutors and judges: the capacity prevents them from investigating Sánchez and going to the Supreme Court requires \"solid evidence\"",
+        "cn": "检察官和法官的平衡：能力阻止他们调查桑切斯，上最高法院需要“确凿证据”",
         "audio": "./assets/audios/story_9_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "imputa",
+        "word": "equilibrios",
         "pos": "voc.",
-        "cn": "推算",
-        "en": "impute",
-        "example": "La instructora, que le da condición de imputada porque \"constituye una garantía\", la llama a declarar sobre la respuesta de Interior a los avisos de la Delegación del Gobierno de Ceuta ante la entrada masiva de migrantes a la ciudad autónoma.",
+        "cn": "余额",
+        "en": "balances",
+        "example": "El instructor tomará declaración a Santos Cerdán, Leire Díez y Javier Pérez Dolset en enero, antes de decidir si Sánchez debe ser imputado por el vínculo con las cloacas que le atribuye la UCO.",
         "audio": "./assets/audios/vocab_story_9_1.mp3"
       },
       {
-        "word": "número",
+        "word": "fiscales",
         "pos": "voc.",
-        "cn": "数字",
-        "en": "number",
-        "example": "La juez imputa a la número dos de Marlaska por la entrada masiva de inmigrantes a Ceuta en julio y la cita a declarar el miércoles",
+        "cn": "检察官",
+        "en": "prosecutors",
+        "example": "Los equilibrios de fiscales y juez: el aforamiento les impide investigar a Sánchez e ir al Supremo exige \"indicios sólidos\"",
         "audio": "./assets/audios/vocab_story_9_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「imputa」在文中的表达",
-      "detail": "「imputa」在本文语境下表示“推算”，是地道西语新闻常用表达。"
+      "point": "核心词汇「equilibrios」在文中的表达",
+      "detail": "「equilibrios」在本文语境下表示“余额”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「imputa」在文中的中文含义是？",
+      "question": "西语单词「equilibrios」在文中的中文含义是？",
       "options": [
-        "A. 推算",
+        "A. 余额",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「imputa」在此处意为：推算。"
+      "explanation": "「equilibrios」在此处意为：余额。"
     },
     "audio_full_normal": "./assets/audios/story_9_normal.mp3",
     "audio_full_slow": "./assets/audios/story_9_slow.mp3"
@@ -554,58 +554,58 @@ const DAILY_STORIES = [
     "tag": "生活 / 资讯",
     "date": "2026-12-04",
     "title": {
-      "es": "Marlaska defiende a la número dos de Interior y avisa: \"Todas las resoluciones tienen que estar basadas en la justicia\"",
-      "en": "Marlaska defends the number two of the Interior and warns: \"All resolutions have to be based on justice\"",
-      "cn": "10. 马拉斯卡为内政二号人物辩护并警告：“所有决议都必须基于正义”"
+      "es": "El PSOE se divide por la elección de líder: estos son los que quieren hacerlo antes de los comicios de mayo... y los que quieren después",
+      "en": "The PSOE is divided over the election of leader: these are those who want to do it before the May elections... and those who want to do it after",
+      "cn": "10. 西班牙社会党在领导人选举问题上存在分歧：一些人希望在五月选举之前进行选举……而另一些人则希望在五月选举之后进行选举"
     },
-    "intro": "他为代理总统的角色进行了辩护，并重申他已在发表的声明中明确表明了自己的立场",
+    "intro": "一些人认为联合会的行动是基于他们的选举利益，但另一些人则认为有明确的倾向",
     "sentences": [
       {
         "id": 1,
-        "es": "Ha defendido el papel del presidente en funciones y repitió que ha dejado clara su postura en el comunicado publicado este miércoles.",
-        "en": "He has defended the role of the acting president and repeated that he has made his position clear in the statement published this Wednesday.",
-        "cn": "他为代理总统的角色进行了辩护，并重申他已在本周三发表的声明中明确表明了自己的立场。",
+        "es": "Algunos consideran que que las federaciones se mueven en función de su interés electoral, pero otros ven una clara disputa entre sanchistas y no sanchistas.",
+        "en": "Some consider that the federations move based on their electoral interest, but others see a clear dispute between sanchistas and non-sanchistas.",
+        "cn": "一些人认为联合会的行动是基于他们的选举利益，但另一些人则认为桑奇斯塔和非桑奇斯塔之间存在明显的争议。",
         "audio": "./assets/audios/story_10_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Marlaska defiende a la número dos de Interior y avisa: \"Todas las resoluciones tienen que estar basadas en la justicia\"",
-        "en": "Marlaska defends the number two of the Interior and warns: \"All resolutions have to be based on justice\"",
-        "cn": "马拉斯卡为内政二号人物辩护并警告：“所有决议都必须基于正义”",
+        "es": "El PSOE se divide por la elección de líder: estos son los que quieren hacerlo antes de los comicios de mayo... y los que quieren después",
+        "en": "The PSOE is divided over the election of leader: these are those who want to do it before the May elections... and those who want to do it after",
+        "cn": "西班牙社会党在领导人选举问题上存在分歧：一些人希望在五月选举之前进行选举……而另一些人则希望在五月选举之后进行选举",
         "audio": "./assets/audios/story_10_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "marlaska",
+        "word": "divide",
         "pos": "voc.",
-        "cn": "马拉斯卡",
-        "en": "marlaska",
-        "example": "Ha defendido el papel del presidente en funciones y repitió que ha dejado clara su postura en el comunicado publicado este miércoles.",
+        "cn": "划分",
+        "en": "divide",
+        "example": "Algunos consideran que que las federaciones se mueven en función de su interés electoral, pero otros ven una clara disputa entre sanchistas y no sanchistas.",
         "audio": "./assets/audios/vocab_story_10_1.mp3"
       },
       {
-        "word": "defiende",
+        "word": "elección",
         "pos": "voc.",
-        "cn": "保卫",
-        "en": "defend",
-        "example": "Marlaska defiende a la número dos de Interior y avisa: \"Todas las resoluciones tienen que estar basadas en la justicia\"",
+        "cn": "选择",
+        "en": "choice",
+        "example": "El PSOE se divide por la elección de líder: estos son los que quieren hacerlo antes de los comicios de mayo... y los que quieren después",
         "audio": "./assets/audios/vocab_story_10_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「marlaska」在文中的表达",
-      "detail": "「marlaska」在本文语境下表示“马拉斯卡”，是地道西语新闻常用表达。"
+      "point": "核心词汇「divide」在文中的表达",
+      "detail": "「divide」在本文语境下表示“划分”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「marlaska」在文中的中文含义是？",
+      "question": "西语单词「divide」在文中的中文含义是？",
       "options": [
-        "A. 马拉斯卡",
+        "A. 划分",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「marlaska」在此处意为：马拉斯卡。"
+      "explanation": "「divide」在此处意为：划分。"
     },
     "audio_full_normal": "./assets/audios/story_10_normal.mp3",
     "audio_full_slow": "./assets/audios/story_10_slow.mp3"
