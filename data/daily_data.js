@@ -1,612 +1,612 @@
 // 每日 10 篇西语早报数据包
 const DAILY_STORIES = [
   {
-    "id": "story_1",
-    "tag": "八卦 / 名人",
-    "date": "2026-12-15",
+    "tag": "Cultura Pop",
     "title": {
-      "es": "Penélope Cruz recuerda las burlas por su inglés en sus inicios en Hollywood: \"Me iba al baño, lloraba y volvía fingiendo\"",
-      "en": "Penélope Cruz remembers the ridicule for her English in her early days in Hollywood: \"I would go to the bathroom, cry and come back pretending\"",
-      "cn": "01. 佩内洛普·克鲁兹 (Penélope Cruz) 记得她早年在好莱坞时因英语而受到的嘲笑：“我会去洗手间，哭泣，然后回来假装”"
+      "es": "Shakira lanza nuevo álbum y rompe récords",
+      "en": "Shakira releases a new album and breaks records",
+      "cn": "01. 夏奇拉发布新专辑并打破纪录"
     },
-    "intro": "这位女演员与佩德罗·帕斯卡一起在《综艺》中回忆起她因英国口音而遭受的嘲笑，并为那些捍卫她的人辩护",
+    "intro": "哥伦比亚天后夏奇拉又出新歌了，全球歌迷都非常兴奋。",
     "sentences": [
       {
         "id": 1,
-        "es": "La actriz recuerda en 'Variety', junto a Pedro Pascal, las burlas que sufrió por su acento en inglés y defiende a quienes trabajan en un segundo idioma.",
-        "en": "The actress remembers in 'Variety', along with Pedro Pascal, the ridicule she suffered for her English accent and defends those who work in a second language.",
-        "cn": "这位女演员与佩德罗·帕斯卡一起在《综艺》中回忆起她因英国口音而遭受的嘲笑，并为那些使用第二语言工作的人辩护。",
+        "es": "Shakira ha publicado su nuevo álbum esta semana.",
+        "en": "Shakira has released her new album this week.",
+        "cn": "夏奇拉本周发布了她的新专辑。",
         "audio": "./assets/audios/story_1_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Penélope Cruz recuerda las burlas por su inglés en sus inicios en Hollywood: \"Me iba al baño, lloraba y volvía fingiendo\"",
-        "en": "Penélope Cruz remembers the ridicule for her English in her early days in Hollywood: \"I would go to the bathroom, cry and come back pretending\"",
-        "cn": "佩内洛普·克鲁兹 (Penélope Cruz) 记得她早年在好莱坞时因英语而受到的嘲笑：“我会去洗手间，哭泣，然后回来假装”",
+        "es": "Sus canciones son muy populares en todas las radios.",
+        "en": "Her songs are very popular on all the radio stations.",
+        "cn": "她的歌在所有电台都很受欢迎。",
         "audio": "./assets/audios/story_1_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "penélope",
-        "pos": "voc.",
-        "cn": "佩内洛普",
-        "en": "Penelope",
-        "example": "La actriz recuerda en 'Variety', junto a Pedro Pascal, las burlas que sufrió por su acento en inglés y defiende a quienes trabajan en un segundo idioma.",
+        "word": "publicar",
+        "pos": "v.",
+        "cn": "发布，出版",
+        "en": "to publish/release",
+        "example": "Ella va a publicar un libro pronto.",
         "audio": "./assets/audios/vocab_story_1_1.mp3"
       },
       {
-        "word": "recuerda",
-        "pos": "voc.",
-        "cn": "记住",
-        "en": "remember",
-        "example": "Penélope Cruz recuerda las burlas por su inglés en sus inicios en Hollywood: \"Me iba al baño, lloraba y volvía fingiendo\"",
+        "word": "popular",
+        "pos": "adj.",
+        "cn": "受欢迎的",
+        "en": "popular",
+        "example": "Es un cantante muy popular.",
         "audio": "./assets/audios/vocab_story_1_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「penélope」在文中的表达",
-      "detail": "「penélope」在本文语境下表示“佩内洛普”，是地道西语新闻常用表达。"
+      "point": "现在完成时 (Pretérito Perfecto)",
+      "detail": "用于描述最近发生的动作，结构为 haber + 过去分词。"
     },
     "quiz": {
-      "question": "西语单词「penélope」在文中的中文含义是？",
+      "question": "¿Qué ha hecho Shakira esta semana?",
       "options": [
-        "A. 佩内洛普",
-        "B. 另一个意思",
-        "C. 错误含义"
+        "A. Ha publicado un álbum",
+        "B. Ha comido pizza",
+        "C. Ha viajado a China"
       ],
       "correct_index": 0,
-      "explanation": "「penélope」在此处意为：佩内洛普。"
+      "explanation": "文中明确提到她发布了新专辑。"
     },
+    "id": "story_1",
+    "date": "2026-12-16",
     "audio_full_normal": "./assets/audios/story_1_normal.mp3",
     "audio_full_slow": "./assets/audios/story_1_slow.mp3"
   },
   {
-    "id": "story_2",
-    "tag": "八卦 / 名人",
-    "date": "2026-12-15",
+    "tag": "Deportes",
     "title": {
-      "es": "La Fiscalía pide para José Luis Moreno 56 años y medio de cárcel por usar su fama para generar confianza en los bancos y defraudar",
-      "en": "The Prosecutor's Office requests 56 and a half years in prison for José Luis Moreno for using his fame to generate trust in banks and defraud",
-      "cn": "02. 检察官办公室请求对何塞·路易斯·莫雷诺判处 56 年半监禁，罪名是利用自己的名声赢得银行信任并进行诈骗"
+      "es": "Carlos Alcaraz gana un torneo importante",
+      "en": "Carlos Alcaraz wins a major tournament",
+      "cn": "02. 卡洛斯·阿尔卡拉斯赢得重要赛事"
     },
-    "intro": "就这样，商人获得了“诈骗融资”。他们还指控 H. 涉嫌诈骗数百万美元。",
+    "intro": "西班牙网球小天才阿尔卡拉斯又赢了一场精彩的比赛。",
     "sentences": [
       {
         "id": 1,
-        "es": "De este modo, el empresario conseguía \"financiación fraudulenta\".",
-        "en": "In this way, the businessman obtained \"fraudulent financing.\"",
-        "cn": "就这样，商人获得了“诈骗融资”。",
+        "es": "Carlos Alcaraz juega al tenis de forma increíble.",
+        "en": "Carlos Alcaraz plays tennis in an incredible way.",
+        "cn": "卡洛斯·阿尔卡拉斯打网球的方式令人难以置信。",
         "audio": "./assets/audios/story_2_s1.mp3"
       },
       {
         "id": 2,
-        "es": "También le acusan de un supuesto fraude millonario a Hacienda.",
-        "en": "They also accuse him of alleged million-dollar fraud against the Treasury.",
-        "cn": "他们还指控他涉嫌对财政部进行数百万美元的欺诈。",
+        "es": "Él quiere ser el número uno del mundo.",
+        "en": "He wants to be the world number one.",
+        "cn": "他想成为世界第一。",
         "audio": "./assets/audios/story_2_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "fiscalía",
-        "pos": "voc.",
-        "cn": "检察官办公室",
-        "en": "prosecutor's office",
-        "example": "De este modo, el empresario conseguía \"financiación fraudulenta\".",
+        "word": "tenis",
+        "pos": "n.m.",
+        "cn": "网球",
+        "en": "tennis",
+        "example": "Juego al tenis los sábados.",
         "audio": "./assets/audios/vocab_story_2_1.mp3"
       },
       {
-        "word": "moreno",
-        "pos": "voc.",
-        "cn": "黑暗的",
-        "en": "dark",
-        "example": "También le acusan de un supuesto fraude millonario a Hacienda.",
+        "word": "ganar",
+        "pos": "v.",
+        "cn": "赢，获得",
+        "en": "to win",
+        "example": "Quiero ganar el partido hoy.",
         "audio": "./assets/audios/vocab_story_2_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「fiscalía」在文中的表达",
-      "detail": "「fiscalía」在本文语境下表示“检察官办公室”，是地道西语新闻常用表达。"
+      "point": "动词 querer + inf.",
+      "detail": "querer 后接动词原形表示“想做某事”。"
     },
     "quiz": {
-      "question": "西语单词「fiscalía」在文中的中文含义是？",
+      "question": "¿Qué deporte practica Carlos Alcaraz?",
       "options": [
-        "A. 检察官办公室",
-        "B. 另一个意思",
-        "C. 错误含义"
+        "A. Tenis",
+        "B. Fútbol",
+        "C. Baloncesto"
       ],
       "correct_index": 0,
-      "explanation": "「fiscalía」在此处意为：检察官办公室。"
+      "explanation": "阿尔卡拉斯是一位著名的职业网球运动员。"
     },
+    "id": "story_2",
+    "date": "2026-12-16",
     "audio_full_normal": "./assets/audios/story_2_normal.mp3",
     "audio_full_slow": "./assets/audios/story_2_slow.mp3"
   },
   {
-    "id": "story_3",
-    "tag": "八卦 / 名人",
-    "date": "2026-12-15",
+    "tag": "Gastronomía",
     "title": {
-      "es": "Tania Llasera saca su lado más creativo y se monta un 'Art Attack' navideño con plastilina",
-      "en": "Tania Llasera brings out her most creative side and sets up a Christmas 'Art Attack' with plasticine",
-      "cn": "03. 塔尼亚·拉塞拉 (Tania Llasera) 发挥出她最具创意的一面，用橡皮泥发起圣诞“艺术攻击”"
+      "es": "La hora de la merienda: churros con chocolate",
+      "en": "Snack time: churros with chocolate",
+      "cn": "03. 下午茶时间：西班牙油条配巧克力"
     },
-    "intro": "主持人在社交网络上分享了一个用红白橡皮泥自制的小窍门，不用花钱就能吃到圣诞棒棒糖",
+    "intro": "在西班牙，下午吃油条蘸巧克力是大家最喜欢的传统。",
     "sentences": [
       {
         "id": 1,
-        "es": "La presentadora comparte en redes un truco casero con plastilina roja y blanca para tener piruletas navideñas sin gastar apenas.",
-        "en": "The presenter shares on social networks a homemade trick with red and white plasticine to have Christmas lollipops without spending much.",
-        "cn": "主持人在社交网络上分享了一个用红白橡皮泥自制的小窍门，不用花太多钱就能吃到圣诞棒棒糖。",
+        "es": "A los españoles les encantan los churros con chocolate.",
+        "en": "Spaniards love churros with chocolate.",
+        "cn": "西班牙人非常喜欢吃巧克力油条。",
         "audio": "./assets/audios/story_3_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Tania Llasera saca su lado más creativo y se monta un 'Art Attack' navideño con plastilina",
-        "en": "Tania Llasera brings out her most creative side and sets up a Christmas 'Art Attack' with plasticine",
-        "cn": "塔尼亚·拉塞拉 (Tania Llasera) 发挥出她最具创意的一面，用橡皮泥发起圣诞“艺术攻击”",
+        "es": "Es una merienda deliciosa para el invierno.",
+        "en": "It is a delicious snack for winter.",
+        "cn": "这是冬季美味的下午茶。",
         "audio": "./assets/audios/story_3_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "tania",
-        "pos": "voc.",
-        "cn": "塔尼娅",
-        "en": "tanya",
-        "example": "La presentadora comparte en redes un truco casero con plastilina roja y blanca para tener piruletas navideñas sin gastar apenas.",
+        "word": "merienda",
+        "pos": "n.f.",
+        "cn": "下午茶，点心",
+        "en": "afternoon snack",
+        "example": "Tomo una merienda a las cinco.",
         "audio": "./assets/audios/vocab_story_3_1.mp3"
       },
       {
-        "word": "llasera",
-        "pos": "voc.",
-        "cn": "激光",
-        "en": "laser",
-        "example": "Tania Llasera saca su lado más creativo y se monta un 'Art Attack' navideño con plastilina",
+        "word": "delicioso",
+        "pos": "adj.",
+        "cn": "美味的",
+        "en": "delicious",
+        "example": "Este pastel está delicioso.",
         "audio": "./assets/audios/vocab_story_3_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「tania」在文中的表达",
-      "detail": "「tania」在本文语境下表示“塔尼娅”，是地道西语新闻常用表达。"
+      "point": "Gustar 的用法",
+      "detail": "A + 人称代词 + les + encantan + 名词复数。"
     },
     "quiz": {
-      "question": "西语单词「tania」在文中的中文含义是？",
+      "question": "¿Cuándo se comen churros tradicionalmente?",
       "options": [
-        "A. 塔尼娅",
-        "B. 另一个意思",
-        "C. 错误含义"
+        "A. En la merienda",
+        "B. En el desayuno solo",
+        "C. Nunca"
       ],
       "correct_index": 0,
-      "explanation": "「tania」在此处意为：塔尼娅。"
+      "explanation": "油条通常作为下午茶或早餐食用。"
     },
+    "id": "story_3",
+    "date": "2026-12-16",
     "audio_full_normal": "./assets/audios/story_3_normal.mp3",
     "audio_full_slow": "./assets/audios/story_3_slow.mp3"
   },
   {
-    "id": "story_4",
-    "tag": "体育 / 赛事",
-    "date": "2026-12-15",
+    "tag": "Cultura",
     "title": {
-      "es": "España pierde su quinta final del Mundial sub-17: Italia conquista el título",
-      "en": "Spain loses its fifth final of the U-17 World Cup: Italy wins the title",
-      "cn": "04. 西班牙队第五次输掉U-17世界杯决赛：意大利队夺冠"
+      "es": "El éxito de las series españolas en Netflix",
+      "en": "The success of Spanish series on Netflix",
+      "cn": "04. 西班牙剧集在网飞的热度"
     },
-    "intro": "进球后，西班牙足球队再次濒临失去展示柜上唯一一座奖杯的边缘",
+    "intro": "你知道吗？很多西班牙电视剧在全世界都很火！",
     "sentences": [
       {
         "id": 1,
-        "es": "La selección española de fútbol volvió a quedarse a las puertas del único trofeo que falta en sus vitrinas tras los goles de Jacopo Landi, Diego Perillo y Tomasso Casagrande.",
-        "en": "The Spanish soccer team once again fell short of the only trophy missing from its showcases after the goals of Jacopo Landi, Diego Perillo and Tomasso Casagrande.",
-        "cn": "继雅科波·兰迪、迭戈·佩里洛和托马索·卡萨格兰德的进球后，西班牙足球队再次与展示中唯一缺失的奖杯失之交臂。",
+        "es": "Las series españolas tienen muchos fans en todo el mundo.",
+        "en": "Spanish series have many fans all over the world.",
+        "cn": "西班牙剧集在全世界拥有很多粉丝。",
         "audio": "./assets/audios/story_4_s1.mp3"
       },
       {
         "id": 2,
-        "es": "España pierde su quinta final del Mundial sub-17: Italia conquista el título",
-        "en": "Spain loses its fifth final of the U-17 World Cup: Italy wins the title",
-        "cn": "西班牙队第五次输掉U-17世界杯决赛：意大利队夺冠",
+        "es": "La gente ve estas series para practicar español.",
+        "en": "People watch these series to practice Spanish.",
+        "cn": "人们看这些剧集来练习西班牙语。",
         "audio": "./assets/audios/story_4_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "españa",
-        "pos": "voc.",
-        "cn": "西班牙",
-        "en": "Spain",
-        "example": "La selección española de fútbol volvió a quedarse a las puertas del único trofeo que falta en sus vitrinas tras los goles de Jacopo Landi, Diego Perillo y Tomasso Casagrande.",
+        "word": "serie",
+        "pos": "n.f.",
+        "cn": "电视剧",
+        "en": "series",
+        "example": "Mi serie favorita es muy larga.",
         "audio": "./assets/audios/vocab_story_4_1.mp3"
       },
       {
-        "word": "pierde",
-        "pos": "voc.",
-        "cn": "失去",
-        "en": "lose",
-        "example": "España pierde su quinta final del Mundial sub-17: Italia conquista el título",
+        "word": "mundo",
+        "pos": "n.m.",
+        "cn": "世界",
+        "en": "world",
+        "example": "Viajo por todo el mundo.",
         "audio": "./assets/audios/vocab_story_4_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「españa」在文中的表达",
-      "detail": "「españa」在本文语境下表示“西班牙”，是地道西语新闻常用表达。"
+      "point": "Para + Infinitivo",
+      "detail": "表示目的，意为“为了做某事”。"
     },
     "quiz": {
-      "question": "西语单词「españa」在文中的中文含义是？",
+      "question": "¿Para qué ve la gente series?",
       "options": [
-        "A. 西班牙",
-        "B. 另一个意思",
-        "C. 错误含义"
+        "A. Para practicar español",
+        "B. Para dormir",
+        "C. Para cocinar"
       ],
       "correct_index": 0,
-      "explanation": "「españa」在此处意为：西班牙。"
+      "explanation": "看剧是练习外语的一种好方法。"
     },
+    "id": "story_4",
+    "date": "2026-12-16",
     "audio_full_normal": "./assets/audios/story_4_normal.mp3",
     "audio_full_slow": "./assets/audios/story_4_slow.mp3"
   },
   {
-    "id": "story_5",
-    "tag": "体育 / 赛事",
-    "date": "2026-12-15",
+    "tag": "Tradiciones",
     "title": {
-      "es": "Festival de goles del Real Madrid ante Osasuna para seguir vivo en la pelea por LaLiga",
-      "en": "Festival of Real Madrid goals against Osasuna to stay alive in the fight for LaLiga",
-      "cn": "05. 皇家马德里队对阵奥萨苏纳队的进球让他们在西甲联赛中保持活力"
+      "es": "La fiesta de las tapas en Madrid",
+      "en": "The tapas festival in Madrid",
+      "cn": "05. 马德里的塔帕斯节"
     },
-    "intro": "何塞·穆里尼奥的球队淘汰了罗希略斯队（5-0），尤其是在面对p的下半场非常有效的情况下",
+    "intro": "去西班牙旅游一定要尝试各种各样的塔帕斯（Tapas）。",
     "sentences": [
       {
         "id": 1,
-        "es": "Los de José Mourinho borraron a los rojillos (5-0), sobre todo en una segunda parte de muchísima efectividad de cara a puerta, para volver a sumar tres puntos en el campeonato doméstico.",
-        "en": "José Mourinho's men eliminated the rojillos (5-0), especially in a very effective second half in front of goal, to once again add three points in the domestic championship.",
-        "cn": "何塞·穆里尼奥的球队以 5-0 击败了罗希略斯队，尤其是下半场在球门前的高效表现，再次在国内联赛中加分三分。",
+        "es": "Ir de tapas es una tradición muy divertida.",
+        "en": "Going for tapas is a very fun tradition.",
+        "cn": "去吃塔帕斯是一种非常有趣的传统。",
         "audio": "./assets/audios/story_5_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Festival de goles del Real Madrid ante Osasuna para seguir vivo en la pelea por LaLiga",
-        "en": "Festival of Real Madrid goals against Osasuna to stay alive in the fight for LaLiga",
-        "cn": "皇家马德里队对阵奥萨苏纳队的进球让他们在西甲联赛中保持活力",
+        "es": "Puedes probar comida diferente en cada bar.",
+        "en": "You can try different food in every bar.",
+        "cn": "你可以在每家酒吧品尝不同的食物。",
         "audio": "./assets/audios/story_5_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "festival",
-        "pos": "voc.",
-        "cn": "节日",
-        "en": "festival",
-        "example": "Los de José Mourinho borraron a los rojillos (5-0), sobre todo en una segunda parte de muchísima efectividad de cara a puerta, para volver a sumar tres puntos en el campeonato doméstico.",
+        "word": "probar",
+        "pos": "v.",
+        "cn": "尝试，品尝",
+        "en": "to try/taste",
+        "example": "Quiero probar esta carne.",
         "audio": "./assets/audios/vocab_story_5_1.mp3"
       },
       {
-        "word": "goles",
-        "pos": "voc.",
-        "cn": "目标",
-        "en": "goals",
-        "example": "Festival de goles del Real Madrid ante Osasuna para seguir vivo en la pelea por LaLiga",
+        "word": "tradición",
+        "pos": "n.f.",
+        "cn": "传统",
+        "en": "tradition",
+        "example": "Es una tradición familiar.",
         "audio": "./assets/audios/vocab_story_5_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「festival」在文中的表达",
-      "detail": "「festival」在本文语境下表示“节日”，是地道西语新闻常用表达。"
+      "point": "Poder + Infinitivo",
+      "detail": "表示“能够做某事”。"
     },
     "quiz": {
-      "question": "西语单词「festival」在文中的中文含义是？",
+      "question": "¿Qué puedes hacer en los bares?",
       "options": [
-        "A. 节日",
-        "B. 另一个意思",
-        "C. 错误含义"
+        "A. Probar comida",
+        "B. Dormir",
+        "C. Correr"
       ],
       "correct_index": 0,
-      "explanation": "「festival」在此处意为：节日。"
+      "explanation": "Tapas 是一种西班牙小吃，适合在酒吧品尝。"
     },
+    "id": "story_5",
+    "date": "2026-12-16",
     "audio_full_normal": "./assets/audios/story_5_normal.mp3",
     "audio_full_slow": "./assets/audios/story_5_slow.mp3"
   },
   {
-    "id": "story_6",
-    "tag": "体育 / 赛事",
-    "date": "2026-12-15",
+    "tag": "Música",
     "title": {
-      "es": "El Atlético no pasa del empate ante un combativo Valencia y vuelve a tropezar en Liga",
-      "en": "Atlético does not go beyond a draw against a combative Valencia and stumbles again in the League",
-      "cn": "06. 马竞仅与斗志旺盛的瓦伦西亚战成平局，联赛中再次失利"
+      "es": "Rosalía y su nuevo estilo musical",
+      "en": "Rosalía and her new musical style",
+      "cn": "06. 罗莎莉亚与她的新音乐风格"
     },
-    "intro": "红白队本周日在大都会球场以2-2战平切队。",
+    "intro": "罗莎莉亚改变了弗拉门戈音乐，让它变得更现代。",
     "sentences": [
       {
         "id": 1,
-        "es": "El conjunto rojiblanco empató por 2-2 ante el conjunto che este domingo en el Metropolitano.",
-        "en": "The red and white team drew 2-2 against the Che team this Sunday at the Metropolitano.",
-        "cn": "红白队本周日在大都会球场以2-2战平切队。",
+        "es": "Rosalía mezcla música moderna con flamenco tradicional.",
+        "en": "Rosalía mixes modern music with traditional flamenco.",
+        "cn": "罗莎莉亚将现代音乐与传统弗拉门戈混合在一起。",
         "audio": "./assets/audios/story_6_s1.mp3"
       },
       {
         "id": 2,
-        "es": "El Atlético no pasa del empate ante un combativo Valencia y vuelve a tropezar en Liga",
-        "en": "Atlético does not go beyond a draw against a combative Valencia and stumbles again in the League",
-        "cn": "马竞仅与斗志旺盛的瓦伦西亚战成平局，联赛中再次失利",
+        "es": "Su voz es única y muy especial.",
+        "en": "Her voice is unique and very special.",
+        "cn": "她的声音独特且非常特别。",
         "audio": "./assets/audios/story_6_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "atlético",
-        "pos": "voc.",
-        "cn": "运动的",
-        "en": "athletic",
-        "example": "El conjunto rojiblanco empató por 2-2 ante el conjunto che este domingo en el Metropolitano.",
+        "word": "voz",
+        "pos": "n.f.",
+        "cn": "嗓音",
+        "en": "voice",
+        "example": "Tiene una voz muy bonita.",
         "audio": "./assets/audios/vocab_story_6_1.mp3"
       },
       {
-        "word": "empate",
-        "pos": "voc.",
-        "cn": "画",
-        "en": "draw",
-        "example": "El Atlético no pasa del empate ante un combativo Valencia y vuelve a tropezar en Liga",
+        "word": "mezclar",
+        "pos": "v.",
+        "cn": "混合",
+        "en": "to mix",
+        "example": "Mezclo agua con azúcar.",
         "audio": "./assets/audios/vocab_story_6_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「atlético」在文中的表达",
-      "detail": "「atlético」在本文语境下表示“运动的”，是地道西语新闻常用表达。"
+      "point": "形容词位置",
+      "detail": "形容词通常放在名词后面（如 música moderna）。"
     },
     "quiz": {
-      "question": "西语单词「atlético」在文中的中文含义是？",
+      "question": "¿Qué mezcla Rosalía?",
       "options": [
-        "A. 运动的",
-        "B. 另一个意思",
-        "C. 错误含义"
+        "A. Música moderna y flamenco",
+        "B. Agua y aceite",
+        "C. Libros y música"
       ],
       "correct_index": 0,
-      "explanation": "「atlético」在此处意为：运动的。"
+      "explanation": "罗莎莉亚的音乐特色是融合了传统与现代元素。"
     },
+    "id": "story_6",
+    "date": "2026-12-16",
     "audio_full_normal": "./assets/audios/story_6_normal.mp3",
     "audio_full_slow": "./assets/audios/story_6_slow.mp3"
   },
   {
-    "id": "story_7",
-    "tag": "文化 / 艺术",
-    "date": "2026-12-15",
+    "tag": "Vida cotidiana",
     "title": {
-      "es": "Los Premios Nacionales de Cultura reconocen y aplauden a la compositora fallecida en el tren de Urda, Marisa Manchado",
-      "en": "The National Culture Awards recognize and applaud the composer who died on the Urda train, Marisa Manchado",
-      "cn": "07. 国家文化奖表彰并赞扬在乌尔达火车上去世的作曲家玛丽莎·曼查多"
+      "es": "El horario de los españoles: ¿tarde o temprano?",
+      "en": "The Spanish schedule: late or early?",
+      "cn": "07. 西班牙人的作息：晚还是早？"
     },
-    "intro": "国王们颁发了 60 个奖项，其中包括作家曼努埃尔·里瓦斯 (Manuel Rivas)、哲学家雷梅迪奥斯·扎夫拉 (Remedios Zafra)、主持人乔尔 (Jor)",
+    "intro": "西班牙人的生活节奏比其他国家要晚一些。",
     "sentences": [
       {
         "id": 1,
-        "es": "Los reyes han dado 60 galardones, entre ellos al escritor Manuel Rivas, a la filósofa Remedios Zafra, al presentador Jordi Hurtado y a la periodista deportiva Paloma del Río.",
-        "en": "The kings have given 60 awards, including the writer Manuel Rivas, the philosopher Remedios Zafra, the presenter Jordi Hurtado and the sports journalist Paloma del Río.",
-        "cn": "国王们颁发了 60 个奖项，其中包括作家曼努埃尔·里瓦斯、哲学家雷梅迪奥斯·扎夫拉、主持人乔迪·乌尔塔多和体育记者帕洛玛·德尔·里奥。",
+        "es": "En España, la gente cena tarde, a las nueve o diez.",
+        "en": "In Spain, people eat dinner late, at nine or ten.",
+        "cn": "在西班牙，人们吃晚餐很晚，在九点或十点。",
         "audio": "./assets/audios/story_7_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Los Premios Nacionales de Cultura reconocen y aplauden a la compositora fallecida en el tren de Urda, Marisa Manchado",
-        "en": "The National Culture Awards recognize and applaud the composer who died on the Urda train, Marisa Manchado",
-        "cn": "国家文化奖表彰并赞扬在乌尔达火车上去世的作曲家玛丽莎·曼查多",
+        "es": "Es un horario diferente al de otros países.",
+        "en": "It is a different schedule from other countries.",
+        "cn": "这是一个不同于其他国家的作息时间。",
         "audio": "./assets/audios/story_7_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "premios",
-        "pos": "voc.",
-        "cn": "奖项",
-        "en": "awards",
-        "example": "Los reyes han dado 60 galardones, entre ellos al escritor Manuel Rivas, a la filósofa Remedios Zafra, al presentador Jordi Hurtado y a la periodista deportiva Paloma del Río.",
+        "word": "cenar",
+        "pos": "v.",
+        "cn": "吃晚餐",
+        "en": "to eat dinner",
+        "example": "Ceno con mi familia.",
         "audio": "./assets/audios/vocab_story_7_1.mp3"
       },
       {
-        "word": "nacionales",
-        "pos": "voc.",
-        "cn": "国家的",
-        "en": "national",
-        "example": "Los Premios Nacionales de Cultura reconocen y aplauden a la compositora fallecida en el tren de Urda, Marisa Manchado",
+        "word": "horario",
+        "pos": "n.m.",
+        "cn": "时间表，作息",
+        "en": "schedule",
+        "example": "Tengo un horario apretado.",
         "audio": "./assets/audios/vocab_story_7_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「premios」在文中的表达",
-      "detail": "「premios」在本文语境下表示“奖项”，是地道西语新闻常用表达。"
+      "point": "时间表达",
+      "detail": "使用 'a las' + 时间来表示具体的时刻。"
     },
     "quiz": {
-      "question": "西语单词「premios」在文中的中文含义是？",
+      "question": "¿A qué hora cenan los españoles?",
       "options": [
-        "A. 奖项",
-        "B. 另一个意思",
-        "C. 错误含义"
+        "A. Tarde",
+        "B. Temprano",
+        "C. Al mediodía"
       ],
       "correct_index": 0,
-      "explanation": "「premios」在此处意为：奖项。"
+      "explanation": "西班牙的晚餐时间通常在晚上9点之后。"
     },
+    "id": "story_7",
+    "date": "2026-12-16",
     "audio_full_normal": "./assets/audios/story_7_normal.mp3",
     "audio_full_slow": "./assets/audios/story_7_slow.mp3"
   },
   {
-    "id": "story_8",
-    "tag": "文化 / 艺术",
-    "date": "2026-12-15",
+    "tag": "Curiosidades",
     "title": {
-      "es": "Inés Fernández-Ordóñez, directora de la RAE: \"No me dejaré presionar por ser la primera mujer, pero sé que me examinarán con lupa\"",
-      "en": "Inés Fernández-Ordóñez, director of the RAE: \"I will not let myself be pressured to be the first woman, but I know that they will examine me closely\"",
-      "cn": "08. RAE 主任伊内斯·费尔南德斯-奥尔多涅斯 (Inés Fernández-Ordóñez)：“我不会让自己承受成为第一位女性的压力，但我知道他们会仔细检查我”"
+      "es": "El jamón ibérico: un tesoro español",
+      "en": "Iberian ham: a Spanish treasure",
+      "cn": "08. 伊比利亚火腿：西班牙的瑰宝"
     },
-    "intro": "语言教授，嫁给了一位外科医生，两个女儿的母亲，方言、植物和小说爱好者",
+    "intro": "西班牙的火腿闻名世界，尝过的人都说好。",
     "sentences": [
       {
         "id": 1,
-        "es": "Catedrática de Lengua, casada con un cirujano, madre de dos hijas, amante de los dialectos, de las plantas y de la novela.",
-        "en": "Professor of Language, married to a surgeon, mother of two daughters, lover of dialects, plants and novels.",
-        "cn": "语言教授，嫁给了一位外科医生，两个女儿的母亲，方言、植物和小说的爱好者。",
+        "es": "El jamón ibérico es muy famoso en todo el mundo.",
+        "en": "Iberian ham is very famous all over the world.",
+        "cn": "伊比利亚火腿在全世界都非常出名。",
         "audio": "./assets/audios/story_8_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Así es la responsable de la alta institución.",
-        "en": "This is the person in charge of the high institution.",
-        "cn": "这是高等学府的负责人。",
+        "es": "Es un producto de muy alta calidad.",
+        "en": "It is a very high quality product.",
+        "cn": "这是一种高质量的产品。",
         "audio": "./assets/audios/story_8_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "fernández",
-        "pos": "voc.",
-        "cn": "费尔南德斯",
-        "en": "fernandez",
-        "example": "Catedrática de Lengua, casada con un cirujano, madre de dos hijas, amante de los dialectos, de las plantas y de la novela.",
+        "word": "famoso",
+        "pos": "adj.",
+        "cn": "著名的",
+        "en": "famous",
+        "example": "Madrid es una ciudad famosa.",
         "audio": "./assets/audios/vocab_story_8_1.mp3"
       },
       {
-        "word": "ordóñez",
-        "pos": "voc.",
-        "cn": "奥尔多涅斯",
-        "en": "ordóñez",
-        "example": "Así es la responsable de la alta institución.",
+        "word": "calidad",
+        "pos": "n.f.",
+        "cn": "质量",
+        "en": "quality",
+        "example": "Esta fruta tiene mucha calidad.",
         "audio": "./assets/audios/vocab_story_8_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「fernández」在文中的表达",
-      "detail": "「fernández」在本文语境下表示“费尔南德斯”，是地道西语新闻常用表达。"
+      "point": "Ser 的用法",
+      "detail": "用于描述事物的本质属性（如：火腿是著名的）。"
     },
     "quiz": {
-      "question": "西语单词「fernández」在文中的中文含义是？",
+      "question": "¿Qué es el jamón ibérico?",
       "options": [
-        "A. 费尔南德斯",
-        "B. 另一个意思",
-        "C. 错误含义"
+        "A. Un producto de calidad",
+        "B. Una fruta",
+        "C. Un coche"
       ],
       "correct_index": 0,
-      "explanation": "「fernández」在此处意为：费尔南德斯。"
+      "explanation": "火腿是西班牙著名的美食产品。"
     },
+    "id": "story_8",
+    "date": "2026-12-16",
     "audio_full_normal": "./assets/audios/story_8_normal.mp3",
     "audio_full_slow": "./assets/audios/story_8_slow.mp3"
   },
   {
-    "id": "story_9",
-    "tag": "生活 / 资讯",
-    "date": "2026-12-15",
+    "tag": "Tecnología",
     "title": {
-      "es": "La Audiencia condena a 12 años de cárcel al exministro Jorge Fernández Díaz y a su ex número dos en Interior por la Kitchen",
-      "en": "The Court sentences former Minister Jorge Fernández Díaz and his former number two in the Interior to 12 years in prison for the Kitchen",
-      "cn": "09. 法院因厨房罪判处前部长豪尔赫·费尔南德斯·迪亚斯和他的前内政二号人物 12 年监禁"
+      "es": "Las redes sociales en Latinoamérica",
+      "en": "Social media in Latin America",
+      "cn": "09. 拉丁美洲的社交媒体"
     },
-    "intro": "法院将发现和泄露秘密罪归咎于拉霍伊的前内政部长，他是",
+    "intro": "拉美人非常喜欢使用社交媒体分享生活。",
     "sentences": [
       {
         "id": 1,
-        "es": "El tribunal atribuye al exministro del Interior de Rajoy delitos de descubrimiento y revelación de secretos, uno de encubrimiento y otro de malversación.",
-        "en": "The court attributes crimes of discovery and disclosure of secrets to Rajoy's former Minister of the Interior, one of concealment and another of embezzlement.",
-        "cn": "法院将拉霍伊的前内政部长认定为发现和泄露秘密罪，其中一项是隐瞒罪，另一项是贪污罪。",
+        "es": "En Latinoamérica, todos usan las redes sociales.",
+        "en": "In Latin America, everyone uses social media.",
+        "cn": "在拉丁美洲，每个人都使用社交媒体。",
         "audio": "./assets/audios/story_9_s1.mp3"
       },
       {
         "id": 2,
-        "es": "La Audiencia condena a 12 años de cárcel al exministro Jorge Fernández Díaz y a su ex número dos en Interior por la Kitchen",
-        "en": "The Court sentences former Minister Jorge Fernández Díaz and his former number two in the Interior to 12 years in prison for the Kitchen",
-        "cn": "法院因厨房罪判处前部长豪尔赫·费尔南德斯·迪亚斯和他的前内政二号人物 12 年监禁",
+        "es": "Es la mejor forma de conectar con amigos.",
+        "en": "It is the best way to connect with friends.",
+        "cn": "这是与朋友联系的最佳方式。",
         "audio": "./assets/audios/story_9_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "audiencia",
-        "pos": "voc.",
-        "cn": "观众",
-        "en": "audience",
-        "example": "El tribunal atribuye al exministro del Interior de Rajoy delitos de descubrimiento y revelación de secretos, uno de encubrimiento y otro de malversación.",
+        "word": "redes sociales",
+        "pos": "n.f.pl.",
+        "cn": "社交媒体",
+        "en": "social media",
+        "example": "Uso las redes sociales cada día.",
         "audio": "./assets/audios/vocab_story_9_1.mp3"
       },
       {
-        "word": "condena",
-        "pos": "voc.",
-        "cn": "定罪",
-        "en": "conviction",
-        "example": "La Audiencia condena a 12 años de cárcel al exministro Jorge Fernández Díaz y a su ex número dos en Interior por la Kitchen",
+        "word": "conectar",
+        "pos": "v.",
+        "cn": "连接，联系",
+        "en": "to connect",
+        "example": "Quiero conectar con mis amigos.",
         "audio": "./assets/audios/vocab_story_9_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「audiencia」在文中的表达",
-      "detail": "「audiencia」在本文语境下表示“观众”，是地道西语新闻常用表达。"
+      "point": "定冠词用法",
+      "detail": "Las redes sociales (复数名词前加定冠词)。"
     },
     "quiz": {
-      "question": "西语单词「audiencia」在文中的中文含义是？",
+      "question": "¿Para qué usan las redes sociales?",
       "options": [
-        "A. 观众",
-        "B. 另一个意思",
-        "C. 错误含义"
+        "A. Para conectar con amigos",
+        "B. Para estudiar matemáticas",
+        "C. Para nadar"
       ],
       "correct_index": 0,
-      "explanation": "「audiencia」在此处意为：观众。"
+      "explanation": "社交媒体的主要功能是人际沟通。"
     },
+    "id": "story_9",
+    "date": "2026-12-16",
     "audio_full_normal": "./assets/audios/story_9_normal.mp3",
     "audio_full_slow": "./assets/audios/story_9_slow.mp3"
   },
   {
-    "id": "story_10",
-    "tag": "生活 / 资讯",
-    "date": "2026-12-15",
+    "tag": "Vida cotidiana",
     "title": {
-      "es": "El ciberataque a Redsys afecta a medio millón de tarjetas: cómo saber si la tuya está en riesgo",
-      "en": "The cyberattack on Redsys affects half a million cards: how to know if yours is at risk",
-      "cn": "10. Redsys 上的网络攻击影响了 50 万张卡：如何知道您的卡是否面临风险"
+      "es": "Aprender español es una aventura",
+      "en": "Learning Spanish is an adventure",
+      "cn": "10. 学习西班牙语是一场冒险"
     },
-    "intro": "Redsys 已启动所有行动协议，并加强了其监控、预防和检测系统。",
+    "intro": "学习一门新语言会让你打开新世界的大门。",
     "sentences": [
       {
         "id": 1,
-        "es": "Redsys ha activado todos los protocolos de actuación y ha reforzado sus sistemas de monitorización, prevención y detección.",
-        "en": "Redsys has activated all action protocols and has reinforced its monitoring, prevention and detection systems.",
-        "cn": "Redsys 已启动所有行动协议，并加强了其监控、预防和检测系统。",
+        "es": "Aprender español es divertido y útil.",
+        "en": "Learning Spanish is fun and useful.",
+        "cn": "学习西班牙语既有趣又有用。",
         "audio": "./assets/audios/story_10_s1.mp3"
       },
       {
         "id": 2,
-        "es": "El ciberataque a Redsys afecta a medio millón de tarjetas: cómo saber si la tuya está en riesgo",
-        "en": "The cyberattack on Redsys affects half a million cards: how to know if yours is at risk",
-        "cn": "Redsys 上的网络攻击影响了 50 万张卡：如何知道您的卡是否面临风险",
+        "es": "Puedes hablar con muchas personas nuevas.",
+        "en": "You can talk with many new people.",
+        "cn": "你可以和许多新朋友聊天。",
         "audio": "./assets/audios/story_10_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "ciberataque",
-        "pos": "voc.",
-        "cn": "网络攻击",
-        "en": "cyber attack",
-        "example": "Redsys ha activado todos los protocolos de actuación y ha reforzado sus sistemas de monitorización, prevención y detección.",
+        "word": "aprender",
+        "pos": "v.",
+        "cn": "学习",
+        "en": "to learn",
+        "example": "Quiero aprender español bien.",
         "audio": "./assets/audios/vocab_story_10_1.mp3"
       },
       {
-        "word": "redsys",
-        "pos": "voc.",
-        "cn": "红系统",
-        "en": "redsys",
-        "example": "El ciberataque a Redsys afecta a medio millón de tarjetas: cómo saber si la tuya está en riesgo",
+        "word": "útil",
+        "pos": "adj.",
+        "cn": "有用的",
+        "en": "useful",
+        "example": "Este libro es muy útil.",
         "audio": "./assets/audios/vocab_story_10_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「ciberataque」在文中的表达",
-      "detail": "「ciberataque」在本文语境下表示“网络攻击”，是地道西语新闻常用表达。"
+      "point": "动词原形作主语",
+      "detail": "Aprender (学习) 放在句首作为主语。"
     },
     "quiz": {
-      "question": "西语单词「ciberataque」在文中的中文含义是？",
+      "question": "¿Cómo es aprender español?",
       "options": [
-        "A. 网络攻击",
-        "B. 另一个意思",
-        "C. 错误含义"
+        "A. Divertido y útil",
+        "B. Aburrido",
+        "C. Difícil siempre"
       ],
       "correct_index": 0,
-      "explanation": "「ciberataque」在此处意为：网络攻击。"
+      "explanation": "学习语言是一个积极且有益的过程。"
     },
+    "id": "story_10",
+    "date": "2026-12-16",
     "audio_full_normal": "./assets/audios/story_10_normal.mp3",
     "audio_full_slow": "./assets/audios/story_10_slow.mp3"
   }
