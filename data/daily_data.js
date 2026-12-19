@@ -3,11 +3,11 @@ const DAILY_STORIES = [
   {
     "id": "story_1",
     "tag": "八卦 / 名人",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "title": {
-      "es": "Tu horóscopo diario: viernes 18 de diciembre de 2026",
-      "en": "Your daily horoscope: Friday, December 18, 2026",
-      "cn": "01. 您的每日星座运势：2026 年 12 月 18 日星期五"
+      "es": "Tu horóscopo diario: sábado 19 de diciembre de 2026",
+      "en": "Your daily horoscope: Saturday, December 19, 2026",
+      "cn": "01. 您的每日星座运势：2026 年 12 月 19 日星期六"
     },
     "intro": "在 20minutos.es 中查看昨天、今天和明天的星座运势",
     "sentences": [
@@ -20,9 +20,9 @@ const DAILY_STORIES = [
       },
       {
         "id": 2,
-        "es": "Tu horóscopo diario: viernes 18 de diciembre de 2026",
-        "en": "Your daily horoscope: Friday, December 18, 2026",
-        "cn": "您的每日星座运势：2026 年 12 月 18 日星期五",
+        "es": "Tu horóscopo diario: sábado 19 de diciembre de 2026",
+        "en": "Your daily horoscope: Saturday, December 19, 2026",
+        "cn": "您的每日星座运势：2026 年 12 月 19 日星期六",
         "audio": "./assets/audios/story_1_s2.mp3"
       }
     ],
@@ -40,7 +40,7 @@ const DAILY_STORIES = [
         "pos": "voc.",
         "cn": "日记",
         "en": "diary",
-        "example": "Tu horóscopo diario: viernes 18 de diciembre de 2026",
+        "example": "Tu horóscopo diario: sábado 19 de diciembre de 2026",
         "audio": "./assets/audios/vocab_story_1_2.mp3"
       }
     ],
@@ -64,60 +64,60 @@ const DAILY_STORIES = [
   {
     "id": "story_2",
     "tag": "八卦 / 名人",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "title": {
-      "es": "Tiffani Thiessen (52 años), de 'Salvados por la campana', sube un sugerente vídeo y se hace viral al momento",
-      "en": "Tiffani Thiessen (52 years old), from 'Saved by the Bell', uploads a suggestive video and it instantly goes viral",
-      "cn": "02. 《Saved by the Bell》中的蒂芙尼·蒂森（Tiffani Thiessen，52 岁）上传了一段挑逗性视频，立即在网上疯传"
+      "es": "Elsa Pataky posa desnuda con una serpiente enroscada en su cuerpo tras semanas de rumores de su crisis con Chris Hemsworth",
+      "en": "Elsa Pataky poses naked with a snake coiled around her body after weeks of rumors of her crisis with Chris Hemsworth",
+      "cn": "02. 艾尔莎·帕塔基 (Elsa Pataky) 与克里斯·海姆斯沃斯 (Chris Hemsworth) 的危机传出数周后，她赤身裸体，身上盘绕着一条蛇"
     },
-    "intro": "这位经常上传菜谱内容的女演员将马提尼酒洒在柜台上，然后在柜台上舔它。",
+    "intro": "这位去年夏天 50 岁的马德里女演员为西班牙版《Harper's Ba》杂志拍摄了照片",
     "sentences": [
       {
         "id": 1,
-        "es": "La actriz, que suele subir contenidos de recetas, derrama un martini sobre la encimera y luego lo lame sobre esa superficie.",
-        "en": "The actress, who often uploads recipe content, spills a martini on the counter and then licks it off that surface.",
-        "cn": "这位女演员经常上传食谱内容，她把一杯马提尼酒洒在柜台上，然后把它从柜台上舔掉。",
+        "es": "La actriz madrileña, que el pasado verano cumplió 50 años, ha posado para la edición española de la revista 'Harper's Bazaar'.",
+        "en": "The Madrid actress, who turned 50 last summer, has posed for the Spanish edition of 'Harper's Bazaar' magazine.",
+        "cn": "这位去年夏天 50 岁的马德里女演员为西班牙版《Harper's Bazaar》杂志拍摄了照片。",
         "audio": "./assets/audios/story_2_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Tiffani Thiessen (52 años), de 'Salvados por la campana', sube un sugerente vídeo y se hace viral al momento",
-        "en": "Tiffani Thiessen (52 years old), from 'Saved by the Bell', uploads a suggestive video and it instantly goes viral",
-        "cn": "《Saved by the Bell》中的蒂芙尼·蒂森（Tiffani Thiessen，52 岁）上传了一段挑逗性视频，立即在网上疯传",
+        "es": "Elsa Pataky posa desnuda con una serpiente enroscada en su cuerpo tras semanas de rumores de su crisis con Chris Hemsworth",
+        "en": "Elsa Pataky poses naked with a snake coiled around her body after weeks of rumors of her crisis with Chris Hemsworth",
+        "cn": "艾尔莎·帕塔基 (Elsa Pataky) 与克里斯·海姆斯沃斯 (Chris Hemsworth) 的危机传出数周后，她赤身裸体，身上盘绕着一条蛇",
         "audio": "./assets/audios/story_2_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "tiffani",
+        "word": "pataky",
         "pos": "voc.",
-        "cn": "蒂芙尼",
-        "en": "tiffany",
-        "example": "La actriz, que suele subir contenidos de recetas, derrama un martini sobre la encimera y luego lo lame sobre esa superficie.",
+        "cn": "帕塔基",
+        "en": "pataki",
+        "example": "La actriz madrileña, que el pasado verano cumplió 50 años, ha posado para la edición española de la revista 'Harper's Bazaar'.",
         "audio": "./assets/audios/vocab_story_2_1.mp3"
       },
       {
-        "word": "thiessen",
+        "word": "desnuda",
         "pos": "voc.",
-        "cn": "蒂森",
-        "en": "thiessen",
-        "example": "Tiffani Thiessen (52 años), de 'Salvados por la campana', sube un sugerente vídeo y se hace viral al momento",
+        "cn": "裸",
+        "en": "naked",
+        "example": "Elsa Pataky posa desnuda con una serpiente enroscada en su cuerpo tras semanas de rumores de su crisis con Chris Hemsworth",
         "audio": "./assets/audios/vocab_story_2_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「tiffani」在文中的表达",
-      "detail": "「tiffani」在本文语境下表示“蒂芙尼”，是地道西语新闻常用表达。"
+      "point": "核心词汇「pataky」在文中的表达",
+      "detail": "「pataky」在本文语境下表示“帕塔基”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「tiffani」在文中的中文含义是？",
+      "question": "西语单词「pataky」在文中的中文含义是？",
       "options": [
-        "A. 蒂芙尼",
+        "A. 帕塔基",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「tiffani」在此处意为：蒂芙尼。"
+      "explanation": "「pataky」在此处意为：帕塔基。"
     },
     "audio_full_normal": "./assets/audios/story_2_normal.mp3",
     "audio_full_slow": "./assets/audios/story_2_slow.mp3"
@@ -125,60 +125,60 @@ const DAILY_STORIES = [
   {
     "id": "story_3",
     "tag": "八卦 / 名人",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "title": {
-      "es": "Antonio de la Torre viaja en el AVE Madrid-Sevilla tras su reapertura: \"Un sistema de más trenes, más barato... genera los accidentes\"",
-      "en": "Antonio de la Torre travels on the Madrid-Seville AVE after its reopening: \"A system of more trains, cheaper... generates accidents\"",
-      "cn": "03. 安东尼奥·德拉托雷 (Antonio de la Torre) 在重新开放后乘坐马德里-塞维利亚 AVE 出行：“火车数量更多、价格更便宜……会引发事故”"
+      "es": "Robert Moore, el párroco galés que se ha hecho viral en Facebook por su belleza: \"De repente, me he vuelto religiosa\"",
+      "en": "Robert Moore, the Welsh priest who has gone viral on Facebook for his beauty: \"Suddenly, I have become religious\"",
+      "cn": "03. 因美貌而在 Facebook 上走红的威尔士神父罗伯特·摩尔 (Robert Moore)：“突然之间，我变得虔诚起来”"
     },
-    "intro": "这位演员承认，他一直“冷静”，因为他相信“生活”，但他也借此机会质疑",
+    "intro": "一本关于圣诞节弥撒的无辜出版物使这位牧师成为英国的名人。",
     "sentences": [
       {
         "id": 1,
-        "es": "El actor ha reconocido que ha ido \"tranquilo\" porque confía \"en la vida\", pero también ha aprovechado para cuestionar ciertos aspectos sociales.",
-        "en": "The actor has acknowledged that he has been \"calm\" because he trusts \"in life\", but he has also taken the opportunity to question certain social aspects.",
-        "cn": "这位演员承认，他一直很“平静”，因为他相信“生活”，但他也借此机会质疑某些社会方面。",
+        "es": "Una inocente publicación sobre una misa cantada por Navidad ha convertido al párroco en una celebridad en Reino Unido.",
+        "en": "An innocent publication about a mass sung at Christmas has turned the priest into a celebrity in the United Kingdom.",
+        "cn": "一本关于圣诞节弥撒的无辜出版物使这位牧师成为英国的名人。",
         "audio": "./assets/audios/story_3_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Antonio de la Torre viaja en el AVE Madrid-Sevilla tras su reapertura: \"Un sistema de más trenes, más barato... genera los accidentes\"",
-        "en": "Antonio de la Torre travels on the Madrid-Seville AVE after its reopening: \"A system of more trains, cheaper... generates accidents\"",
-        "cn": "安东尼奥·德拉托雷 (Antonio de la Torre) 在重新开放后乘坐马德里-塞维利亚 AVE 出行：“火车数量更多、价格更便宜……会引发事故”",
+        "es": "Robert Moore, el párroco galés que se ha hecho viral en Facebook por su belleza: \"De repente, me he vuelto religiosa\"",
+        "en": "Robert Moore, the Welsh priest who has gone viral on Facebook for his beauty: \"Suddenly, I have become religious\"",
+        "cn": "因美貌而在 Facebook 上走红的威尔士神父罗伯特·摩尔 (Robert Moore)：“突然之间，我变得虔诚起来”",
         "audio": "./assets/audios/story_3_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "antonio",
+        "word": "robert",
         "pos": "voc.",
-        "cn": "安东尼奥",
-        "en": "antonio",
-        "example": "El actor ha reconocido que ha ido \"tranquilo\" porque confía \"en la vida\", pero también ha aprovechado para cuestionar ciertos aspectos sociales.",
+        "cn": "罗伯特",
+        "en": "robert",
+        "example": "Una inocente publicación sobre una misa cantada por Navidad ha convertido al párroco en una celebridad en Reino Unido.",
         "audio": "./assets/audios/vocab_story_3_1.mp3"
       },
       {
-        "word": "torre",
+        "word": "moore",
         "pos": "voc.",
-        "cn": "塔",
-        "en": "tower",
-        "example": "Antonio de la Torre viaja en el AVE Madrid-Sevilla tras su reapertura: \"Un sistema de más trenes, más barato... genera los accidentes\"",
+        "cn": "摩尔",
+        "en": "Moore",
+        "example": "Robert Moore, el párroco galés que se ha hecho viral en Facebook por su belleza: \"De repente, me he vuelto religiosa\"",
         "audio": "./assets/audios/vocab_story_3_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「antonio」在文中的表达",
-      "detail": "「antonio」在本文语境下表示“安东尼奥”，是地道西语新闻常用表达。"
+      "point": "核心词汇「robert」在文中的表达",
+      "detail": "「robert」在本文语境下表示“罗伯特”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「antonio」在文中的中文含义是？",
+      "question": "西语单词「robert」在文中的中文含义是？",
       "options": [
-        "A. 安东尼奥",
+        "A. 罗伯特",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「antonio」在此处意为：安东尼奥。"
+      "explanation": "「robert」在此处意为：罗伯特。"
     },
     "audio_full_normal": "./assets/audios/story_3_normal.mp3",
     "audio_full_slow": "./assets/audios/story_3_slow.mp3"
@@ -186,60 +186,60 @@ const DAILY_STORIES = [
   {
     "id": "story_4",
     "tag": "体育 / 赛事",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "title": {
-      "es": "Roban en la casa de Jules Koundé, jugador del Barça: el vigilante detectó a dos ladrones en su domicilio",
-      "en": "The house of Jules Koundé, Barça player, is robbed: the security guard detected two thieves in his home",
-      "cn": "04. 巴萨球员儒勒·孔代 (Jules Koundé) 的家遭到抢劫：保安在他的家中发现了两名小偷"
+      "es": "Sporting-Barça, Europa-Real Madrid, Rayo Majadahonda-Atlético y Antequera-Real Sociedad, en octavos de la Copa del Rey",
+      "en": "Sporting-Barça, Europa-Real Madrid, Rayo Majadahonda-Atlético and Antequera-Real Sociedad, in the round of 16 of the Copa del Rey",
+      "cn": "04. 国王杯 16 强赛，葡萄牙竞技队-巴萨队、欧罗巴队-皇家马德里队、马亚达洪达队-马德里竞技队、安特克拉队-皇家社会队"
     },
-    "intro": "袭击事件发生在晚上 9:00 左右。这个星期三。",
+    "intro": "皇家马德里、巴塞罗那、马德里竞技或皇家社会将对阵排名较低的球队",
     "sentences": [
       {
         "id": 1,
-        "es": "El asalto se produjo sobre las 21.",
-        "en": "The assault occurred around 9 p.m.",
-        "cn": "袭击事件发生在晚上 9 点左右。",
+        "es": "Real Madrid, FC Barcelona, Atlético de Madrid o Real Sociedad se enfrentarán a los equipos de menor categoría clasificados.",
+        "en": "Real Madrid, FC Barcelona, ​​Atlético de Madrid or Real Sociedad will face the lower ranked teams.",
+        "cn": "皇家马德里、巴塞罗那、马德里竞技或皇家社会将对阵排名较低的球队。",
         "audio": "./assets/audios/story_4_s1.mp3"
       },
       {
         "id": 2,
-        "es": "00 horas de este miércoles.",
-        "en": "00 hours this Wednesday.",
-        "cn": "本周三 0 点。",
+        "es": "Sporting-Barça, Europa-Real Madrid, Rayo Majadahonda-Atlético y Antequera-Real Sociedad, en octavos de la Copa del Rey",
+        "en": "Sporting-Barça, Europa-Real Madrid, Rayo Majadahonda-Atlético and Antequera-Real Sociedad, in the round of 16 of the Copa del Rey",
+        "cn": "国王杯 16 强赛，葡萄牙竞技队-巴萨队、欧罗巴队-皇家马德里队、马亚达洪达队-马德里竞技队、安特克拉队-皇家社会队",
         "audio": "./assets/audios/story_4_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "roban",
+        "word": "sporting",
         "pos": "voc.",
-        "cn": "他们偷窃",
-        "en": "they steal",
-        "example": "El asalto se produjo sobre las 21.",
+        "cn": "体育运动",
+        "en": "sporting",
+        "example": "Real Madrid, FC Barcelona, Atlético de Madrid o Real Sociedad se enfrentarán a los equipos de menor categoría clasificados.",
         "audio": "./assets/audios/vocab_story_4_1.mp3"
       },
       {
-        "word": "jules",
+        "word": "europa",
         "pos": "voc.",
-        "cn": "儒勒",
-        "en": "jules",
-        "example": "00 horas de este miércoles.",
+        "cn": "欧洲",
+        "en": "Europe",
+        "example": "Sporting-Barça, Europa-Real Madrid, Rayo Majadahonda-Atlético y Antequera-Real Sociedad, en octavos de la Copa del Rey",
         "audio": "./assets/audios/vocab_story_4_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「roban」在文中的表达",
-      "detail": "「roban」在本文语境下表示“他们偷窃”，是地道西语新闻常用表达。"
+      "point": "核心词汇「sporting」在文中的表达",
+      "detail": "「sporting」在本文语境下表示“体育运动”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「roban」在文中的中文含义是？",
+      "question": "西语单词「sporting」在文中的中文含义是？",
       "options": [
-        "A. 他们偷窃",
+        "A. 体育运动",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「roban」在此处意为：他们偷窃。"
+      "explanation": "「sporting」在此处意为：体育运动。"
     },
     "audio_full_normal": "./assets/audios/story_4_normal.mp3",
     "audio_full_slow": "./assets/audios/story_4_slow.mp3"
@@ -247,60 +247,60 @@ const DAILY_STORIES = [
   {
     "id": "story_5",
     "tag": "体育 / 赛事",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "title": {
-      "es": "El Real Madrid se lo toma en serio ante el Real Ávila y se mete en los octavos de Copa del Rey",
-      "en": "Real Madrid takes it seriously against Real Ávila and enters the round of 16 of the Copa del Rey",
-      "cn": "05. 皇马认真对待皇家阿维拉，进入国王杯16强"
+      "es": "Óscar Freire niega los hechos y asegura que es \"inocente\" tras acordarse su ingreso en prisión: \"Cree que la víctima ha sido él\"",
+      "en": "Óscar Freire denies the facts and assures that he is \"innocent\" after agreeing to his imprisonment: \"He believes that the victim was him\"",
+      "cn": "05. 奥斯卡·弗莱雷否认事实，并在同意入狱后保证自己“无罪”：“他相信受害者就是他”"
     },
-    "intro": "白队以1-3击败皇家阿维拉队，锁定杯赛16强席位。",
+    "intro": "这位前坎塔布连自行车手于 12 月 18 日星期五在法官面前的陈述中否认了事实。",
     "sentences": [
       {
         "id": 1,
-        "es": "El club blanco venció por 1-3 al Real Ávila y selló el pase a los octavos de Copa.",
-        "en": "The white club beat Real Ávila 1-3 and sealed their place in the round of 16 of the Cup.",
-        "cn": "白队以1-3击败皇家阿维拉队，锁定杯赛16强席位。",
+        "es": "El exciclista cántabro negó los hechos en su declaración ante el juez este viernes 18 de diciembre.",
+        "en": "The former Cantabrian cyclist denied the facts in his statement before the judge this Friday, December 18.",
+        "cn": "这位前坎塔布连自行车手于 12 月 18 日星期五在法官面前的陈述中否认了事实。",
         "audio": "./assets/audios/story_5_s1.mp3"
       },
       {
         "id": 2,
-        "es": "El Real Madrid se lo toma en serio ante el Real Ávila y se mete en los octavos de Copa del Rey",
-        "en": "Real Madrid takes it seriously against Real Ávila and enters the round of 16 of the Copa del Rey",
-        "cn": "皇马认真对待皇家阿维拉，进入国王杯16强",
+        "es": "Óscar Freire niega los hechos y asegura que es \"inocente\" tras acordarse su ingreso en prisión: \"Cree que la víctima ha sido él\"",
+        "en": "Óscar Freire denies the facts and assures that he is \"innocent\" after agreeing to his imprisonment: \"He believes that the victim was him\"",
+        "cn": "奥斯卡·弗莱雷否认事实，并在同意入狱后保证自己“无罪”：“他相信受害者就是他”",
         "audio": "./assets/audios/story_5_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "madrid",
+        "word": "óscar",
         "pos": "voc.",
-        "cn": "马德里",
-        "en": "Madrid",
-        "example": "El club blanco venció por 1-3 al Real Ávila y selló el pase a los octavos de Copa.",
+        "cn": "奥斯卡",
+        "en": "oscar",
+        "example": "El exciclista cántabro negó los hechos en su declaración ante el juez este viernes 18 de diciembre.",
         "audio": "./assets/audios/vocab_story_5_1.mp3"
       },
       {
-        "word": "serio",
+        "word": "freire",
         "pos": "voc.",
-        "cn": "严肃的",
-        "en": "Serious",
-        "example": "El Real Madrid se lo toma en serio ante el Real Ávila y se mete en los octavos de Copa del Rey",
+        "cn": "弗莱雷",
+        "en": "freire",
+        "example": "Óscar Freire niega los hechos y asegura que es \"inocente\" tras acordarse su ingreso en prisión: \"Cree que la víctima ha sido él\"",
         "audio": "./assets/audios/vocab_story_5_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「madrid」在文中的表达",
-      "detail": "「madrid」在本文语境下表示“马德里”，是地道西语新闻常用表达。"
+      "point": "核心词汇「óscar」在文中的表达",
+      "detail": "「óscar」在本文语境下表示“奥斯卡”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「madrid」在文中的中文含义是？",
+      "question": "西语单词「óscar」在文中的中文含义是？",
       "options": [
-        "A. 马德里",
+        "A. 奥斯卡",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「madrid」在此处意为：马德里。"
+      "explanation": "「óscar」在此处意为：奥斯卡。"
     },
     "audio_full_normal": "./assets/audios/story_5_normal.mp3",
     "audio_full_slow": "./assets/audios/story_5_slow.mp3"
@@ -308,60 +308,60 @@ const DAILY_STORIES = [
   {
     "id": "story_6",
     "tag": "体育 / 赛事",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "title": {
-      "es": "Así fue la presunta agresión de Óscar Freire a su exmujer y a un hombre en la casa de ella: sangre, objetos rotos y todo revuelto",
-      "en": "This was the alleged attack by Óscar Freire on his ex-wife and a man in her house: blood, broken objects and everything mixed up",
-      "cn": "06. 这是奥斯卡·弗莱雷据称对他的前妻和她家里的一名男子的袭击：血迹、破碎的物体和一切都混杂在一起"
+      "es": "Del \"me quiero ir\" al abrazo entre Endrick y José Mourinho en la comida navideña del Real Madrid: risas y buen ambiente entre ambos",
+      "en": "From \"I want to go\" to the hug between Endrick and José Mourinho at the Real Madrid Christmas lunch: laughter and good atmosphere between both",
+      "cn": "06. 从“我想去”到恩德里克和何塞·穆里尼奥在皇家马德里圣诞午餐会上的拥抱：两人之间充满欢笑和良好的氛围"
     },
-    "intro": "这名前自行车手因涉嫌参与这些事件而被捕，并被转移到国民警卫队办公室。",
+    "intro": "葡萄牙人和巴西人在白队传统的圣诞大餐中成为了当天的主角。",
     "sentences": [
       {
         "id": 1,
-        "es": "El exciclista ha sido detenido por presunta implicación en los hechos y traslado a las dependencias de la Guardia Civil de Torrelavega.",
-        "en": "The former cyclist has been arrested for alleged involvement in the events and transferred to the Torrelavega Civil Guard headquarters.",
-        "cn": "这名前自行车手因涉嫌参与这些事件而被捕，并被转移到托雷拉韦加国民警卫队总部。",
+        "es": "El luso y el brasileño protagonizaron la imagen de la jornada en la comida tradicional navideña del club blanco.",
+        "en": "The Portuguese and the Brazilian starred in the image of the day at the white club's traditional Christmas meal.",
+        "cn": "葡萄牙人和巴西人在白队传统的圣诞大餐中成为了当天的主角。",
         "audio": "./assets/audios/story_6_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Así fue la presunta agresión de Óscar Freire a su exmujer y a un hombre en la casa de ella: sangre, objetos rotos y todo revuelto",
-        "en": "This was the alleged attack by Óscar Freire on his ex-wife and a man in her house: blood, broken objects and everything mixed up",
-        "cn": "这是奥斯卡·弗莱雷据称对他的前妻和她家里的一名男子的袭击：血迹、破碎的物体和一切都混杂在一起",
+        "es": "Del \"me quiero ir\" al abrazo entre Endrick y José Mourinho en la comida navideña del Real Madrid: risas y buen ambiente entre ambos",
+        "en": "From \"I want to go\" to the hug between Endrick and José Mourinho at the Real Madrid Christmas lunch: laughter and good atmosphere between both",
+        "cn": "从“我想去”到恩德里克和何塞·穆里尼奥在皇家马德里圣诞午餐会上的拥抱：两人之间充满欢笑和良好的氛围",
         "audio": "./assets/audios/story_6_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "presunta",
+        "word": "quiero",
         "pos": "voc.",
-        "cn": "据称",
-        "en": "alleged",
-        "example": "El exciclista ha sido detenido por presunta implicación en los hechos y traslado a las dependencias de la Guardia Civil de Torrelavega.",
+        "cn": "想要",
+        "en": "wanna",
+        "example": "El luso y el brasileño protagonizaron la imagen de la jornada en la comida tradicional navideña del club blanco.",
         "audio": "./assets/audios/vocab_story_6_1.mp3"
       },
       {
-        "word": "agresión",
+        "word": "abrazo",
         "pos": "voc.",
-        "cn": "突击",
-        "en": "assault",
-        "example": "Así fue la presunta agresión de Óscar Freire a su exmujer y a un hombre en la casa de ella: sangre, objetos rotos y todo revuelto",
+        "cn": "拥抱",
+        "en": "hug",
+        "example": "Del \"me quiero ir\" al abrazo entre Endrick y José Mourinho en la comida navideña del Real Madrid: risas y buen ambiente entre ambos",
         "audio": "./assets/audios/vocab_story_6_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「presunta」在文中的表达",
-      "detail": "「presunta」在本文语境下表示“据称”，是地道西语新闻常用表达。"
+      "point": "核心词汇「quiero」在文中的表达",
+      "detail": "「quiero」在本文语境下表示“想要”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「presunta」在文中的中文含义是？",
+      "question": "西语单词「quiero」在文中的中文含义是？",
       "options": [
-        "A. 据称",
+        "A. 想要",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「presunta」在此处意为：据称。"
+      "explanation": "「quiero」在此处意为：想要。"
     },
     "audio_full_normal": "./assets/audios/story_6_normal.mp3",
     "audio_full_slow": "./assets/audios/story_6_slow.mp3"
@@ -369,60 +369,60 @@ const DAILY_STORIES = [
   {
     "id": "story_7",
     "tag": "文化 / 艺术",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "title": {
-      "es": "Robbie Williams, Queens of the Stone Age, Morat, Becky G y Siloé encabezan el cartel del O Son Do Camiño 2027",
-      "en": "Robbie Williams, Queens of the Stone Age, Morat, Becky G and Siloé head the line-up for O Son Do Camiño 2027",
-      "cn": "07. Robbie Williams、Queens of the Stone Age、Morat、Becky G 和 Siloé 领衔参加 2027 年 O Son Do Camiño 比赛"
+      "es": "Tom Morello encabeza el cartel de la décima edición del festival BBK Legends Bilbao",
+      "en": "Tom Morello heads the poster of the tenth edition of the BBK Legends Bilbao festival",
+      "cn": "07. 第十届 BBK 传奇毕尔巴鄂节海报由汤姆·莫雷洛 (Tom Morello) 领衔主演"
     },
-    "intro": "该节日将于 6 月 17 日、18 日和 19 日周末庆祝其十周年，可购买门票",
+    "intro": "这位美国音乐家将因此恢复他在上一版本中无法提供的“表演”。",
     "sentences": [
       {
         "id": 1,
-        "es": "El festival celebra su décimo aniversario durante el fin de semana del 17, 18 y 19 de junio y los abonos podrán comprarse a partir del lunes 21 de diciembre.",
-        "en": "The festival celebrates its tenth anniversary during the weekend of June 17, 18 and 19 and tickets can be purchased from Monday, December 21.",
-        "cn": "该节日将于 6 月 17 日、18 日和 19 日周末庆祝其十周年，门票可从 12 月 21 日星期一开始购买。",
+        "es": "El músico estadounidense recuperará así el 'show' que no pudo ofrecer en la edición anterior.",
+        "en": "The American musician will thus recover the 'show' that he could not offer in the previous edition.",
+        "cn": "这位美国音乐家将因此恢复他在上一版本中无法提供的“表演”。",
         "audio": "./assets/audios/story_7_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Robbie Williams, Queens of the Stone Age, Morat, Becky G y Siloé encabezan el cartel del O Son Do Camiño 2027",
-        "en": "Robbie Williams, Queens of the Stone Age, Morat, Becky G and Siloé head the line-up for O Son Do Camiño 2027",
-        "cn": "Robbie Williams、Queens of the Stone Age、Morat、Becky G 和 Siloé 领衔参加 2027 年 O Son Do Camiño 比赛",
+        "es": "Tom Morello encabeza el cartel de la décima edición del festival BBK Legends Bilbao",
+        "en": "Tom Morello heads the poster of the tenth edition of the BBK Legends Bilbao festival",
+        "cn": "第十届 BBK 传奇毕尔巴鄂节海报由汤姆·莫雷洛 (Tom Morello) 领衔主演",
         "audio": "./assets/audios/story_7_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "robbie",
+        "word": "morello",
         "pos": "voc.",
-        "cn": "罗比",
-        "en": "robbie",
-        "example": "El festival celebra su décimo aniversario durante el fin de semana del 17, 18 y 19 de junio y los abonos podrán comprarse a partir del lunes 21 de diciembre.",
+        "cn": "莫雷洛",
+        "en": "morello",
+        "example": "El músico estadounidense recuperará así el 'show' que no pudo ofrecer en la edición anterior.",
         "audio": "./assets/audios/vocab_story_7_1.mp3"
       },
       {
-        "word": "williams",
+        "word": "encabeza",
         "pos": "voc.",
-        "cn": "威廉斯",
-        "en": "williams",
-        "example": "Robbie Williams, Queens of the Stone Age, Morat, Becky G y Siloé encabezan el cartel del O Son Do Camiño 2027",
+        "cn": "头",
+        "en": "heads",
+        "example": "Tom Morello encabeza el cartel de la décima edición del festival BBK Legends Bilbao",
         "audio": "./assets/audios/vocab_story_7_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「robbie」在文中的表达",
-      "detail": "「robbie」在本文语境下表示“罗比”，是地道西语新闻常用表达。"
+      "point": "核心词汇「morello」在文中的表达",
+      "detail": "「morello」在本文语境下表示“莫雷洛”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「robbie」在文中的中文含义是？",
+      "question": "西语单词「morello」在文中的中文含义是？",
       "options": [
-        "A. 罗比",
+        "A. 莫雷洛",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「robbie」在此处意为：罗比。"
+      "explanation": "「morello」在此处意为：莫雷洛。"
     },
     "audio_full_normal": "./assets/audios/story_7_normal.mp3",
     "audio_full_slow": "./assets/audios/story_7_slow.mp3"
@@ -430,60 +430,60 @@ const DAILY_STORIES = [
   {
     "id": "story_8",
     "tag": "文化 / 艺术",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "title": {
-      "es": "Dellafuente vende en una hora las entradas de cinco conciertos en dos días en el Movistar Arena",
-      "en": "Dellafuente sells tickets for five concerts in two days at the Movistar Arena in one hour",
-      "cn": "08. Dellafuente 在 Movistar Arena 一小时内售出两天内五场音乐会的门票"
+      "es": "Eduardo Mendoza gana el Francisco Umbral por 'La intriga del funeral inconveniente': \"Estoy más contento que unas pascuas\"",
+      "en": "Eduardo Mendoza wins the Francisco Umbral for 'The Intrigue of the Inconvenient Funeral': \"I'm happier than Easter\"",
+      "cn": "08. 爱德华多·门多萨 (Eduardo Mendoza) 凭借《不便葬礼的阴谋》赢得弗朗西斯科·乌布拉尔奖 (Francisco Umbral)：“我比复活节更快乐”"
     },
-    "intro": "这位格拉纳达人成为第一位在马德里场馆一天内举办两场音乐会的艺术家",
+    "intro": "塞万提斯和阿斯图里亚斯公主文学奖是该奖项的最新获奖者，该奖项自 2011 年开始设立。",
     "sentences": [
       {
         "id": 1,
-        "es": "El granadino se convierte en el primer artista en celebrar dos conciertos en un solo día en el recinto madrileño, el cual es también la primera vez que ofrece esta fórmula.",
-        "en": "The Granada native becomes the first artist to hold two concerts in a single day at the Madrid venue, which is also the first time it offers this formula.",
-        "cn": "这位格拉纳达人成为第一位在马德里场馆一天内举办两场音乐会的艺术家，这也是马德里首次提供这种模式。",
+        "es": "El Cervantes y Princesa de Asturias de las Letras es el último premiado por un galardón que lleva desde 2011.",
+        "en": "The Cervantes and Princess of Asturias of Literature is the latest recipient of an award that has been in place since 2011.",
+        "cn": "塞万提斯和阿斯图里亚斯公主文学奖是该奖项的最新获奖者，该奖项自 2011 年开始设立。",
         "audio": "./assets/audios/story_8_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Dellafuente vende en una hora las entradas de cinco conciertos en dos días en el Movistar Arena",
-        "en": "Dellafuente sells tickets for five concerts in two days at the Movistar Arena in one hour",
-        "cn": "Dellafuente 在 Movistar Arena 一小时内售出两天内五场音乐会的门票",
+        "es": "Eduardo Mendoza gana el Francisco Umbral por 'La intriga del funeral inconveniente': \"Estoy más contento que unas pascuas\"",
+        "en": "Eduardo Mendoza wins the Francisco Umbral for 'The Intrigue of the Inconvenient Funeral': \"I'm happier than Easter\"",
+        "cn": "爱德华多·门多萨 (Eduardo Mendoza) 凭借《不便葬礼的阴谋》赢得弗朗西斯科·乌布拉尔奖 (Francisco Umbral)：“我比复活节更快乐”",
         "audio": "./assets/audios/story_8_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "dellafuente",
+        "word": "eduardo",
         "pos": "voc.",
-        "cn": "德拉丰特",
-        "en": "dellafuente",
-        "example": "El granadino se convierte en el primer artista en celebrar dos conciertos en un solo día en el recinto madrileño, el cual es también la primera vez que ofrece esta fórmula.",
+        "cn": "爱德华",
+        "en": "edward",
+        "example": "El Cervantes y Princesa de Asturias de las Letras es el último premiado por un galardón que lleva desde 2011.",
         "audio": "./assets/audios/vocab_story_8_1.mp3"
       },
       {
-        "word": "vende",
+        "word": "mendoza",
         "pos": "voc.",
-        "cn": "卖",
-        "en": "sell",
-        "example": "Dellafuente vende en una hora las entradas de cinco conciertos en dos días en el Movistar Arena",
+        "cn": "门多萨",
+        "en": "mendoza",
+        "example": "Eduardo Mendoza gana el Francisco Umbral por 'La intriga del funeral inconveniente': \"Estoy más contento que unas pascuas\"",
         "audio": "./assets/audios/vocab_story_8_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「dellafuente」在文中的表达",
-      "detail": "「dellafuente」在本文语境下表示“德拉丰特”，是地道西语新闻常用表达。"
+      "point": "核心词汇「eduardo」在文中的表达",
+      "detail": "「eduardo」在本文语境下表示“爱德华”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「dellafuente」在文中的中文含义是？",
+      "question": "西语单词「eduardo」在文中的中文含义是？",
       "options": [
-        "A. 德拉丰特",
+        "A. 爱德华",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「dellafuente」在此处意为：德拉丰特。"
+      "explanation": "「eduardo」在此处意为：爱德华。"
     },
     "audio_full_normal": "./assets/audios/story_8_normal.mp3",
     "audio_full_slow": "./assets/audios/story_8_slow.mp3"
@@ -491,60 +491,60 @@ const DAILY_STORIES = [
   {
     "id": "story_9",
     "tag": "生活 / 资讯",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "title": {
-      "es": "La reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz",
-      "en": "The meeting for the transfer ends amid criticism from PP and Vox due to lack of information and silence from Moncloa regarding García Ortiz",
-      "cn": "09. 转会会议在 PP 和 Vox 的批评中结束，原因是蒙克洛亚对加西亚·奥尔蒂斯缺乏信息且保持沉默。"
+      "es": "El Gobierno envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI",
+      "en": "The Government sends PP and Vox 28 documents of 2,200 pages for the transfer of powers, but leaves out CNI reports",
+      "cn": "09. 政府向PP和Vox发送了28份2,200页的权力移交文件，但没有留下CNI的报告"
     },
-    "intro": "然而，人民党指出“政府的良好态度”，各方下周二开会讨论",
+    "intro": "即将离任的执行官已发送来自欧洲理事会的信息、关于直布罗陀的协议、下一届部长理事会",
     "sentences": [
       {
         "id": 1,
-        "es": "El PP apunta no obstante a la \"buena disposición del Gobierno\" y todas las partes se citan el próximo martes para abordar cuestiones pendientes sobre economía y política exterior.",
-        "en": "The PP points out, however, to the \"good disposition of the Government\" and all parties meet next Tuesday to address pending issues on the economy and foreign policy.",
-        "cn": "然而，人民党指出，“政府态度良好”，各方将于下周二举行会议，解决经济和外交政策方面悬而未决的问题。",
+        "es": "El Ejecutivo saliente ha remitido información del Consejo Europeo, acuerdos sobre Gibraltar, el próximo Consejo de Ministros, la situación en Ceuta, o la contabilidad estatal.",
+        "en": "The outgoing Executive has sent information from the European Council, agreements on Gibraltar, the next Council of Ministers, the situation in Ceuta, or the state accounts.",
+        "cn": "即将卸任的行政长官已发送来自欧洲理事会的信息、有关直布罗陀的协议、下一届部长会议、休达局势或国家账目。",
         "audio": "./assets/audios/story_9_s1.mp3"
       },
       {
         "id": 2,
-        "es": "La reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz",
-        "en": "The meeting for the transfer ends amid criticism from PP and Vox due to lack of information and silence from Moncloa regarding García Ortiz",
-        "cn": "转会会议在 PP 和 Vox 的批评中结束，原因是蒙克洛亚对加西亚·奥尔蒂斯缺乏信息且保持沉默。",
+        "es": "El Gobierno envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI",
+        "en": "The Government sends PP and Vox 28 documents of 2,200 pages for the transfer of powers, but leaves out CNI reports",
+        "cn": "政府向PP和Vox发送了28份2,200页的权力移交文件，但没有留下CNI的报告",
         "audio": "./assets/audios/story_9_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "reunión",
+        "word": "gobierno",
         "pos": "voc.",
-        "cn": "会议",
-        "en": "meeting",
-        "example": "El PP apunta no obstante a la \"buena disposición del Gobierno\" y todas las partes se citan el próximo martes para abordar cuestiones pendientes sobre economía y política exterior.",
+        "cn": "政府",
+        "en": "government",
+        "example": "El Ejecutivo saliente ha remitido información del Consejo Europeo, acuerdos sobre Gibraltar, el próximo Consejo de Ministros, la situación en Ceuta, o la contabilidad estatal.",
         "audio": "./assets/audios/vocab_story_9_1.mp3"
       },
       {
-        "word": "traspaso",
+        "word": "envía",
         "pos": "voc.",
-        "cn": "转移",
-        "en": "transfer",
-        "example": "La reunión para el traspaso acaba entre críticas de PP y Vox por falta de información y silencio de Moncloa sobre García Ortiz",
+        "cn": "发送",
+        "en": "send",
+        "example": "El Gobierno envía a PP y Vox 28 documentos de 2.200 páginas para el traspaso de poderes, pero deja fuera informes del CNI",
         "audio": "./assets/audios/vocab_story_9_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「reunión」在文中的表达",
-      "detail": "「reunión」在本文语境下表示“会议”，是地道西语新闻常用表达。"
+      "point": "核心词汇「gobierno」在文中的表达",
+      "detail": "「gobierno」在本文语境下表示“政府”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「reunión」在文中的中文含义是？",
+      "question": "西语单词「gobierno」在文中的中文含义是？",
       "options": [
-        "A. 会议",
+        "A. 政府",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「reunión」在此处意为：会议。"
+      "explanation": "「gobierno」在此处意为：政府。"
     },
     "audio_full_normal": "./assets/audios/story_9_normal.mp3",
     "audio_full_slow": "./assets/audios/story_9_slow.mp3"
@@ -552,60 +552,60 @@ const DAILY_STORIES = [
   {
     "id": "story_10",
     "tag": "生活 / 资讯",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "title": {
-      "es": "La UDEF entra en la sede de Vox después de que la Fiscalía Europea pidiese investigar a Jorge Buxadé por presuntos contratos irregulares",
-      "en": "The UDEF enters the Vox headquarters after the European Prosecutor's Office asked to investigate Jorge Buxadé for alleged irregular contracts",
-      "cn": "10. 在欧洲检察官办公室要求调查 Jorge Buxadé 涉嫌违规合同后，UDEF 进入 Vox 总部"
+      "es": "La número dos de Marlaska dice a la jueza que sus decisiones sobre la gestión de la crisis de Ceuta las \"compartió\" con el ministro",
+      "en": "Marlaska's number two tells the judge that her decisions on the management of the Ceuta crisis were \"shared\" with the minister",
+      "cn": "10. 马拉斯卡的二号人物告诉法官，她关于休达危机管理的决定已与部长“分享”"
     },
-    "intro": "该调查将影响欧盟资金，这就是欧洲检察官办公室承担调查的原因，该办公室需要",
+    "intro": "国务卿在接受调查的声明中解释说，部长支持感谢摩洛哥的支持",
     "sentences": [
       {
         "id": 1,
-        "es": "La investigación afectaría a fondos de la UE, motivo por el cual ha sido asumida por la Fiscalía Europea, que necesitará permiso de la Eurocámara para imputar a Buxadé.",
-        "en": "The investigation would affect EU funds, which is why it has been taken over by the European Prosecutor's Office, which will need permission from the European Parliament to charge Buxadé.",
-        "cn": "该调查将影响欧盟资金，因此已由欧洲检察官办公室接管，该办公室需要获得欧洲议会的许可才能对布克萨德提出指控。",
+        "es": "La secretaria de Estado ha explicado en su declaración como investigada que el ministro respaldó agradecer a Marruecos su colaboración en la frontera en la víspera de la entrada masiva de migrantes.",
+        "en": "The Secretary of State explained in her statement as investigated that the minister supported thanking Morocco for its collaboration on the border on the eve of the massive entry of migrants.",
+        "cn": "国务卿在接受调查的声明中解释说，部长支持感谢摩洛哥在移民大量入境前夕在边境方面的合作。",
         "audio": "./assets/audios/story_10_s1.mp3"
       },
       {
         "id": 2,
-        "es": "La UDEF entra en la sede de Vox después de que la Fiscalía Europea pidiese investigar a Jorge Buxadé por presuntos contratos irregulares",
-        "en": "The UDEF enters the Vox headquarters after the European Prosecutor's Office asked to investigate Jorge Buxadé for alleged irregular contracts",
-        "cn": "在欧洲检察官办公室要求调查 Jorge Buxadé 涉嫌违规合同后，UDEF 进入 Vox 总部",
+        "es": "La número dos de Marlaska dice a la jueza que sus decisiones sobre la gestión de la crisis de Ceuta las \"compartió\" con el ministro",
+        "en": "Marlaska's number two tells the judge that her decisions on the management of the Ceuta crisis were \"shared\" with the minister",
+        "cn": "马拉斯卡的二号人物告诉法官，她关于休达危机管理的决定已与部长“分享”",
         "audio": "./assets/audios/story_10_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "entra",
+        "word": "número",
         "pos": "voc.",
-        "cn": "进入",
-        "en": "enter",
-        "example": "La investigación afectaría a fondos de la UE, motivo por el cual ha sido asumida por la Fiscalía Europea, que necesitará permiso de la Eurocámara para imputar a Buxadé.",
+        "cn": "数字",
+        "en": "number",
+        "example": "La secretaria de Estado ha explicado en su declaración como investigada que el ministro respaldó agradecer a Marruecos su colaboración en la frontera en la víspera de la entrada masiva de migrantes.",
         "audio": "./assets/audios/vocab_story_10_1.mp3"
       },
       {
-        "word": "fiscalía",
+        "word": "marlaska",
         "pos": "voc.",
-        "cn": "检察官办公室",
-        "en": "prosecutor's office",
-        "example": "La UDEF entra en la sede de Vox después de que la Fiscalía Europea pidiese investigar a Jorge Buxadé por presuntos contratos irregulares",
+        "cn": "马拉斯卡",
+        "en": "marlaska",
+        "example": "La número dos de Marlaska dice a la jueza que sus decisiones sobre la gestión de la crisis de Ceuta las \"compartió\" con el ministro",
         "audio": "./assets/audios/vocab_story_10_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「entra」在文中的表达",
-      "detail": "「entra」在本文语境下表示“进入”，是地道西语新闻常用表达。"
+      "point": "核心词汇「número」在文中的表达",
+      "detail": "「número」在本文语境下表示“数字”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「entra」在文中的中文含义是？",
+      "question": "西语单词「número」在文中的中文含义是？",
       "options": [
-        "A. 进入",
+        "A. 数字",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「entra」在此处意为：进入。"
+      "explanation": "「número」在此处意为：数字。"
     },
     "audio_full_normal": "./assets/audios/story_10_normal.mp3",
     "audio_full_slow": "./assets/audios/story_10_slow.mp3"
