@@ -3,11 +3,11 @@ const DAILY_STORIES = [
   {
     "id": "story_1",
     "tag": "八卦 / 名人",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "title": {
-      "es": "Tu horóscopo diario: miércoles 23 de diciembre de 2026",
-      "en": "Your daily horoscope: Wednesday, December 23, 2026",
-      "cn": "01. 您的每日星座运势：2026 年 12 月 23 日星期三"
+      "es": "Tu horóscopo diario: jueves 24 de diciembre de 2026",
+      "en": "Your daily horoscope: Thursday, December 24, 2026",
+      "cn": "01. 您的每日星座运势：2026 年 12 月 24 日，星期四"
     },
     "intro": "在 20minutos.es 中查看昨天、今天和明天的星座运势",
     "sentences": [
@@ -20,9 +20,9 @@ const DAILY_STORIES = [
       },
       {
         "id": 2,
-        "es": "Tu horóscopo diario: miércoles 23 de diciembre de 2026",
-        "en": "Your daily horoscope: Wednesday, December 23, 2026",
-        "cn": "您的每日星座运势：2026 年 12 月 23 日星期三",
+        "es": "Tu horóscopo diario: jueves 24 de diciembre de 2026",
+        "en": "Your daily horoscope: Thursday, December 24, 2026",
+        "cn": "您的每日星座运势：2026 年 12 月 24 日，星期四",
         "audio": "./assets/audios/story_1_s2.mp3"
       }
     ],
@@ -40,7 +40,7 @@ const DAILY_STORIES = [
         "pos": "voc.",
         "cn": "日记",
         "en": "diary",
-        "example": "Tu horóscopo diario: miércoles 23 de diciembre de 2026",
+        "example": "Tu horóscopo diario: jueves 24 de diciembre de 2026",
         "audio": "./assets/audios/vocab_story_1_2.mp3"
       }
     ],
@@ -64,60 +64,60 @@ const DAILY_STORIES = [
   {
     "id": "story_2",
     "tag": "八卦 / 名人",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "title": {
-      "es": "El cantante Michael Bolton comparte una foto con David Foster tras los rumores sobre su muerte",
-      "en": "Singer Michael Bolton shares a photo with David Foster after rumors about his death",
-      "cn": "02. 歌手迈克尔·博尔顿在去世传闻后与大卫·福斯特分享了一张照片"
+      "es": "Muere Marta Lloret, la escritora e 'influencer' que dio visibilidad al cáncer de endometrio metastásico, a los 45 años",
+      "en": "Marta Lloret, the writer and 'influencer' who gave visibility to metastatic endometrial cancer, dies at 45",
+      "cn": "02. 让人们了解转移性子宫内膜癌的作家和“影响者”Marta Lloret 去世，享年 45 岁"
     },
-    "intro": "这位73岁的艺术家在家中接待了他的朋友，并在他的网络上回忆起他表演《Th》的音乐会。",
+    "intro": "她被称为@marta_de_rizos，在去世前几天分享了对幸福和生命价值的情感反思。",
     "sentences": [
       {
         "id": 1,
-        "es": "El artista, de 73 años, ha recibido en casa a su amigo y ha recordado en sus redes el concierto en el que interpretó 'The Prayer' junto a Lara Fabian.",
-        "en": "The artist, 73, received his friend at home and recalled on his networks the concert in which he performed 'The Prayer' with Lara Fabian.",
-        "cn": "这位 73 岁的艺术家在家中接待了他的朋友，并在他的网络上回忆起他与拉拉·法比安 (Lara Fabian) 一起表演《祈祷》的音乐会。",
+        "es": "Conocida como @marta_de_rizos, compartió días antes de fallecer una emotiva reflexión sobre la felicidad y el valor de las pequeñas cosas.",
+        "en": "Known as @marta_de_rizos, she shared an emotional reflection on happiness and the value of small things days before she died.",
+        "cn": "她被称为@marta_de_rizos，在去世前几天分享了对幸福和小事物价值的情感反思。",
         "audio": "./assets/audios/story_2_s1.mp3"
       },
       {
         "id": 2,
-        "es": "El cantante Michael Bolton comparte una foto con David Foster tras los rumores sobre su muerte",
-        "en": "Singer Michael Bolton shares a photo with David Foster after rumors about his death",
-        "cn": "歌手迈克尔·博尔顿在去世传闻后与大卫·福斯特分享了一张照片",
+        "es": "Muere Marta Lloret, la escritora e 'influencer' que dio visibilidad al cáncer de endometrio metastásico, a los 45 años",
+        "en": "Marta Lloret, the writer and 'influencer' who gave visibility to metastatic endometrial cancer, dies at 45",
+        "cn": "让人们了解转移性子宫内膜癌的作家和“影响者”Marta Lloret 去世，享年 45 岁",
         "audio": "./assets/audios/story_2_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "cantante",
+        "word": "muere",
         "pos": "voc.",
-        "cn": "歌手",
-        "en": "singer",
-        "example": "El artista, de 73 años, ha recibido en casa a su amigo y ha recordado en sus redes el concierto en el que interpretó 'The Prayer' junto a Lara Fabian.",
+        "cn": "死",
+        "en": "die",
+        "example": "Conocida como @marta_de_rizos, compartió días antes de fallecer una emotiva reflexión sobre la felicidad y el valor de las pequeñas cosas.",
         "audio": "./assets/audios/vocab_story_2_1.mp3"
       },
       {
-        "word": "michael",
+        "word": "marta",
         "pos": "voc.",
-        "cn": "迈克尔",
-        "en": "Michael",
-        "example": "El cantante Michael Bolton comparte una foto con David Foster tras los rumores sobre su muerte",
+        "cn": "貂",
+        "en": "marten",
+        "example": "Muere Marta Lloret, la escritora e 'influencer' que dio visibilidad al cáncer de endometrio metastásico, a los 45 años",
         "audio": "./assets/audios/vocab_story_2_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「cantante」在文中的表达",
-      "detail": "「cantante」在本文语境下表示“歌手”，是地道西语新闻常用表达。"
+      "point": "核心词汇「muere」在文中的表达",
+      "detail": "「muere」在本文语境下表示“死”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「cantante」在文中的中文含义是？",
+      "question": "西语单词「muere」在文中的中文含义是？",
       "options": [
-        "A. 歌手",
+        "A. 死",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「cantante」在此处意为：歌手。"
+      "explanation": "「muere」在此处意为：死。"
     },
     "audio_full_normal": "./assets/audios/story_2_normal.mp3",
     "audio_full_slow": "./assets/audios/story_2_slow.mp3"
@@ -125,60 +125,60 @@ const DAILY_STORIES = [
   {
     "id": "story_3",
     "tag": "八卦 / 名人",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "title": {
-      "es": "Mounir Nasraoui, padre de Lamine Yamal, dice que ha ganado la Lotería de Navidad: \"Me han tocado 60.000 euros\"",
-      "en": "Mounir Nasraoui, father of Lamine Yamal, says he has won the Christmas Lottery: \"I got 60,000 euros\"",
-      "cn": "03. 拉明·亚马尔 (Lamine Yamal) 的父亲穆尼尔·纳斯拉维 (Mounir Nasraoui) 表示，他赢得了圣诞彩票：“我赢得了 60,000 欧元”"
+      "es": "Gigi Howard, expareja de Felipe VI, busca trabajo: \"Estoy criando sola a mi hijo de 13 años\"",
+      "en": "Gigi Howard, ex-partner of Felipe VI, is looking for work: \"I am raising my 13-year-old son alone\"",
+      "cn": "03. 费利佩六世前伴侣吉吉·霍华德正在找工作：“我独自抚养我13岁的儿子”"
     },
-    "intro": "这位足球运动员的父亲分享了一段视频，视频中他因赢得第五个奖项而流露出幸福的表情。",
+    "intro": "《美国人》杂志采访了《下午行动》的合作者阿莱克斯·阿尔瓦雷斯 (Álex Álvarez)。",
     "sentences": [
       {
         "id": 1,
-        "es": "El padre del futbolista ha compartido un vídeo en el que derrocha felicidad al haber conseguido uno de los quintos premios ganadores.",
-        "en": "The footballer's father has shared a video in which he exudes happiness at having won one of the fifth winning prizes.",
-        "cn": "这位足球运动员的父亲分享了一段视频，视频中他因赢得第五个获奖奖项而流露出幸福的表情。",
+        "es": "La estadounidense ha concedido una entrevista a Álex Álvarez, colaborador de 'La tarde se mueve'.",
+        "en": "The American has given an interview to Álex Álvarez, collaborator of 'The afternoon moves'.",
+        "cn": "《美国人》杂志采访了《下午行动》的合作者阿莱克斯·阿尔瓦雷斯 (Álex Álvarez)。",
         "audio": "./assets/audios/story_3_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Mounir Nasraoui, padre de Lamine Yamal, dice que ha ganado la Lotería de Navidad: \"Me han tocado 60.000 euros\"",
-        "en": "Mounir Nasraoui, father of Lamine Yamal, says he has won the Christmas Lottery: \"I got 60,000 euros\"",
-        "cn": "拉明·亚马尔 (Lamine Yamal) 的父亲穆尼尔·纳斯拉维 (Mounir Nasraoui) 表示，他赢得了圣诞彩票：“我赢得了 60,000 欧元”",
+        "es": "Gigi Howard, expareja de Felipe VI, busca trabajo: \"Estoy criando sola a mi hijo de 13 años\"",
+        "en": "Gigi Howard, ex-partner of Felipe VI, is looking for work: \"I am raising my 13-year-old son alone\"",
+        "cn": "费利佩六世前伴侣吉吉·霍华德正在找工作：“我独自抚养我13岁的儿子”",
         "audio": "./assets/audios/story_3_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "mounir",
+        "word": "howard",
         "pos": "voc.",
-        "cn": "穆尼尔",
-        "en": "mounir",
-        "example": "El padre del futbolista ha compartido un vídeo en el que derrocha felicidad al haber conseguido uno de los quintos premios ganadores.",
+        "cn": "霍华德",
+        "en": "Howard",
+        "example": "La estadounidense ha concedido una entrevista a Álex Álvarez, colaborador de 'La tarde se mueve'.",
         "audio": "./assets/audios/vocab_story_3_1.mp3"
       },
       {
-        "word": "nasraoui",
+        "word": "expareja",
         "pos": "voc.",
-        "cn": "纳斯拉维",
-        "en": "nasraoui",
-        "example": "Mounir Nasraoui, padre de Lamine Yamal, dice que ha ganado la Lotería de Navidad: \"Me han tocado 60.000 euros\"",
+        "cn": "前伴侣",
+        "en": "ex-partner",
+        "example": "Gigi Howard, expareja de Felipe VI, busca trabajo: \"Estoy criando sola a mi hijo de 13 años\"",
         "audio": "./assets/audios/vocab_story_3_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「mounir」在文中的表达",
-      "detail": "「mounir」在本文语境下表示“穆尼尔”，是地道西语新闻常用表达。"
+      "point": "核心词汇「howard」在文中的表达",
+      "detail": "「howard」在本文语境下表示“霍华德”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「mounir」在文中的中文含义是？",
+      "question": "西语单词「howard」在文中的中文含义是？",
       "options": [
-        "A. 穆尼尔",
+        "A. 霍华德",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「mounir」在此处意为：穆尼尔。"
+      "explanation": "「howard」在此处意为：霍华德。"
     },
     "audio_full_normal": "./assets/audios/story_3_normal.mp3",
     "audio_full_slow": "./assets/audios/story_3_slow.mp3"
@@ -186,60 +186,60 @@ const DAILY_STORIES = [
   {
     "id": "story_4",
     "tag": "体育 / 赛事",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "title": {
-      "es": "Condenado a entre ocho y diez años de prisión por homicidio el equipo médico de Maradona en el juicio por su muerte",
-      "en": "Maradona's medical team sentenced to between eight and ten years in prison for homicide in the trial for his death",
-      "cn": "04. 马拉多纳的医疗团队在马拉多纳死亡审判中因杀人罪被判处八至十年监禁"
+      "es": "Quincy Promes, exjugador del Sevilla, condenado a ocho años de cárcel por tráfico de drogas y agresión con arma blanca",
+      "en": "Quincy Promes, former Sevilla player, sentenced to eight years in prison for drug trafficking and assault with a knife",
+      "cn": "04. 前塞维利亚球员昆西·普罗梅斯因贩毒和持刀袭击被判入狱八年"
     },
-    "intro": "家庭医生莱奥波尔多·卢克（Leopoldo Luque）将在监狱中度过十年，而医疗保健协调员南希·福里尼（Nancy Forlini）将在监狱中度过十年",
+    "intro": "这位前足球运动员于 2025 年被捕，并在几年没有出现在荷兰司法机构面前后被引渡到荷兰。",
     "sentences": [
       {
         "id": 1,
-        "es": "Leopoldo Luque, médico de cabecera, pasará diez años entre rejas, mientras que Nancy Forlini, coordinadora de cuidados domiciliarios y Agustina Cosachov, psiquiatra, nueve años.",
-        "en": "Leopoldo Luque, a family doctor, will spend ten years behind bars, while Nancy Forlini, home care coordinator, and Agustina Cosachov, a psychiatrist, will spend nine years.",
-        "cn": "家庭医生莱奥波尔多·卢克（Leopoldo Luque）将在监狱服刑十年，而家庭护理协调员南希·弗利尼（Nancy Forlini）和精神科医生阿古斯蒂娜·科萨霍夫（Agustina Cosachov）将服刑九年。",
+        "es": "El exfutbolista fue detenido en 2025 y extraditado a Países Bajos tras varios años sin comparecer ante la justicia neerlandesa.",
+        "en": "The former footballer was arrested in 2025 and extradited to the Netherlands after several years without appearing before Dutch justice.",
+        "cn": "这位前足球运动员于 2025 年被捕，并在几年没有出现在荷兰司法机构面前后被引渡到荷兰。",
         "audio": "./assets/audios/story_4_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Condenado a entre ocho y diez años de prisión por homicidio el equipo médico de Maradona en el juicio por su muerte",
-        "en": "Maradona's medical team sentenced to between eight and ten years in prison for homicide in the trial for his death",
-        "cn": "马拉多纳的医疗团队在马拉多纳死亡审判中因杀人罪被判处八至十年监禁",
+        "es": "Quincy Promes, exjugador del Sevilla, condenado a ocho años de cárcel por tráfico de drogas y agresión con arma blanca",
+        "en": "Quincy Promes, former Sevilla player, sentenced to eight years in prison for drug trafficking and assault with a knife",
+        "cn": "前塞维利亚球员昆西·普罗梅斯因贩毒和持刀袭击被判入狱八年",
         "audio": "./assets/audios/story_4_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "condenado",
+        "word": "quincy",
         "pos": "voc.",
-        "cn": "谴责",
-        "en": "condemned",
-        "example": "Leopoldo Luque, médico de cabecera, pasará diez años entre rejas, mientras que Nancy Forlini, coordinadora de cuidados domiciliarios y Agustina Cosachov, psiquiatra, nueve años.",
+        "cn": "昆西",
+        "en": "quincy",
+        "example": "El exfutbolista fue detenido en 2025 y extraditado a Países Bajos tras varios años sin comparecer ante la justicia neerlandesa.",
         "audio": "./assets/audios/vocab_story_4_1.mp3"
       },
       {
-        "word": "entre",
+        "word": "promes",
         "pos": "voc.",
-        "cn": "之间",
-        "en": "between",
-        "example": "Condenado a entre ocho y diez años de prisión por homicidio el equipo médico de Maradona en el juicio por su muerte",
+        "cn": "承诺",
+        "en": "promises",
+        "example": "Quincy Promes, exjugador del Sevilla, condenado a ocho años de cárcel por tráfico de drogas y agresión con arma blanca",
         "audio": "./assets/audios/vocab_story_4_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「condenado」在文中的表达",
-      "detail": "「condenado」在本文语境下表示“谴责”，是地道西语新闻常用表达。"
+      "point": "核心词汇「quincy」在文中的表达",
+      "detail": "「quincy」在本文语境下表示“昆西”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「condenado」在文中的中文含义是？",
+      "question": "西语单词「quincy」在文中的中文含义是？",
       "options": [
-        "A. 谴责",
+        "A. 昆西",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「condenado」在此处意为：谴责。"
+      "explanation": "「quincy」在此处意为：昆西。"
     },
     "audio_full_normal": "./assets/audios/story_4_normal.mp3",
     "audio_full_slow": "./assets/audios/story_4_slow.mp3"
@@ -247,60 +247,60 @@ const DAILY_STORIES = [
   {
     "id": "story_5",
     "tag": "体育 / 赛事",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "title": {
-      "es": "El Tribunal Supremo ratifica la condena a Rubiales por agresión sexual por el beso a Jenni Hermoso",
-      "en": "The Supreme Court ratifies Rubiales' conviction for sexual assault for kissing Jenni Hermoso",
-      "cn": "05. 最高法院批准鲁维亚莱斯因亲吻珍妮·埃尔莫索而犯下的性侵犯罪"
+      "es": "Sale a la luz un detalle clave del caso Freire: no hay grabaciones ni registros de acceso en las cámaras de seguridad",
+      "en": "A key detail of the Freire case comes to light: there are no recordings or access logs in the security cameras",
+      "cn": "05. 弗莱雷案的一个关键细节曝光：安全摄像头中没有录音或访问日志"
     },
-    "intro": "刑事法庭驳回西班牙皇家足球联合会（RFEF）前主席提出的上诉",
+    "intro": "此外，前自行车手的辩方已对被告的监禁提出上诉，认为这是“最后的措施”。",
     "sentences": [
       {
         "id": 1,
-        "es": "La Sala de lo Penal desestima el recurso interpuesto por el expresidente de la Real Federación Española de Fútbol (RFEF).",
-        "en": "The Criminal Court rejects the appeal filed by the former president of the Royal Spanish Football Federation (RFEF).",
-        "cn": "刑事法院驳回西班牙皇家足球联合会（RFEF）前主席提出的上诉。",
+        "es": "Además, la defensa del exciclista ha recurrido el ingreso del acusado a prisión por considerarla \"la última de las medidas posibles a adoptar, no la primera\".",
+        "en": "Furthermore, the former cyclist's defense has appealed against the defendant's imprisonment, considering it \"the last of the possible measures to be adopted, not the first.\"",
+        "cn": "此外，前自行车手的辩方已对被告的监禁提出上诉，认为这是“最后一个可能采取的措施，而不是第一个”。",
         "audio": "./assets/audios/story_5_s1.mp3"
       },
       {
         "id": 2,
-        "es": "El Tribunal Supremo ratifica la condena a Rubiales por agresión sexual por el beso a Jenni Hermoso",
-        "en": "The Supreme Court ratifies Rubiales' conviction for sexual assault for kissing Jenni Hermoso",
-        "cn": "最高法院批准鲁维亚莱斯因亲吻珍妮·埃尔莫索而犯下的性侵犯罪",
+        "es": "Sale a la luz un detalle clave del caso Freire: no hay grabaciones ni registros de acceso en las cámaras de seguridad",
+        "en": "A key detail of the Freire case comes to light: there are no recordings or access logs in the security cameras",
+        "cn": "弗莱雷案的一个关键细节曝光：安全摄像头中没有录音或访问日志",
         "audio": "./assets/audios/story_5_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "tribunal",
+        "word": "detalle",
         "pos": "voc.",
-        "cn": "法庭",
-        "en": "court",
-        "example": "La Sala de lo Penal desestima el recurso interpuesto por el expresidente de la Real Federación Española de Fútbol (RFEF).",
+        "cn": "细节",
+        "en": "detail",
+        "example": "Además, la defensa del exciclista ha recurrido el ingreso del acusado a prisión por considerarla \"la última de las medidas posibles a adoptar, no la primera\".",
         "audio": "./assets/audios/vocab_story_5_1.mp3"
       },
       {
-        "word": "supremo",
+        "word": "clave",
         "pos": "voc.",
-        "cn": "最高",
-        "en": "supreme",
-        "example": "El Tribunal Supremo ratifica la condena a Rubiales por agresión sexual por el beso a Jenni Hermoso",
+        "cn": "线索",
+        "en": "clue",
+        "example": "Sale a la luz un detalle clave del caso Freire: no hay grabaciones ni registros de acceso en las cámaras de seguridad",
         "audio": "./assets/audios/vocab_story_5_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「tribunal」在文中的表达",
-      "detail": "「tribunal」在本文语境下表示“法庭”，是地道西语新闻常用表达。"
+      "point": "核心词汇「detalle」在文中的表达",
+      "detail": "「detalle」在本文语境下表示“细节”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「tribunal」在文中的中文含义是？",
+      "question": "西语单词「detalle」在文中的中文含义是？",
       "options": [
-        "A. 法庭",
+        "A. 细节",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「tribunal」在此处意为：法庭。"
+      "explanation": "「detalle」在此处意为：细节。"
     },
     "audio_full_normal": "./assets/audios/story_5_normal.mp3",
     "audio_full_slow": "./assets/audios/story_5_slow.mp3"
@@ -308,60 +308,60 @@ const DAILY_STORIES = [
   {
     "id": "story_6",
     "tag": "体育 / 赛事",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "title": {
-      "es": "Óscar Freire permanecerá en prisión provisional y será juzgado por un jurado popular",
-      "en": "Óscar Freire will remain in provisional prison and will be tried by a popular jury",
-      "cn": "06. 奥斯卡·弗莱雷将继续被关押在临时监狱中，并将由受欢迎的陪审团进行审判"
+      "es": "Jana Maradona, hija de Diego Armando, sobre las condenas del juicio: \"Faltan personas, mi papá tendría que estar aquí\"",
+      "en": "Jana Maradona, daughter of Diego Armando, on the convictions of the trial: \"People are missing, my father should be here\"",
+      "cn": "06. 迭戈·阿曼多的女儿贾娜·马拉多纳谈及审判定罪：“人们失踪了，我父亲应该在这里”"
     },
-    "intro": "托雷拉韦加地方法官在周二的听证会上决定延长对这位前自行车手的临时拘留。",
+    "intro": "阿根廷球星死亡案的审判于周二做出了判决，人们普遍对阿根廷球星的死亡表示满意。",
     "sentences": [
       {
         "id": 1,
-        "es": "El magistrado de Torrelavega ha decidido prorrogar en la vista de este martes la prisión provisional del exciclista tras la supuesta agresión a su mujer y al otro hombre.",
-        "en": "The Torrelavega magistrate has decided to extend the provisional detention of the former cyclist after the alleged attack on his wife and the other man at this Tuesday's hearing.",
-        "cn": "在周二的听证会上，这名前自行车手的妻子和另一名男子涉嫌遭到袭击，托雷拉韦加地方法官决定延长对他的临时拘留。",
+        "es": "El juicio sobre la muerte del astro argentino conoció su veredicto este martes entre la satisfacción generalizada por las condenas.",
+        "en": "The trial on the death of the Argentine star reached its verdict this Tuesday amid widespread satisfaction with the convictions.",
+        "cn": "对这位阿根廷球星死亡的审判于周二做出了判决，人们对定罪普遍感到满意。",
         "audio": "./assets/audios/story_6_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Óscar Freire permanecerá en prisión provisional y será juzgado por un jurado popular",
-        "en": "Óscar Freire will remain in provisional prison and will be tried by a popular jury",
-        "cn": "奥斯卡·弗莱雷将继续被关押在临时监狱中，并将由受欢迎的陪审团进行审判",
+        "es": "Jana Maradona, hija de Diego Armando, sobre las condenas del juicio: \"Faltan personas, mi papá tendría que estar aquí\"",
+        "en": "Jana Maradona, daughter of Diego Armando, on the convictions of the trial: \"People are missing, my father should be here\"",
+        "cn": "迭戈·阿曼多的女儿贾娜·马拉多纳谈及审判定罪：“人们失踪了，我父亲应该在这里”",
         "audio": "./assets/audios/story_6_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "óscar",
+        "word": "maradona",
         "pos": "voc.",
-        "cn": "奥斯卡",
-        "en": "oscar",
-        "example": "El magistrado de Torrelavega ha decidido prorrogar en la vista de este martes la prisión provisional del exciclista tras la supuesta agresión a su mujer y al otro hombre.",
+        "cn": "马拉多纳",
+        "en": "maradona",
+        "example": "El juicio sobre la muerte del astro argentino conoció su veredicto este martes entre la satisfacción generalizada por las condenas.",
         "audio": "./assets/audios/vocab_story_6_1.mp3"
       },
       {
-        "word": "freire",
+        "word": "diego",
         "pos": "voc.",
-        "cn": "弗莱雷",
-        "en": "freire",
-        "example": "Óscar Freire permanecerá en prisión provisional y será juzgado por un jurado popular",
+        "cn": "迭戈",
+        "en": "diego",
+        "example": "Jana Maradona, hija de Diego Armando, sobre las condenas del juicio: \"Faltan personas, mi papá tendría que estar aquí\"",
         "audio": "./assets/audios/vocab_story_6_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「óscar」在文中的表达",
-      "detail": "「óscar」在本文语境下表示“奥斯卡”，是地道西语新闻常用表达。"
+      "point": "核心词汇「maradona」在文中的表达",
+      "detail": "「maradona」在本文语境下表示“马拉多纳”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「óscar」在文中的中文含义是？",
+      "question": "西语单词「maradona」在文中的中文含义是？",
       "options": [
-        "A. 奥斯卡",
+        "A. 马拉多纳",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「óscar」在此处意为：奥斯卡。"
+      "explanation": "「maradona」在此处意为：马拉多纳。"
     },
     "audio_full_normal": "./assets/audios/story_6_normal.mp3",
     "audio_full_slow": "./assets/audios/story_6_slow.mp3"
@@ -369,60 +369,60 @@ const DAILY_STORIES = [
   {
     "id": "story_7",
     "tag": "文化 / 艺术",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "title": {
-      "es": "La poesía también es para la Navidad: los mejores versos para entendidos e inexpertos",
-      "en": "Poetry is also for Christmas: the best verses for experts and inexperienced",
-      "cn": "07. 诗歌也适合圣诞节：专家和新手的最佳诗句"
+      "es": "Antonio Banderas canta a la Navidad en un concierto en Málaga que quiere convertir en \"tradición\"",
+      "en": "Antonio Banderas sings about Christmas in a concert in Malaga that he wants to turn into a \"tradition\"",
+      "cn": "07. 安东尼奥·班德拉斯在马拉加的一场音乐会上演唱圣诞节，他希望将其变成一种“传统”"
     },
-    "intro": "随着“27 一代”一百周年的临近，这一类型在经典和奖项之间不断更新。",
+    "intro": "演出将于12月25日至28日期间举行，剧目将包括传统的西班牙圣诞颂歌。",
     "sentences": [
       {
         "id": 1,
-        "es": "El género se renueva entre clásicos y premios, con el centenario de la Generación del 27 en puertas.",
-        "en": "The genre is renewed between classics and awards, with the centenary of the Generation of '27 approaching.",
-        "cn": "随着“27 一代”一百周年的临近，这一类型在经典和奖项之间不断更新。",
+        "es": "Las funciones se realizarán entre el 25 y el 28 de diciembre y en el repertorio habrá villancicos tradicionales españoles, clásicos americanos y obras de composición propia.",
+        "en": "The performances will take place between December 25 and 28 and the repertoire will include traditional Spanish Christmas carols, American classics and works of his own composition.",
+        "cn": "演出将于12月25日至28日期间举行，曲目包括传统的西班牙圣诞颂歌、美国经典歌曲和他自己创作的作品。",
         "audio": "./assets/audios/story_7_s1.mp3"
       },
       {
         "id": 2,
-        "es": "La poesía también es para la Navidad: los mejores versos para entendidos e inexpertos",
-        "en": "Poetry is also for Christmas: the best verses for experts and inexperienced",
-        "cn": "诗歌也适合圣诞节：专家和新手的最佳诗句",
+        "es": "Antonio Banderas canta a la Navidad en un concierto en Málaga que quiere convertir en \"tradición\"",
+        "en": "Antonio Banderas sings about Christmas in a concert in Malaga that he wants to turn into a \"tradition\"",
+        "cn": "安东尼奥·班德拉斯在马拉加的一场音乐会上演唱圣诞节，他希望将其变成一种“传统”",
         "audio": "./assets/audios/story_7_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "poesía",
+        "word": "antonio",
         "pos": "voc.",
-        "cn": "诗",
-        "en": "poetry",
-        "example": "El género se renueva entre clásicos y premios, con el centenario de la Generación del 27 en puertas.",
+        "cn": "安东尼奥",
+        "en": "antonio",
+        "example": "Las funciones se realizarán entre el 25 y el 28 de diciembre y en el repertorio habrá villancicos tradicionales españoles, clásicos americanos y obras de composición propia.",
         "audio": "./assets/audios/vocab_story_7_1.mp3"
       },
       {
-        "word": "navidad",
+        "word": "banderas",
         "pos": "voc.",
-        "cn": "圣诞节",
-        "en": "Christmas",
-        "example": "La poesía también es para la Navidad: los mejores versos para entendidos e inexpertos",
+        "cn": "旗帜",
+        "en": "flags",
+        "example": "Antonio Banderas canta a la Navidad en un concierto en Málaga que quiere convertir en \"tradición\"",
         "audio": "./assets/audios/vocab_story_7_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「poesía」在文中的表达",
-      "detail": "「poesía」在本文语境下表示“诗”，是地道西语新闻常用表达。"
+      "point": "核心词汇「antonio」在文中的表达",
+      "detail": "「antonio」在本文语境下表示“安东尼奥”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「poesía」在文中的中文含义是？",
+      "question": "西语单词「antonio」在文中的中文含义是？",
       "options": [
-        "A. 诗",
+        "A. 安东尼奥",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「poesía」在此处意为：诗。"
+      "explanation": "「antonio」在此处意为：安东尼奥。"
     },
     "audio_full_normal": "./assets/audios/story_7_normal.mp3",
     "audio_full_slow": "./assets/audios/story_7_slow.mp3"
@@ -430,60 +430,60 @@ const DAILY_STORIES = [
   {
     "id": "story_8",
     "tag": "文化 / 艺术",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "title": {
-      "es": "España será el país invitado en la Feria del Libro de Monterrey, México, con la Generación del 27 como bandera",
-      "en": "Spain will be the guest country at the Monterrey Book Fair, Mexico, with the Generation of '27 as the flag",
-      "cn": "08. 西班牙将成为墨西哥蒙特雷书展主宾国，以“27一代”为旗帜"
+      "es": "The Ghost Behind vuelve a la música y convierte la misteriosa desaparición de Agatha Christie en su nuevo 'single'",
+      "en": "The Ghost Behind returns to music and turns the mysterious disappearance of Agatha Christie into its new single",
+      "cn": "08. 《The Ghost Behind》回归音乐，将阿加莎·克里斯蒂的神秘失踪变成新单曲"
     },
-    "intro": "文学大赛将于2027年9月25日至10月3日举行。",
+    "intro": "两人在首张专辑的宇宙之外推出了他们的第一首单曲，这是一首流行摇滚提案，恢复了EP中的一个",
     "sentences": [
       {
         "id": 1,
-        "es": "El certamen literario tendrá lugar del 25 de septiembre al 3 de octubre de 2027.",
-        "en": "The literary contest will take place from September 25 to October 3, 2027.",
-        "cn": "文学大赛将于2027年9月25日至10月3日举行。",
+        "es": "El dúo presenta su primer single fuera del universo de su álbum debut, una propuesta pop-rock que recupera uno de los episodios de la vida de la escritora británica.",
+        "en": "The duo presents their first single outside the universe of their debut album, a pop-rock proposal that recovers one of the episodes in the life of the British writer.",
+        "cn": "两人在首张专辑的宇宙之外推出了他们的第一首单曲，这是一首流行摇滚歌曲，重现了这位英国作家生活中的一个片段。",
         "audio": "./assets/audios/story_8_s1.mp3"
       },
       {
         "id": 2,
-        "es": "España será el país invitado en la Feria del Libro de Monterrey, México, con la Generación del 27 como bandera",
-        "en": "Spain will be the guest country at the Monterrey Book Fair, Mexico, with the Generation of '27 as the flag",
-        "cn": "西班牙将成为墨西哥蒙特雷书展主宾国，以“27一代”为旗帜",
+        "es": "The Ghost Behind vuelve a la música y convierte la misteriosa desaparición de Agatha Christie en su nuevo 'single'",
+        "en": "The Ghost Behind returns to music and turns the mysterious disappearance of Agatha Christie into its new single",
+        "cn": "《The Ghost Behind》回归音乐，将阿加莎·克里斯蒂的神秘失踪变成新单曲",
         "audio": "./assets/audios/story_8_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "españa",
+        "word": "ghost",
         "pos": "voc.",
-        "cn": "西班牙",
-        "en": "Spain",
-        "example": "El certamen literario tendrá lugar del 25 de septiembre al 3 de octubre de 2027.",
+        "cn": "鬼",
+        "en": "ghost",
+        "example": "El dúo presenta su primer single fuera del universo de su álbum debut, una propuesta pop-rock que recupera uno de los episodios de la vida de la escritora británica.",
         "audio": "./assets/audios/vocab_story_8_1.mp3"
       },
       {
-        "word": "invitado",
+        "word": "behind",
         "pos": "voc.",
-        "cn": "客人",
-        "en": "guest",
-        "example": "España será el país invitado en la Feria del Libro de Monterrey, México, con la Generación del 27 como bandera",
+        "cn": "在后面",
+        "en": "behind",
+        "example": "The Ghost Behind vuelve a la música y convierte la misteriosa desaparición de Agatha Christie en su nuevo 'single'",
         "audio": "./assets/audios/vocab_story_8_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「españa」在文中的表达",
-      "detail": "「españa」在本文语境下表示“西班牙”，是地道西语新闻常用表达。"
+      "point": "核心词汇「ghost」在文中的表达",
+      "detail": "「ghost」在本文语境下表示“鬼”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「españa」在文中的中文含义是？",
+      "question": "西语单词「ghost」在文中的中文含义是？",
       "options": [
-        "A. 西班牙",
+        "A. 鬼",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「españa」在此处意为：西班牙。"
+      "explanation": "「ghost」在此处意为：鬼。"
     },
     "audio_full_normal": "./assets/audios/story_8_normal.mp3",
     "audio_full_slow": "./assets/audios/story_8_slow.mp3"
@@ -491,60 +491,60 @@ const DAILY_STORIES = [
   {
     "id": "story_9",
     "tag": "生活 / 资讯",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "title": {
-      "es": "El 11076 lleva el Gordo a Aranda y desata la locura",
-      "en": "11076 takes Gordo to Aranda and unleashes madness",
-      "cn": "09. 11076 将戈多带到阿兰达并释放疯狂"
+      "es": "La mayoría de PP y Vox destituye al letrado de confianza de Armengol y propone reducir el dinero a los grupos del Congreso",
+      "en": "The majority of PP and Vox dismiss Armengol's trusted lawyer and propose reducing money to congressional groups",
+      "cn": "09. PP 和 Vox 的大多数人解雇了 Armengol 值得信赖的律师，并提议减少向国会团体提供的资金"
     },
-    "intro": "一等奖在阿兰达杜罗 (Aranda de Duero) 留下了超过 8 亿的奖金，其中 11,076 个系列中的近 202 个系列已售出，",
+    "intro": "下议院委员会在当选后几个小时内召开了第一次会议。 Vox保证改革",
     "sentences": [
       {
         "id": 1,
-        "es": "El primer premio deja más de 800 millones en Aranda de Duero, donde se han vendido prácticamente 202 series del 11.",
-        "en": "The first prize leaves more than 800 million in Aranda de Duero, where practically 202 series of 11 have been sold.",
-        "cn": "首奖在 Aranda de Duero 售出超过 8 亿美元，该系列 11 件已售出近 202 件。",
+        "es": "La Mesa de la Cámara Baja mantiene su primera reunión apenas unas horas después de ser elegida.",
+        "en": "The Lower House Board holds its first meeting just a few hours after being elected.",
+        "cn": "下议院委员会在当选后几个小时内召开了第一次会议。",
         "audio": "./assets/audios/story_9_s1.mp3"
       },
       {
         "id": 2,
-        "es": "076, dotado con cuatro millones de euros a la serie (400.",
-        "en": "076, endowed with four million euros to the series (400.",
-        "cn": "076，为该系列捐赠了 400 万欧元（400.",
+        "es": "Vox garantiza una reforma del reglamento para acabar con el \"sainete\" de los pinganillos.",
+        "en": "Vox guarantees a reform of the regulations to put an end to the \"sainete\" of the earphones.",
+        "cn": "Vox 保证对法规进行改革，以结束耳机的“sainete”现象。",
         "audio": "./assets/audios/story_9_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "lleva",
+        "word": "mayoría",
         "pos": "voc.",
-        "cn": "携带",
-        "en": "carry",
-        "example": "El primer premio deja más de 800 millones en Aranda de Duero, donde se han vendido prácticamente 202 series del 11.",
+        "cn": "最多",
+        "en": "most",
+        "example": "La Mesa de la Cámara Baja mantiene su primera reunión apenas unas horas después de ser elegida.",
         "audio": "./assets/audios/vocab_story_9_1.mp3"
       },
       {
-        "word": "gordo",
+        "word": "destituye",
         "pos": "voc.",
-        "cn": "胖的",
-        "en": "fat",
-        "example": "076, dotado con cuatro millones de euros a la serie (400.",
+        "cn": "驳回",
+        "en": "dismisses",
+        "example": "Vox garantiza una reforma del reglamento para acabar con el \"sainete\" de los pinganillos.",
         "audio": "./assets/audios/vocab_story_9_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「lleva」在文中的表达",
-      "detail": "「lleva」在本文语境下表示“携带”，是地道西语新闻常用表达。"
+      "point": "核心词汇「mayoría」在文中的表达",
+      "detail": "「mayoría」在本文语境下表示“最多”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「lleva」在文中的中文含义是？",
+      "question": "西语单词「mayoría」在文中的中文含义是？",
       "options": [
-        "A. 携带",
+        "A. 最多",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「lleva」在此处意为：携带。"
+      "explanation": "「mayoría」在此处意为：最多。"
     },
     "audio_full_normal": "./assets/audios/story_9_normal.mp3",
     "audio_full_slow": "./assets/audios/story_9_slow.mp3"
@@ -552,60 +552,60 @@ const DAILY_STORIES = [
   {
     "id": "story_10",
     "tag": "生活 / 资讯",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "title": {
-      "es": "Pedro Barrios, el héroe de Aranda de Duero: eligió el décimo del Gordo... por la fecha de su cumpleaños",
-      "en": "Pedro Barrios, the hero of Aranda de Duero: he chose the tenth of Gordo... because of his birthday",
-      "cn": "10. 阿兰达·德·杜罗的英雄佩德罗·巴里奥斯：他选择了戈多的第十个……因为他的生日"
+      "es": "El Rey recibe en Zarzuela a Álvarez de Toledo como nueva presidenta del Congreso, que se confiesa \"muy emocionada\"",
+      "en": "The King receives Álvarez de Toledo in Zarzuela as the new president of Congress, who confesses \"very excited\"",
+      "cn": "10. 国王在萨苏埃拉接见阿尔瓦雷斯·德·托莱多担任新任国会主席，他承认“非常兴奋”"
     },
-    "intro": "中奖号码对应的是 1976 年 10 月 1 日，即小米工厂工人佩德罗·巴里奥斯 (Pedro Barrios) 的出生日期。",
+    "intro": "最新实时政治新闻：卡耶塔纳·阿尔瓦雷斯·德托莱多制定国会和参议院宪法",
     "sentences": [
       {
         "id": 1,
-        "es": "El número premiado corresponde al 1 de octubre de 1976, día en que nació Pedro Barrios, un trabajador de la planta de Michelin que pidió al sindicato USO que reservara esa combinación para jugarla en el sorteo.",
-        "en": "The winning number corresponds to October 1, 1976, the day Pedro Barrios was born, a worker at the Michelin plant who asked the USO union to reserve that combination to play in the draw.",
-        "cn": "中奖号码对应于 1976 年 10 月 1 日，即米其林工厂工人佩德罗·巴里奥斯 (Pedro Barrios) 出生的那一天，他要求 USO 工会保留该组合参加抽奖。",
+        "es": "Últimas noticias en directo de actualidad política: constitución del Congreso y el Senado con Cayetana Álvarez de Toledo y Pedro Rollán como presidentes.",
+        "en": "Latest live political news: constitution of the Congress and the Senate with Cayetana Álvarez de Toledo and Pedro Rollán as presidents.",
+        "cn": "最新实时政治新闻：以卡耶塔纳·阿尔瓦雷斯·德托莱多和佩德罗·罗兰为总统的国会和参议院宪法。",
         "audio": "./assets/audios/story_10_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Pedro Barrios, el héroe de Aranda de Duero: eligió el décimo del Gordo... por la fecha de su cumpleaños",
-        "en": "Pedro Barrios, the hero of Aranda de Duero: he chose the tenth of Gordo... because of his birthday",
-        "cn": "阿兰达·德·杜罗的英雄佩德罗·巴里奥斯：他选择了戈多的第十个……因为他的生日",
+        "es": "El Rey recibe en Zarzuela a Álvarez de Toledo como nueva presidenta del Congreso, que se confiesa \"muy emocionada\"",
+        "en": "The King receives Álvarez de Toledo in Zarzuela as the new president of Congress, who confesses \"very excited\"",
+        "cn": "国王在萨苏埃拉接见阿尔瓦雷斯·德·托莱多担任新任国会主席，他承认“非常兴奋”",
         "audio": "./assets/audios/story_10_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "pedro",
+        "word": "recibe",
         "pos": "voc.",
-        "cn": "彼得",
-        "en": "peter",
-        "example": "El número premiado corresponde al 1 de octubre de 1976, día en que nació Pedro Barrios, un trabajador de la planta de Michelin que pidió al sindicato USO que reservara esa combinación para jugarla en el sorteo.",
+        "cn": "收到",
+        "en": "receive",
+        "example": "Últimas noticias en directo de actualidad política: constitución del Congreso y el Senado con Cayetana Álvarez de Toledo y Pedro Rollán como presidentes.",
         "audio": "./assets/audios/vocab_story_10_1.mp3"
       },
       {
-        "word": "barrios",
+        "word": "zarzuela",
         "pos": "voc.",
-        "cn": "街区",
-        "en": "neighborhoods",
-        "example": "Pedro Barrios, el héroe de Aranda de Duero: eligió el décimo del Gordo... por la fecha de su cumpleaños",
+        "cn": "轻歌剧",
+        "en": "operetta",
+        "example": "El Rey recibe en Zarzuela a Álvarez de Toledo como nueva presidenta del Congreso, que se confiesa \"muy emocionada\"",
         "audio": "./assets/audios/vocab_story_10_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「pedro」在文中的表达",
-      "detail": "「pedro」在本文语境下表示“彼得”，是地道西语新闻常用表达。"
+      "point": "核心词汇「recibe」在文中的表达",
+      "detail": "「recibe」在本文语境下表示“收到”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「pedro」在文中的中文含义是？",
+      "question": "西语单词「recibe」在文中的中文含义是？",
       "options": [
-        "A. 彼得",
+        "A. 收到",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「pedro」在此处意为：彼得。"
+      "explanation": "「recibe」在此处意为：收到。"
     },
     "audio_full_normal": "./assets/audios/story_10_normal.mp3",
     "audio_full_slow": "./assets/audios/story_10_slow.mp3"
