@@ -3,11 +3,11 @@ const DAILY_STORIES = [
   {
     "id": "story_1",
     "tag": "八卦 / 名人",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "title": {
-      "es": "Tu horóscopo diario: viernes 25 de diciembre de 2026",
-      "en": "Your daily horoscope: Friday, December 25, 2026",
-      "cn": "01. 您的每日星座运势：2026 年 12 月 25 日星期五"
+      "es": "Tu horóscopo diario: sábado 26 de diciembre de 2026",
+      "en": "Your daily horoscope: Saturday, December 26, 2026",
+      "cn": "01. 您的每日星座运势：2026 年 12 月 26 日星期六"
     },
     "intro": "在 20minutos.es 中查看昨天、今天和明天的星座运势",
     "sentences": [
@@ -20,9 +20,9 @@ const DAILY_STORIES = [
       },
       {
         "id": 2,
-        "es": "Tu horóscopo diario: viernes 25 de diciembre de 2026",
-        "en": "Your daily horoscope: Friday, December 25, 2026",
-        "cn": "您的每日星座运势：2026 年 12 月 25 日星期五",
+        "es": "Tu horóscopo diario: sábado 26 de diciembre de 2026",
+        "en": "Your daily horoscope: Saturday, December 26, 2026",
+        "cn": "您的每日星座运势：2026 年 12 月 26 日星期六",
         "audio": "./assets/audios/story_1_s2.mp3"
       }
     ],
@@ -40,7 +40,7 @@ const DAILY_STORIES = [
         "pos": "voc.",
         "cn": "日记",
         "en": "diary",
-        "example": "Tu horóscopo diario: viernes 25 de diciembre de 2026",
+        "example": "Tu horóscopo diario: sábado 26 de diciembre de 2026",
         "audio": "./assets/audios/vocab_story_1_2.mp3"
       }
     ],
@@ -64,60 +64,60 @@ const DAILY_STORIES = [
   {
     "id": "story_2",
     "tag": "八卦 / 名人",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "title": {
-      "es": "Sara Carbonero y Anabel Pantoja lloran la muerte de la bebé de Mayte Campos, que anunció que tiene cáncer en su embarazo",
-      "en": "Sara Carbonero and Anabel Pantoja mourn the death of Mayte Campos' baby, who announced that she had cancer during her pregnancy",
-      "cn": "02. 萨拉·卡博内罗 (Sara Carbonero) 和安娜贝尔·潘托哈 (Anabel Pantoja) 哀悼梅特·坎波斯 (Mayte Campos) 的孩子去世，她宣布自己在怀孕期间患有癌症"
+      "es": "El discurso de Catalina de Gales en la misa de villancicos: \"El mejor regalo que podemos ofrecer a otra persona es estar ahí\"",
+      "en": "Catherine of Wales's speech at the carol mass: \"The best gift we can offer another person is to be there\"",
+      "cn": "02. 威尔士的凯瑟琳在颂歌弥撒中的讲话：“我们能为他人提供的最好礼物就是亲临现场”"
     },
-    "intro": "在她孩子去世的那天，这位记者在她的 Instagram 账户上倾诉了她所有的痛苦，情绪激动",
+    "intro": "威尔士的凯瑟琳在颂歌弥撒中的讲话：“我们可以给予他人的最好礼物就是成为",
     "sentences": [
       {
         "id": 1,
-        "es": "La periodista ha volcado todo su sufrimiento en su cuenta de Instagram, el día del fallecimiento de su bebé, con un emotivo vídeo.",
-        "en": "The journalist has poured out all her suffering on her Instagram account, the day of her baby's death, with an emotional video.",
-        "cn": "这位记者在她的 Instagram 账户上通过一段情感视频倾诉了她孩子去世当天的所有痛苦。",
+        "es": "El discurso de Catalina de Gales en la misa de villancicos: \"El mejor regalo que podemos ofrecer a otra persona es estar ahí\".",
+        "en": "Catherine of Wales's speech at the carol mass: \"The best gift we can offer another person is to be there.\"",
+        "cn": "威尔士的凯瑟琳在颂歌弥撒中的讲话：“我们能为另一个人提供的最好的礼物就是在那里。”",
         "audio": "./assets/audios/story_2_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Sara Carbonero y Anabel Pantoja lloran la muerte de la bebé de Mayte Campos, que anunció que tiene cáncer en su embarazo",
-        "en": "Sara Carbonero and Anabel Pantoja mourn the death of Mayte Campos' baby, who announced that she had cancer during her pregnancy",
-        "cn": "萨拉·卡博内罗 (Sara Carbonero) 和安娜贝尔·潘托哈 (Anabel Pantoja) 哀悼梅特·坎波斯 (Mayte Campos) 的孩子去世，她宣布自己在怀孕期间患有癌症",
+        "es": "El discurso de Catalina de Gales en la misa de villancicos: \"El mejor regalo que podemos ofrecer a otra persona es estar ahí\"",
+        "en": "Catherine of Wales's speech at the carol mass: \"The best gift we can offer another person is to be there\"",
+        "cn": "威尔士的凯瑟琳在颂歌弥撒中的讲话：“我们能为他人提供的最好礼物就是亲临现场”",
         "audio": "./assets/audios/story_2_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "carbonero",
+        "word": "discurso",
         "pos": "voc.",
-        "cn": "山雀",
-        "en": "titmouse",
-        "example": "La periodista ha volcado todo su sufrimiento en su cuenta de Instagram, el día del fallecimiento de su bebé, con un emotivo vídeo.",
+        "cn": "演讲",
+        "en": "speech",
+        "example": "El discurso de Catalina de Gales en la misa de villancicos: \"El mejor regalo que podemos ofrecer a otra persona es estar ahí\".",
         "audio": "./assets/audios/vocab_story_2_1.mp3"
       },
       {
-        "word": "anabel",
+        "word": "catalina",
         "pos": "voc.",
-        "cn": "安娜贝尔",
-        "en": "Anabel",
-        "example": "Sara Carbonero y Anabel Pantoja lloran la muerte de la bebé de Mayte Campos, que anunció que tiene cáncer en su embarazo",
+        "cn": "凯瑟琳",
+        "en": "Catherine",
+        "example": "El discurso de Catalina de Gales en la misa de villancicos: \"El mejor regalo que podemos ofrecer a otra persona es estar ahí\"",
         "audio": "./assets/audios/vocab_story_2_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「carbonero」在文中的表达",
-      "detail": "「carbonero」在本文语境下表示“山雀”，是地道西语新闻常用表达。"
+      "point": "核心词汇「discurso」在文中的表达",
+      "detail": "「discurso」在本文语境下表示“演讲”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「carbonero」在文中的中文含义是？",
+      "question": "西语单词「discurso」在文中的中文含义是？",
       "options": [
-        "A. 山雀",
+        "A. 演讲",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「carbonero」在此处意为：山雀。"
+      "explanation": "「discurso」在此处意为：演讲。"
     },
     "audio_full_normal": "./assets/audios/story_2_normal.mp3",
     "audio_full_slow": "./assets/audios/story_2_slow.mp3"
@@ -125,60 +125,60 @@ const DAILY_STORIES = [
   {
     "id": "story_3",
     "tag": "八卦 / 名人",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "title": {
-      "es": "El bonito gesto de Cayetano Rivera con Tamara Gorro tras su reflexión sobre la Navidad: \"Te abrazo muy fuerte\"",
-      "en": "The beautiful gesture of Cayetano Rivera with Tamara Gorro after his reflection on Christmas: \"I hug you very tightly\"",
-      "cn": "03. 卡耶塔诺·里维拉 (Cayetano Rivera) 在圣诞节反思后与塔玛拉·戈罗 (Tamara Gorro) 的美丽姿态：“我紧紧地拥抱你”"
+      "es": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes y Bárbara Rey",
+      "en": "This is how famous people like María Pombo, Aitana, Paz Padilla, Laura Escanes and Bárbara Rey have celebrated Christmas Eve",
+      "cn": "03. María Pombo、Aitana、Paz Padilla、Laura Escanes 和 Bárbara Rey 等名人就是这样庆祝平安夜的"
     },
-    "intro": "在结束与内容创作者的关系几周后，这位斗牛士想表达他对内容创作者的喜爱之情。",
+    "intro": "María Pombo、Aitana、Paz Padilla、Laura Escanes 和 Bárbara Rey 等名人就是这样庆祝平安夜的",
     "sentences": [
       {
         "id": 1,
-        "es": "El torero ha querido mostrar su cariño a la creadora de contenido apenas unas semanas después de poner fin a su relación sentimental.",
-        "en": "The bullfighter wanted to show his affection for the content creator just a few weeks after ending their romantic relationship.",
-        "cn": "在结束与内容创作者的浪漫关系几周后，这位斗牛士想表达他对内容创作者的喜爱之情。",
+        "es": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes y Bárbara Rey.",
+        "en": "This is how famous people like María Pombo, Aitana, Paz Padilla, Laura Escanes and Bárbara Rey have celebrated Christmas Eve.",
+        "cn": "María Pombo、Aitana、Paz Padilla、Laura Escanes 和 Bárbara Rey 等名人就是这样庆祝平安夜的。",
         "audio": "./assets/audios/story_3_s1.mp3"
       },
       {
         "id": 2,
-        "es": "El bonito gesto de Cayetano Rivera con Tamara Gorro tras su reflexión sobre la Navidad: \"Te abrazo muy fuerte\"",
-        "en": "The beautiful gesture of Cayetano Rivera with Tamara Gorro after his reflection on Christmas: \"I hug you very tightly\"",
-        "cn": "卡耶塔诺·里维拉 (Cayetano Rivera) 在圣诞节反思后与塔玛拉·戈罗 (Tamara Gorro) 的美丽姿态：“我紧紧地拥抱你”",
+        "es": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes y Bárbara Rey",
+        "en": "This is how famous people like María Pombo, Aitana, Paz Padilla, Laura Escanes and Bárbara Rey have celebrated Christmas Eve",
+        "cn": "María Pombo、Aitana、Paz Padilla、Laura Escanes 和 Bárbara Rey 等名人就是这样庆祝平安夜的",
         "audio": "./assets/audios/story_3_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "bonito",
+        "word": "celebrado",
         "pos": "voc.",
-        "cn": "漂亮的",
-        "en": "pretty",
-        "example": "El torero ha querido mostrar su cariño a la creadora de contenido apenas unas semanas después de poner fin a su relación sentimental.",
+        "cn": "著名",
+        "en": "celebrated",
+        "example": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes y Bárbara Rey.",
         "audio": "./assets/audios/vocab_story_3_1.mp3"
       },
       {
-        "word": "gesto",
+        "word": "nochebuena",
         "pos": "voc.",
-        "cn": "手势",
-        "en": "gesture",
-        "example": "El bonito gesto de Cayetano Rivera con Tamara Gorro tras su reflexión sobre la Navidad: \"Te abrazo muy fuerte\"",
+        "cn": "圣诞节前夕",
+        "en": "Christmas Eve",
+        "example": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes y Bárbara Rey",
         "audio": "./assets/audios/vocab_story_3_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「bonito」在文中的表达",
-      "detail": "「bonito」在本文语境下表示“漂亮的”，是地道西语新闻常用表达。"
+      "point": "核心词汇「celebrado」在文中的表达",
+      "detail": "「celebrado」在本文语境下表示“著名”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「bonito」在文中的中文含义是？",
+      "question": "西语单词「celebrado」在文中的中文含义是？",
       "options": [
-        "A. 漂亮的",
+        "A. 著名",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「bonito」在此处意为：漂亮的。"
+      "explanation": "「celebrado」在此处意为：著名。"
     },
     "audio_full_normal": "./assets/audios/story_3_normal.mp3",
     "audio_full_slow": "./assets/audios/story_3_slow.mp3"
@@ -186,7 +186,7 @@ const DAILY_STORIES = [
   {
     "id": "story_4",
     "tag": "体育 / 赛事",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "title": {
       "es": "Quincy Promes, exjugador del Sevilla, condenado a ocho años de cárcel por tráfico de drogas y agresión con arma blanca",
       "en": "Quincy Promes, former Sevilla player, sentenced to eight years in prison for drug trafficking and assault with a knife",
@@ -247,10 +247,10 @@ const DAILY_STORIES = [
   {
     "id": "story_5",
     "tag": "体育 / 赛事",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "title": {
       "es": "Sale a la luz un detalle clave del caso Freire: no hay grabaciones ni registros de acceso en las cámaras de seguridad",
-      "en": "A key detail of the Freire case comes to light: there are no recordings or access records in the security cameras",
+      "en": "A key detail of the Freire case comes to light: there are no recordings or access logs in the security cameras",
       "cn": "05. 弗莱雷案的一个关键细节曝光：安全摄像头中没有录音或访问记录"
     },
     "intro": "此外，前自行车手的辩方已对被告的监禁提出上诉，认为这是“最后的措施”。",
@@ -265,8 +265,8 @@ const DAILY_STORIES = [
       {
         "id": 2,
         "es": "Sale a la luz un detalle clave del caso Freire: no hay grabaciones ni registros de acceso en las cámaras de seguridad",
-        "en": "A key detail of the Freire case comes to light: there are no recordings or access records in the security cameras",
-        "cn": "弗莱雷案的一个关键细节曝光：安全摄像头中没有录音或访问记录",
+        "en": "A key detail of the Freire case comes to light: there are no recordings or access logs in the security cameras",
+        "cn": "弗莱雷案的一个关键细节曝光：安全摄像头中没有录音或访问日志",
         "audio": "./assets/audios/story_5_s2.mp3"
       }
     ],
@@ -308,7 +308,7 @@ const DAILY_STORIES = [
   {
     "id": "story_6",
     "tag": "体育 / 赛事",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "title": {
       "es": "Jana Maradona, hija de Diego Armando, sobre las condenas del juicio: \"Faltan personas, mi papá tendría que estar aquí\"",
       "en": "Jana Maradona, daughter of Diego Armando, on the convictions of the trial: \"People are missing, my father should be here\"",
@@ -320,7 +320,7 @@ const DAILY_STORIES = [
         "id": 1,
         "es": "El juicio sobre la muerte del astro argentino conoció su veredicto este martes entre la satisfacción generalizada por las condenas.",
         "en": "The trial on the death of the Argentine star reached its verdict this Tuesday amid widespread satisfaction with the convictions.",
-        "cn": "关于这位阿根廷球星死亡的审判于周二做出了判决，人们对定罪表示普遍满意。",
+        "cn": "对这位阿根廷球星死亡的审判于周二做出了判决，人们对定罪普遍感到满意。",
         "audio": "./assets/audios/story_6_s1.mp3"
       },
       {
@@ -369,60 +369,60 @@ const DAILY_STORIES = [
   {
     "id": "story_7",
     "tag": "文化 / 艺术",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "title": {
-      "es": "Muere David Manzur, referente de la pintura colombiana, a los 97 años",
-      "en": "David Manzur, a reference in Colombian painting, dies at the age of 97",
-      "cn": "07. 哥伦比亚绘画界的代表人物大卫·曼祖尔 (David Manzur) 去世，享年 97 岁"
+      "es": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'",
+      "en": "The Irish Guards pay tribute to Clint Eastwood with the unforgettable music of 'The Good, the Bad and the Ugly'",
+      "cn": "07. 爱尔兰卫兵用令人难忘的音乐《善恶丑》向克林特·伊斯特伍德致敬"
     },
-    "intro": "根据他的团队发布的声明，这位艺术家在巴里查拉镇自然死亡。",
+    "intro": "爱尔兰卫兵用令人难忘的《黄金三镖客》音乐向克林特·伊斯特伍德致敬",
     "sentences": [
       {
         "id": 1,
-        "es": "El artista murió por causas naturales en la localidad de Barichara, según el comunicado difundido por su equipo.",
-        "en": "The artist died of natural causes in the town of Barichara, according to the statement released by his team.",
-        "cn": "根据他的团队发布的声明，这位艺术家在巴里查拉镇自然死亡。",
+        "es": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'.",
+        "en": "The Irish Guards pay tribute to Clint Eastwood with the unforgettable music of 'The Good, the Bad and the Ugly'.",
+        "cn": "爱尔兰卫兵用令人难忘的音乐《善恶丑》向克林特·伊斯特伍德致敬。",
         "audio": "./assets/audios/story_7_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Muere David Manzur, referente de la pintura colombiana, a los 97 años",
-        "en": "David Manzur, a reference in Colombian painting, dies at the age of 97",
-        "cn": "哥伦比亚绘画界的代表人物大卫·曼祖尔 (David Manzur) 去世，享年 97 岁",
+        "es": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'",
+        "en": "The Irish Guards pay tribute to Clint Eastwood with the unforgettable music of 'The Good, the Bad and the Ugly'",
+        "cn": "爱尔兰卫兵用令人难忘的音乐《善恶丑》向克林特·伊斯特伍德致敬",
         "audio": "./assets/audios/story_7_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "muere",
+        "word": "irish",
         "pos": "voc.",
-        "cn": "死",
-        "en": "die",
-        "example": "El artista murió por causas naturales en la localidad de Barichara, según el comunicado difundido por su equipo.",
+        "cn": "爱尔兰语的",
+        "en": "irish",
+        "example": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'.",
         "audio": "./assets/audios/vocab_story_7_1.mp3"
       },
       {
-        "word": "david",
+        "word": "guards",
         "pos": "voc.",
-        "cn": "大卫",
-        "en": "David",
-        "example": "Muere David Manzur, referente de la pintura colombiana, a los 97 años",
+        "cn": "守卫",
+        "en": "guards",
+        "example": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'",
         "audio": "./assets/audios/vocab_story_7_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「muere」在文中的表达",
-      "detail": "「muere」在本文语境下表示“死”，是地道西语新闻常用表达。"
+      "point": "核心词汇「irish」在文中的表达",
+      "detail": "「irish」在本文语境下表示“爱尔兰语的”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「muere」在文中的中文含义是？",
+      "question": "西语单词「irish」在文中的中文含义是？",
       "options": [
-        "A. 死",
+        "A. 爱尔兰语的",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「muere」在此处意为：死。"
+      "explanation": "「irish」在此处意为：爱尔兰语的。"
     },
     "audio_full_normal": "./assets/audios/story_7_normal.mp3",
     "audio_full_slow": "./assets/audios/story_7_slow.mp3"
@@ -430,60 +430,60 @@ const DAILY_STORIES = [
   {
     "id": "story_8",
     "tag": "文化 / 艺术",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "title": {
-      "es": "La poesía también es para la Navidad: los mejores versos para entendidos e inexpertos",
-      "en": "Poetry is also for Christmas: the best verses for experts and inexperienced",
-      "cn": "08. 诗歌也适合圣诞节：专家和新手的最佳诗句"
+      "es": "Lo mejor de la cultura pop en 2026 para Motel Margot",
+      "en": "The best of pop culture in 2026 for Motel Margot",
+      "cn": "08. 玛戈特汽车旅馆 2026 年最佳流行文化"
     },
-    "intro": "随着“27 一代”一百周年的临近，这一类型在经典和奖项之间不断更新。",
+    "intro": "在他对小说的探索中，美国、西方、行星……通过海明威的第一部伟大作品《嘉年华》",
     "sentences": [
       {
         "id": 1,
-        "es": "El género se renueva entre clásicos y premios, con el centenario de la Generación del 27 en puertas.",
-        "en": "The genre is renewed between classics and awards, with the centenary of the Generation of '27 approaching.",
-        "cn": "随着“27 一代”一百周年的临近，这一类型在经典和奖项之间不断更新。",
+        "es": "En su búsqueda de la novela, americana, occidental, planetaria.",
+        "en": "In his search for the novel, American, Western, planetary.",
+        "cn": "在他寻找小说时，美国的、西方的、行星的。",
         "audio": "./assets/audios/story_8_s1.mp3"
       },
       {
         "id": 2,
-        "es": "La poesía también es para la Navidad: los mejores versos para entendidos e inexpertos",
-        "en": "Poetry is also for Christmas: the best verses for experts and inexperienced",
-        "cn": "诗歌也适合圣诞节：专家和新手的最佳诗句",
+        "es": "a través de Fiesta, la primera gran obra del Hemingway.",
+        "en": "through Fiesta, Hemingway's first great work.",
+        "cn": "通过海明威的第一部伟大作品《嘉年华》。",
         "audio": "./assets/audios/story_8_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "poesía",
+        "word": "mejor",
         "pos": "voc.",
-        "cn": "诗",
-        "en": "poetry",
-        "example": "El género se renueva entre clásicos y premios, con el centenario de la Generación del 27 en puertas.",
+        "cn": "更好的",
+        "en": "better",
+        "example": "En su búsqueda de la novela, americana, occidental, planetaria.",
         "audio": "./assets/audios/vocab_story_8_1.mp3"
       },
       {
-        "word": "navidad",
+        "word": "cultura",
         "pos": "voc.",
-        "cn": "圣诞节",
-        "en": "Christmas",
-        "example": "La poesía también es para la Navidad: los mejores versos para entendidos e inexpertos",
+        "cn": "文化",
+        "en": "culture",
+        "example": "a través de Fiesta, la primera gran obra del Hemingway.",
         "audio": "./assets/audios/vocab_story_8_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「poesía」在文中的表达",
-      "detail": "「poesía」在本文语境下表示“诗”，是地道西语新闻常用表达。"
+      "point": "核心词汇「mejor」在文中的表达",
+      "detail": "「mejor」在本文语境下表示“更好的”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「poesía」在文中的中文含义是？",
+      "question": "西语单词「mejor」在文中的中文含义是？",
       "options": [
-        "A. 诗",
+        "A. 更好的",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「poesía」在此处意为：诗。"
+      "explanation": "「mejor」在此处意为：更好的。"
     },
     "audio_full_normal": "./assets/audios/story_8_normal.mp3",
     "audio_full_slow": "./assets/audios/story_8_slow.mp3"
@@ -491,60 +491,60 @@ const DAILY_STORIES = [
   {
     "id": "story_9",
     "tag": "生活 / 资讯",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "title": {
-      "es": "El Rey llama a los españoles a cuidar la convivencia e ir \"todos a una\" para no dejar a los jóvenes \"un país enfadado\"",
-      "en": "The King calls on the Spanish to take care of coexistence and go \"all together\" so as not to leave young people \"an angry country\"",
-      "cn": "09. 国王呼吁西班牙人照顾共存并“齐心协力”，以免给年轻人留下“一个愤怒的国家”"
+      "es": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Steven Spielberg por la dirección\"",
+      "en": "The PP describes the King's Christmas speech as \"comforting\" while Frente Amplio congratulates \"Steven Spielberg for his direction\"",
+      "cn": "09. 人民党将国王的圣诞演讲描述为“令人欣慰”，而阵线则祝贺“史蒂文·斯皮尔伯格的指导”"
     },
-    "intro": "君主悼念阿达穆兹和乌尔达的受害者、休达公民，并要求解决石油价格危机",
+    "intro": "国王的讲话是在与各政党就最终方案进行磋商前三天发表的。",
     "sentences": [
       {
         "id": 1,
-        "es": "El monarca recuerda a las víctimas de Adamuz y Urda, a los ciudadanos de Ceuta y pide abordar la crisis de precios, de la vivienda y conservar los servicios públicos.",
-        "en": "The monarch remembers the victims of Adamuz and Urda, the citizens of Ceuta and asks to address the price and housing crisis and preserve public services.",
-        "cn": "君主悼念阿达穆兹和乌尔达的受害者、休达公民，并要求解决价格和住房危机并维护公共服务。",
+        "es": "El discurso del monarca se produce a tan solo tres días de las consultas con los partidos políticos de cara a la eventual investidura del líder del PP, Alberto Núñez Feijóo, como nuevo presidente del Gobierno.",
+        "en": "The monarch's speech takes place just three days before the consultations with the political parties regarding the eventual investiture of the leader of the PP, Alberto Núñez Feijóo, as the new President of the Government.",
+        "cn": "国王发表讲话的三天前，我们将与各政党就最终任命人民党领导人阿尔贝托·努涅斯·费霍 (Alberto Núñez Feijóo) 担任新政府主席事宜进行磋商。",
         "audio": "./assets/audios/story_9_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Aboga por la integración y la protección de derechos de los inmigrantes sin dejar de escuchar el \"sentir de la ciudadanía\".",
-        "en": "It advocates for the integration and protection of immigrants' rights without ceasing to listen to the \"feelings of citizens.\"",
-        "cn": "它主张融合和保护移民权利，同时不断倾听“公民的感受”。",
+        "es": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Steven Spielberg por la dirección\"",
+        "en": "The PP describes the King's Christmas speech as \"comforting\" while Frente Amplio congratulates \"Steven Spielberg for his direction\"",
+        "cn": "人民党将国王的圣诞演讲描述为“令人欣慰”，而阵线则祝贺“史蒂文·斯皮尔伯格的指导”",
         "audio": "./assets/audios/story_9_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "llama",
+        "word": "califica",
         "pos": "voc.",
-        "cn": "来电",
-        "en": "calls",
-        "example": "El monarca recuerda a las víctimas de Adamuz y Urda, a los ciudadanos de Ceuta y pide abordar la crisis de precios, de la vivienda y conservar los servicios públicos.",
+        "cn": "有资格",
+        "en": "qualify",
+        "example": "El discurso del monarca se produce a tan solo tres días de las consultas con los partidos políticos de cara a la eventual investidura del líder del PP, Alberto Núñez Feijóo, como nuevo presidente del Gobierno.",
         "audio": "./assets/audios/vocab_story_9_1.mp3"
       },
       {
-        "word": "españoles",
+        "word": "reconfortante",
         "pos": "voc.",
-        "cn": "西班牙语",
-        "en": "spanish",
-        "example": "Aboga por la integración y la protección de derechos de los inmigrantes sin dejar de escuchar el \"sentir de la ciudadanía\".",
+        "cn": "安慰的",
+        "en": "comforting",
+        "example": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Steven Spielberg por la dirección\"",
         "audio": "./assets/audios/vocab_story_9_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「llama」在文中的表达",
-      "detail": "「llama」在本文语境下表示“来电”，是地道西语新闻常用表达。"
+      "point": "核心词汇「califica」在文中的表达",
+      "detail": "「califica」在本文语境下表示“有资格”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「llama」在文中的中文含义是？",
+      "question": "西语单词「califica」在文中的中文含义是？",
       "options": [
-        "A. 来电",
+        "A. 有资格",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「llama」在此处意为：来电。"
+      "explanation": "「califica」在此处意为：有资格。"
     },
     "audio_full_normal": "./assets/audios/story_9_normal.mp3",
     "audio_full_slow": "./assets/audios/story_9_slow.mp3"
@@ -552,60 +552,60 @@ const DAILY_STORIES = [
   {
     "id": "story_10",
     "tag": "生活 / 资讯",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "title": {
-      "es": "Un Belén de más de 200 piezas, el Mundial y fotos de Adamuz, Urda y Ceuta: la escenografía del discurso",
-      "en": "A Nativity scene of more than 200 pieces, the World Cup and photos of Adamuz, Urda and Ceuta: the scenography of the speech",
-      "cn": "10. 超过 200 块的耶稣诞生场景、世界杯以及阿达穆兹、乌尔达和休达的照片：演讲的布景"
+      "es": "Las diez frases clave del discurso de Navidad de Felipe VI",
+      "en": "The ten key phrases from Felipe VI's Christmas speech",
+      "cn": "10. 费利佩六世圣诞演讲中的十个关键词"
     },
-    "intro": "女王回来发表传统的圣诞节演讲，就像他去年第一次做的那样。",
+    "intro": "国王同时记得阿达穆斯和乌尔达的事故，以及休达的危机和森林火灾",
     "sentences": [
       {
         "id": 1,
-        "es": "El monarca ha vuelto a dar su tradicional discurso de Navidad de pie, como ya hizo el año pasado por primera vez, y en el Palacio Real de Madrid.",
-        "en": "The monarch has once again given his traditional Christmas speech standing, as he did last year for the first time, and in the Royal Palace of Madrid.",
-        "cn": "国王再次像去年一样在马德里王宫发表了传统的圣诞节演讲。",
+        "es": "El Rey recuerda a los accidentes de Adamuz y Urda, así como la crisis de Ceuta y los incendios forestales, a la par que pide que en la nueva legislatura prevalezcan \"el respeto y la concordia\".",
+        "en": "The King remembers the accidents in Adamuz and Urda, as well as the crisis in Ceuta and the forest fires, while asking that \"respect and harmony\" prevail in the new legislature.",
+        "cn": "国王记得阿达穆兹和乌尔达的事故，以及休达的危机和森林火灾，同时要求新立法机构盛行“尊重与和谐”。",
         "audio": "./assets/audios/story_10_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Un Belén de más de 200 piezas, el Mundial y fotos de Adamuz, Urda y Ceuta: la escenografía del discurso",
-        "en": "A Nativity scene of more than 200 pieces, the World Cup and photos of Adamuz, Urda and Ceuta: the scenography of the speech",
-        "cn": "超过 200 块的耶稣诞生场景、世界杯以及阿达穆兹、乌尔达和休达的照片：演讲的布景",
+        "es": "Las diez frases clave del discurso de Navidad de Felipe VI",
+        "en": "The ten key phrases from Felipe VI's Christmas speech",
+        "cn": "费利佩六世圣诞演讲中的十个关键词",
         "audio": "./assets/audios/story_10_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "belén",
+        "word": "frases",
         "pos": "voc.",
-        "cn": "耶稣诞生的场景",
-        "en": "nativity scene",
-        "example": "El monarca ha vuelto a dar su tradicional discurso de Navidad de pie, como ya hizo el año pasado por primera vez, y en el Palacio Real de Madrid.",
+        "cn": "短语",
+        "en": "phrases",
+        "example": "El Rey recuerda a los accidentes de Adamuz y Urda, así como la crisis de Ceuta y los incendios forestales, a la par que pide que en la nueva legislatura prevalezcan \"el respeto y la concordia\".",
         "audio": "./assets/audios/vocab_story_10_1.mp3"
       },
       {
-        "word": "piezas",
+        "word": "clave",
         "pos": "voc.",
-        "cn": "部分",
-        "en": "parts",
-        "example": "Un Belén de más de 200 piezas, el Mundial y fotos de Adamuz, Urda y Ceuta: la escenografía del discurso",
+        "cn": "线索",
+        "en": "clue",
+        "example": "Las diez frases clave del discurso de Navidad de Felipe VI",
         "audio": "./assets/audios/vocab_story_10_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「belén」在文中的表达",
-      "detail": "「belén」在本文语境下表示“耶稣诞生的场景”，是地道西语新闻常用表达。"
+      "point": "核心词汇「frases」在文中的表达",
+      "detail": "「frases」在本文语境下表示“短语”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「belén」在文中的中文含义是？",
+      "question": "西语单词「frases」在文中的中文含义是？",
       "options": [
-        "A. 耶稣诞生的场景",
+        "A. 短语",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「belén」在此处意为：耶稣诞生的场景。"
+      "explanation": "「frases」在此处意为：短语。"
     },
     "audio_full_normal": "./assets/audios/story_10_normal.mp3",
     "audio_full_slow": "./assets/audios/story_10_slow.mp3"
