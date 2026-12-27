@@ -3,11 +3,11 @@ const DAILY_STORIES = [
   {
     "id": "story_1",
     "tag": "八卦 / 名人",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "title": {
-      "es": "Tu horóscopo diario: sábado 26 de diciembre de 2026",
-      "en": "Your daily horoscope: Saturday, December 26, 2026",
-      "cn": "01. 您的每日星座运势：2026 年 12 月 26 日星期六"
+      "es": "Tu horóscopo diario: domingo 27 de diciembre de 2026",
+      "en": "Your daily horoscope: Sunday, December 27, 2026",
+      "cn": "01. 您的每日星座运势：2026 年 12 月 27 日星期日"
     },
     "intro": "在 20minutos.es 中查看昨天、今天和明天的星座运势",
     "sentences": [
@@ -20,9 +20,9 @@ const DAILY_STORIES = [
       },
       {
         "id": 2,
-        "es": "Tu horóscopo diario: sábado 26 de diciembre de 2026",
-        "en": "Your daily horoscope: Saturday, December 26, 2026",
-        "cn": "您的每日星座运势：2026 年 12 月 26 日星期六",
+        "es": "Tu horóscopo diario: domingo 27 de diciembre de 2026",
+        "en": "Your daily horoscope: Sunday, December 27, 2026",
+        "cn": "您的每日星座运势：2026 年 12 月 27 日星期日",
         "audio": "./assets/audios/story_1_s2.mp3"
       }
     ],
@@ -40,7 +40,7 @@ const DAILY_STORIES = [
         "pos": "voc.",
         "cn": "日记",
         "en": "diary",
-        "example": "Tu horóscopo diario: sábado 26 de diciembre de 2026",
+        "example": "Tu horóscopo diario: domingo 27 de diciembre de 2026",
         "audio": "./assets/audios/vocab_story_1_2.mp3"
       }
     ],
@@ -64,60 +64,60 @@ const DAILY_STORIES = [
   {
     "id": "story_2",
     "tag": "八卦 / 名人",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "title": {
-      "es": "El discurso de Catalina de Gales en la misa de villancicos: \"El mejor regalo que podemos ofrecer a otra persona es estar ahí\"",
-      "en": "Catherine of Wales's speech at the carol mass: \"The best gift we can offer another person is to be there\"",
-      "cn": "02. 威尔士的凯瑟琳在颂歌弥撒中的讲话：“我们能为他人提供的最好礼物就是亲临现场”"
+      "es": "Anabel Alonso habla de su hijo y confiesa cómo afronta la Navidad: \"Me está dando una vida\"",
+      "en": "Anabel Alonso talks about her son and confesses how she faces Christmas: \"He is giving me a life\"",
+      "cn": "02. 安娜贝尔·阿隆索谈论她的儿子并坦白她如何面对圣诞节：“他给了我生命”"
     },
-    "intro": "威尔士的凯瑟琳在颂歌弥撒中的讲话：“我们可以给予他人的最好礼物就是成为",
+    "intro": "自从成为母亲后，这位女演员又恢复了对圣诞节的热情。",
     "sentences": [
       {
         "id": 1,
-        "es": "El discurso de Catalina de Gales en la misa de villancicos: \"El mejor regalo que podemos ofrecer a otra persona es estar ahí\".",
-        "en": "Catherine of Wales's speech at the carol mass: \"The best gift we can offer another person is to be there.\"",
-        "cn": "威尔士的凯瑟琳在颂歌弥撒中的讲话：“我们能为另一个人提供的最好的礼物就是在那里。”",
+        "es": "La actriz ha recuperado la ilusión por la Navidad desde que es madre.",
+        "en": "The actress has regained her enthusiasm for Christmas since she became a mother.",
+        "cn": "自从成为母亲后，这位女演员又恢复了对圣诞节的热情。",
         "audio": "./assets/audios/story_2_s1.mp3"
       },
       {
         "id": 2,
-        "es": "El discurso de Catalina de Gales en la misa de villancicos: \"El mejor regalo que podemos ofrecer a otra persona es estar ahí\"",
-        "en": "Catherine of Wales's speech at the carol mass: \"The best gift we can offer another person is to be there\"",
-        "cn": "威尔士的凯瑟琳在颂歌弥撒中的讲话：“我们能为他人提供的最好礼物就是亲临现场”",
+        "es": "Anabel Alonso habla de su hijo y confiesa cómo afronta la Navidad: \"Me está dando una vida\"",
+        "en": "Anabel Alonso talks about her son and confesses how she faces Christmas: \"He is giving me a life\"",
+        "cn": "安娜贝尔·阿隆索谈论她的儿子并坦白她如何面对圣诞节：“他给了我生命”",
         "audio": "./assets/audios/story_2_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "discurso",
+        "word": "anabel",
         "pos": "voc.",
-        "cn": "演讲",
-        "en": "speech",
-        "example": "El discurso de Catalina de Gales en la misa de villancicos: \"El mejor regalo que podemos ofrecer a otra persona es estar ahí\".",
+        "cn": "安娜贝尔",
+        "en": "Anabel",
+        "example": "La actriz ha recuperado la ilusión por la Navidad desde que es madre.",
         "audio": "./assets/audios/vocab_story_2_1.mp3"
       },
       {
-        "word": "catalina",
+        "word": "alonso",
         "pos": "voc.",
-        "cn": "凯瑟琳",
-        "en": "Catherine",
-        "example": "El discurso de Catalina de Gales en la misa de villancicos: \"El mejor regalo que podemos ofrecer a otra persona es estar ahí\"",
+        "cn": "阿隆索",
+        "en": "alonso",
+        "example": "Anabel Alonso habla de su hijo y confiesa cómo afronta la Navidad: \"Me está dando una vida\"",
         "audio": "./assets/audios/vocab_story_2_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「discurso」在文中的表达",
-      "detail": "「discurso」在本文语境下表示“演讲”，是地道西语新闻常用表达。"
+      "point": "核心词汇「anabel」在文中的表达",
+      "detail": "「anabel」在本文语境下表示“安娜贝尔”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「discurso」在文中的中文含义是？",
+      "question": "西语单词「anabel」在文中的中文含义是？",
       "options": [
-        "A. 演讲",
+        "A. 安娜贝尔",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「discurso」在此处意为：演讲。"
+      "explanation": "「anabel」在此处意为：安娜贝尔。"
     },
     "audio_full_normal": "./assets/audios/story_2_normal.mp3",
     "audio_full_slow": "./assets/audios/story_2_slow.mp3"
@@ -125,60 +125,60 @@ const DAILY_STORIES = [
   {
     "id": "story_3",
     "tag": "八卦 / 名人",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "title": {
-      "es": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes y Bárbara Rey",
-      "en": "This is how famous people like María Pombo, Aitana, Paz Padilla, Laura Escanes and Bárbara Rey have celebrated Christmas Eve",
-      "cn": "03. María Pombo、Aitana、Paz Padilla、Laura Escanes 和 Bárbara Rey 等名人就是这样庆祝平安夜的"
+      "es": "Amador Mohedano desvela con quién ha pasado la Navidad: \"Yo nunca estoy solo\"",
+      "en": "Amador Mohedano reveals who he spent Christmas with: \"I am never alone\"",
+      "cn": "03. 阿马多尔·莫赫达诺 (Amador Mohedano) 透露与谁一起度过圣诞节：“我从不孤单”"
     },
-    "intro": "María Pombo、Aitana、Paz Padilla、Laura Escanes 和 Bárbara Rey 等名人就是这样庆祝平安夜的",
+    "intro": "罗西奥·胡拉多 (Rocío Jurado) 的兄弟这些天与儿子和杰奎琳 (Jacqueline) 在一起。",
     "sentences": [
       {
         "id": 1,
-        "es": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes y Bárbara Rey.",
-        "en": "This is how famous people like María Pombo, Aitana, Paz Padilla, Laura Escanes and Bárbara Rey have celebrated Christmas Eve.",
-        "cn": "María Pombo、Aitana、Paz Padilla、Laura Escanes 和 Bárbara Rey 等名人就是这样庆祝平安夜的。",
+        "es": "El hermano de Rocío Jurado está pasando estos días junto a su hijo y a Jacqueline.",
+        "en": "Rocío Jurado's brother is spending these days with his son and Jacqueline.",
+        "cn": "罗西奥·胡拉多 (Rocío Jurado) 的兄弟这些天与儿子和杰奎琳 (Jacqueline) 在一起。",
         "audio": "./assets/audios/story_3_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes y Bárbara Rey",
-        "en": "This is how famous people like María Pombo, Aitana, Paz Padilla, Laura Escanes and Bárbara Rey have celebrated Christmas Eve",
-        "cn": "María Pombo、Aitana、Paz Padilla、Laura Escanes 和 Bárbara Rey 等名人就是这样庆祝平安夜的",
+        "es": "Amador Mohedano desvela con quién ha pasado la Navidad: \"Yo nunca estoy solo\"",
+        "en": "Amador Mohedano reveals who he spent Christmas with: \"I am never alone\"",
+        "cn": "阿马多尔·莫赫达诺 (Amador Mohedano) 透露与谁一起度过圣诞节：“我从不孤单”",
         "audio": "./assets/audios/story_3_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "celebrado",
+        "word": "amador",
         "pos": "voc.",
-        "cn": "著名",
-        "en": "celebrated",
-        "example": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes y Bárbara Rey.",
+        "cn": "情人",
+        "en": "lover",
+        "example": "El hermano de Rocío Jurado está pasando estos días junto a su hijo y a Jacqueline.",
         "audio": "./assets/audios/vocab_story_3_1.mp3"
       },
       {
-        "word": "nochebuena",
+        "word": "mohedano",
         "pos": "voc.",
-        "cn": "圣诞节前夕",
-        "en": "Christmas Eve",
-        "example": "Así han celebrado la Nochebuena famosas como María Pombo, Aitana, Paz Padilla, Laura Escanes y Bárbara Rey",
+        "cn": "莫希丹人",
+        "en": "mohedan",
+        "example": "Amador Mohedano desvela con quién ha pasado la Navidad: \"Yo nunca estoy solo\"",
         "audio": "./assets/audios/vocab_story_3_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「celebrado」在文中的表达",
-      "detail": "「celebrado」在本文语境下表示“著名”，是地道西语新闻常用表达。"
+      "point": "核心词汇「amador」在文中的表达",
+      "detail": "「amador」在本文语境下表示“情人”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「celebrado」在文中的中文含义是？",
+      "question": "西语单词「amador」在文中的中文含义是？",
       "options": [
-        "A. 著名",
+        "A. 情人",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「celebrado」在此处意为：著名。"
+      "explanation": "「amador」在此处意为：情人。"
     },
     "audio_full_normal": "./assets/audios/story_3_normal.mp3",
     "audio_full_slow": "./assets/audios/story_3_slow.mp3"
@@ -186,60 +186,60 @@ const DAILY_STORIES = [
   {
     "id": "story_4",
     "tag": "体育 / 赛事",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "title": {
-      "es": "Quincy Promes, exjugador del Sevilla, condenado a ocho años de cárcel por tráfico de drogas y agresión con arma blanca",
-      "en": "Quincy Promes, former Sevilla player, sentenced to eight years in prison for drug trafficking and assault with a knife",
-      "cn": "04. 前塞维利亚球员昆西·普罗梅斯因贩毒和持刀袭击被判入狱八年"
+      "es": "La defensa de Óscar Freire recurre el auto de prisión y pide su salida de la cárcel",
+      "en": "Óscar Freire's defense appeals the prison order and asks for his release from prison",
+      "cn": "04. 奥斯卡·弗莱雷的辩护律师对监狱命令提出上诉，并要求将他释放出狱"
     },
-    "intro": "这位前足球运动员于 2025 年被捕，并在几年没有出现在荷兰司法机构面前后被引渡到荷兰。",
+    "intro": "通过某种控制措施，可以释放这名前自行车手。",
     "sentences": [
       {
         "id": 1,
-        "es": "El exfutbolista fue detenido en 2025 y extraditado a Países Bajos tras varios años sin comparecer ante la justicia neerlandesa.",
-        "en": "The former footballer was arrested in 2025 and extradited to the Netherlands after several years without appearing before Dutch justice.",
-        "cn": "这位前足球运动员于 2025 年被捕，并在几年没有出现在荷兰司法机构面前后被引渡到荷兰。",
+        "es": "El exciclista podría salir en libertad con algún tipo de medida de control.",
+        "en": "The ex-cyclist could be released with some type of control measure.",
+        "cn": "通过某种控制措施，可以释放这名前自行车手。",
         "audio": "./assets/audios/story_4_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Quincy Promes, exjugador del Sevilla, condenado a ocho años de cárcel por tráfico de drogas y agresión con arma blanca",
-        "en": "Quincy Promes, former Sevilla player, sentenced to eight years in prison for drug trafficking and assault with a knife",
-        "cn": "前塞维利亚球员昆西·普罗梅斯因贩毒和持刀袭击被判入狱八年",
+        "es": "La defensa de Óscar Freire recurre el auto de prisión y pide su salida de la cárcel",
+        "en": "Óscar Freire's defense appeals the prison order and asks for his release from prison",
+        "cn": "奥斯卡·弗莱雷的辩护律师对监狱命令提出上诉，并要求将他释放出狱",
         "audio": "./assets/audios/story_4_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "quincy",
+        "word": "defensa",
         "pos": "voc.",
-        "cn": "昆西",
-        "en": "quincy",
-        "example": "El exfutbolista fue detenido en 2025 y extraditado a Países Bajos tras varios años sin comparecer ante la justicia neerlandesa.",
+        "cn": "防御",
+        "en": "defense",
+        "example": "El exciclista podría salir en libertad con algún tipo de medida de control.",
         "audio": "./assets/audios/vocab_story_4_1.mp3"
       },
       {
-        "word": "promes",
+        "word": "óscar",
         "pos": "voc.",
-        "cn": "承诺",
-        "en": "promises",
-        "example": "Quincy Promes, exjugador del Sevilla, condenado a ocho años de cárcel por tráfico de drogas y agresión con arma blanca",
+        "cn": "奥斯卡",
+        "en": "oscar",
+        "example": "La defensa de Óscar Freire recurre el auto de prisión y pide su salida de la cárcel",
         "audio": "./assets/audios/vocab_story_4_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「quincy」在文中的表达",
-      "detail": "「quincy」在本文语境下表示“昆西”，是地道西语新闻常用表达。"
+      "point": "核心词汇「defensa」在文中的表达",
+      "detail": "「defensa」在本文语境下表示“防御”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「quincy」在文中的中文含义是？",
+      "question": "西语单词「defensa」在文中的中文含义是？",
       "options": [
-        "A. 昆西",
+        "A. 防御",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「quincy」在此处意为：昆西。"
+      "explanation": "「defensa」在此处意为：防御。"
     },
     "audio_full_normal": "./assets/audios/story_4_normal.mp3",
     "audio_full_slow": "./assets/audios/story_4_slow.mp3"
@@ -247,60 +247,60 @@ const DAILY_STORIES = [
   {
     "id": "story_5",
     "tag": "体育 / 赛事",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "title": {
-      "es": "Sale a la luz un detalle clave del caso Freire: no hay grabaciones ni registros de acceso en las cámaras de seguridad",
-      "en": "A key detail of the Freire case comes to light: there are no recordings or access logs in the security cameras",
-      "cn": "05. 弗莱雷案的一个关键细节曝光：安全摄像头中没有录音或访问记录"
+      "es": "LeBron y Bronny James, primer duelo padre-hijo en la historia de la NBA: \"Uno ni siquiera sueña con algo así\"",
+      "en": "LeBron and Bronny James, first father-son duel in NBA history: \"You don't even dream of something like that\"",
+      "cn": "05. 勒布朗和布朗尼·詹姆斯，NBA历史上第一场父子对决：“你做梦也想不到这样的事情”"
     },
-    "intro": "此外，前自行车手的辩方已对被告的监禁提出上诉，认为这是“最后的措施”。",
+    "intro": "两人在湖人队与76人队比赛的第四节在场上短暂相遇。",
     "sentences": [
       {
         "id": 1,
-        "es": "Además, la defensa del exciclista ha recurrido el ingreso del acusado a prisión por considerarla \"la última de las medidas posibles a adoptar, no la primera\".",
-        "en": "Furthermore, the former cyclist's defense has appealed against the defendant's imprisonment, considering it \"the last of the possible measures to be adopted, not the first.\"",
-        "cn": "此外，前自行车手的辩方已对被告的监禁提出上诉，认为这是“最后一个可能采取的措施，而不是第一个”。",
+        "es": "Ambos coincidieron brevemente en la pista en el último cuarto del partido entre los Lakers y los 76ers.",
+        "en": "The two met briefly on the court in the fourth quarter of the game between the Lakers and the 76ers.",
+        "cn": "两人在湖人队与76人队比赛的第四节在场上短暂相遇。",
         "audio": "./assets/audios/story_5_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Sale a la luz un detalle clave del caso Freire: no hay grabaciones ni registros de acceso en las cámaras de seguridad",
-        "en": "A key detail of the Freire case comes to light: there are no recordings or access logs in the security cameras",
-        "cn": "弗莱雷案的一个关键细节曝光：安全摄像头中没有录音或访问日志",
+        "es": "LeBron y Bronny James, primer duelo padre-hijo en la historia de la NBA: \"Uno ni siquiera sueña con algo así\"",
+        "en": "LeBron and Bronny James, first father-son duel in NBA history: \"You don't even dream of something like that\"",
+        "cn": "勒布朗和布朗尼·詹姆斯，NBA历史上第一场父子对决：“你做梦也想不到这样的事情”",
         "audio": "./assets/audios/story_5_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "detalle",
+        "word": "lebron",
         "pos": "voc.",
-        "cn": "细节",
-        "en": "detail",
-        "example": "Además, la defensa del exciclista ha recurrido el ingreso del acusado a prisión por considerarla \"la última de las medidas posibles a adoptar, no la primera\".",
+        "cn": "勒布朗",
+        "en": "lebron",
+        "example": "Ambos coincidieron brevemente en la pista en el último cuarto del partido entre los Lakers y los 76ers.",
         "audio": "./assets/audios/vocab_story_5_1.mp3"
       },
       {
-        "word": "clave",
+        "word": "bronny",
         "pos": "voc.",
-        "cn": "线索",
-        "en": "clue",
-        "example": "Sale a la luz un detalle clave del caso Freire: no hay grabaciones ni registros de acceso en las cámaras de seguridad",
+        "cn": "布朗尼",
+        "en": "bronny",
+        "example": "LeBron y Bronny James, primer duelo padre-hijo en la historia de la NBA: \"Uno ni siquiera sueña con algo así\"",
         "audio": "./assets/audios/vocab_story_5_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「detalle」在文中的表达",
-      "detail": "「detalle」在本文语境下表示“细节”，是地道西语新闻常用表达。"
+      "point": "核心词汇「lebron」在文中的表达",
+      "detail": "「lebron」在本文语境下表示“勒布朗”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「detalle」在文中的中文含义是？",
+      "question": "西语单词「lebron」在文中的中文含义是？",
       "options": [
-        "A. 细节",
+        "A. 勒布朗",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「detalle」在此处意为：细节。"
+      "explanation": "「lebron」在此处意为：勒布朗。"
     },
     "audio_full_normal": "./assets/audios/story_5_normal.mp3",
     "audio_full_slow": "./assets/audios/story_5_slow.mp3"
@@ -308,60 +308,60 @@ const DAILY_STORIES = [
   {
     "id": "story_6",
     "tag": "体育 / 赛事",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "title": {
-      "es": "Jana Maradona, hija de Diego Armando, sobre las condenas del juicio: \"Faltan personas, mi papá tendría que estar aquí\"",
-      "en": "Jana Maradona, daughter of Diego Armando, on the convictions of the trial: \"People are missing, my father should be here\"",
-      "cn": "06. 迭戈·阿曼多的女儿贾娜·马拉多纳谈及审判定罪：“人们失踪了，我父亲应该在这里”"
+      "es": "Luis de la Fuente: \"El valor de este 2026 está en los éxitos y en el camino que nos ha llevado hasta ello\"",
+      "en": "Luis de la Fuente: \"The value of 2026 is in the successes and the path that has led us to it\"",
+      "cn": "06. Luis de la Fuente：“2026 年的价值在于成功以及引导我们走向成功的道路”"
     },
-    "intro": "阿根廷球星死亡案的审判于周二做出了判决，人们普遍对阿根廷球星的死亡表示满意。",
+    "intro": "国家队主帅回顾夺冠后的国家队一年，畅谈挑战",
     "sentences": [
       {
         "id": 1,
-        "es": "El juicio sobre la muerte del astro argentino conoció su veredicto este martes entre la satisfacción generalizada por las condenas.",
-        "en": "The trial on the death of the Argentine star reached its verdict this Tuesday amid widespread satisfaction with the convictions.",
-        "cn": "对这位阿根廷球星死亡的审判于周二做出了判决，人们对定罪普遍感到满意。",
+        "es": "El seleccionador nacional repasa el año del combinado nacional tras proclamarse campeón del mundo y habla sobre los retos futuros.",
+        "en": "The national coach reviews the year of the national team after becoming world champion and talks about future challenges.",
+        "cn": "国家队主教练回顾了获得世界冠军后的国家队一年并谈论了未来的挑战。",
         "audio": "./assets/audios/story_6_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Jana Maradona, hija de Diego Armando, sobre las condenas del juicio: \"Faltan personas, mi papá tendría que estar aquí\"",
-        "en": "Jana Maradona, daughter of Diego Armando, on the convictions of the trial: \"People are missing, my father should be here\"",
-        "cn": "迭戈·阿曼多的女儿贾娜·马拉多纳谈及审判定罪：“人们失踪了，我父亲应该在这里”",
+        "es": "Luis de la Fuente: \"El valor de este 2026 está en los éxitos y en el camino que nos ha llevado hasta ello\"",
+        "en": "Luis de la Fuente: \"The value of 2026 is in the successes and the path that has led us to it\"",
+        "cn": "Luis de la Fuente：“2026 年的价值在于成功以及引导我们走向成功的道路”",
         "audio": "./assets/audios/story_6_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "maradona",
+        "word": "fuente",
         "pos": "voc.",
-        "cn": "马拉多纳",
-        "en": "maradona",
-        "example": "El juicio sobre la muerte del astro argentino conoció su veredicto este martes entre la satisfacción generalizada por las condenas.",
+        "cn": "喷泉",
+        "en": "fountain",
+        "example": "El seleccionador nacional repasa el año del combinado nacional tras proclamarse campeón del mundo y habla sobre los retos futuros.",
         "audio": "./assets/audios/vocab_story_6_1.mp3"
       },
       {
-        "word": "diego",
+        "word": "valor",
         "pos": "voc.",
-        "cn": "迭戈",
-        "en": "diego",
-        "example": "Jana Maradona, hija de Diego Armando, sobre las condenas del juicio: \"Faltan personas, mi papá tendría que estar aquí\"",
+        "cn": "值得",
+        "en": "worth",
+        "example": "Luis de la Fuente: \"El valor de este 2026 está en los éxitos y en el camino que nos ha llevado hasta ello\"",
         "audio": "./assets/audios/vocab_story_6_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「maradona」在文中的表达",
-      "detail": "「maradona」在本文语境下表示“马拉多纳”，是地道西语新闻常用表达。"
+      "point": "核心词汇「fuente」在文中的表达",
+      "detail": "「fuente」在本文语境下表示“喷泉”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「maradona」在文中的中文含义是？",
+      "question": "西语单词「fuente」在文中的中文含义是？",
       "options": [
-        "A. 马拉多纳",
+        "A. 喷泉",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「maradona」在此处意为：马拉多纳。"
+      "explanation": "「fuente」在此处意为：喷泉。"
     },
     "audio_full_normal": "./assets/audios/story_6_normal.mp3",
     "audio_full_slow": "./assets/audios/story_6_slow.mp3"
@@ -369,27 +369,88 @@ const DAILY_STORIES = [
   {
     "id": "story_7",
     "tag": "文化 / 艺术",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
+    "title": {
+      "es": "Polvo, Nebraska y misterio en 'La antídoto' de Karen Russell",
+      "en": "Dust, Nebraska and mystery in 'The Antidote' by Karen Russell",
+      "cn": "07. 凯伦·拉塞尔《解毒剂》中的灰尘、内布拉斯加和神秘"
+    },
+    "intro": "四个人物沉浸在内布拉斯加州的尘土飞扬、大萧条和散落的魔力中。 “愤怒的葡萄”被发现",
+    "sentences": [
+      {
+        "id": 1,
+        "es": "Cuatro personajes sumidos en el polvo de Nebraska, la gran depresión y la magia dispersa.",
+        "en": "Four characters immersed in the dust of Nebraska, the great depression and scattered magic.",
+        "cn": "四个人物沉浸在内布拉斯加州的尘土飞扬、大萧条和散落的魔力中。",
+        "audio": "./assets/audios/story_7_s1.mp3"
+      },
+      {
+        "id": 2,
+        "es": "'Las uvas de la ira' se encuentra con 'Carrie'.",
+        "en": "'The Grapes of Wrath' meets 'Carrie'.",
+        "cn": "“愤怒的葡萄”遇见“嘉莉”。",
+        "audio": "./assets/audios/story_7_s2.mp3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "polvo",
+        "pos": "voc.",
+        "cn": "灰尘",
+        "en": "dust",
+        "example": "Cuatro personajes sumidos en el polvo de Nebraska, la gran depresión y la magia dispersa.",
+        "audio": "./assets/audios/vocab_story_7_1.mp3"
+      },
+      {
+        "word": "nebraska",
+        "pos": "voc.",
+        "cn": "内布拉斯加州",
+        "en": "Nebraska",
+        "example": "'Las uvas de la ira' se encuentra con 'Carrie'.",
+        "audio": "./assets/audios/vocab_story_7_2.mp3"
+      }
+    ],
+    "grammar": {
+      "point": "核心词汇「polvo」在文中的表达",
+      "detail": "「polvo」在本文语境下表示“灰尘”，是地道西语新闻常用表达。"
+    },
+    "quiz": {
+      "question": "西语单词「polvo」在文中的中文含义是？",
+      "options": [
+        "A. 灰尘",
+        "B. 另一个意思",
+        "C. 错误含义"
+      ],
+      "correct_index": 0,
+      "explanation": "「polvo」在此处意为：灰尘。"
+    },
+    "audio_full_normal": "./assets/audios/story_7_normal.mp3",
+    "audio_full_slow": "./assets/audios/story_7_slow.mp3"
+  },
+  {
+    "id": "story_8",
+    "tag": "文化 / 艺术",
+    "date": "2026-12-27",
     "title": {
       "es": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'",
       "en": "The Irish Guards pay tribute to Clint Eastwood with the unforgettable music of 'The Good, the Bad and the Ugly'",
-      "cn": "07. 爱尔兰卫兵用令人难忘的音乐《善恶丑》向克林特·伊斯特伍德致敬"
+      "cn": "08. 爱尔兰卫兵用令人难忘的音乐《善恶丑》向克林特·伊斯特伍德致敬"
     },
-    "intro": "爱尔兰卫兵用令人难忘的《黄金三镖客》音乐向克林特·伊斯特伍德致敬",
+    "intro": "爱尔兰卫兵用令人难忘的音乐《善恶丑》向克林特·伊斯特伍德致敬",
     "sentences": [
       {
         "id": 1,
         "es": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'.",
         "en": "The Irish Guards pay tribute to Clint Eastwood with the unforgettable music of 'The Good, the Bad and the Ugly'.",
         "cn": "爱尔兰卫兵用令人难忘的音乐《善恶丑》向克林特·伊斯特伍德致敬。",
-        "audio": "./assets/audios/story_7_s1.mp3"
+        "audio": "./assets/audios/story_8_s1.mp3"
       },
       {
         "id": 2,
         "es": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'",
         "en": "The Irish Guards pay tribute to Clint Eastwood with the unforgettable music of 'The Good, the Bad and the Ugly'",
         "cn": "爱尔兰卫兵用令人难忘的音乐《善恶丑》向克林特·伊斯特伍德致敬",
-        "audio": "./assets/audios/story_7_s2.mp3"
+        "audio": "./assets/audios/story_8_s2.mp3"
       }
     ],
     "vocabulary": [
@@ -399,7 +460,7 @@ const DAILY_STORIES = [
         "cn": "爱尔兰语的",
         "en": "irish",
         "example": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'.",
-        "audio": "./assets/audios/vocab_story_7_1.mp3"
+        "audio": "./assets/audios/vocab_story_8_1.mp3"
       },
       {
         "word": "guards",
@@ -407,7 +468,7 @@ const DAILY_STORIES = [
         "cn": "守卫",
         "en": "guards",
         "example": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'",
-        "audio": "./assets/audios/vocab_story_7_2.mp3"
+        "audio": "./assets/audios/vocab_story_8_2.mp3"
       }
     ],
     "grammar": {
@@ -424,127 +485,66 @@ const DAILY_STORIES = [
       "correct_index": 0,
       "explanation": "「irish」在此处意为：爱尔兰语的。"
     },
-    "audio_full_normal": "./assets/audios/story_7_normal.mp3",
-    "audio_full_slow": "./assets/audios/story_7_slow.mp3"
-  },
-  {
-    "id": "story_8",
-    "tag": "文化 / 艺术",
-    "date": "2026-12-26",
-    "title": {
-      "es": "Lo mejor de la cultura pop en 2026 para Motel Margot",
-      "en": "The best of pop culture in 2026 for Motel Margot",
-      "cn": "08. 玛戈特汽车旅馆 2026 年最佳流行文化"
-    },
-    "intro": "在他对小说的探索中，美国、西方、行星……通过海明威的第一部伟大作品《嘉年华》",
-    "sentences": [
-      {
-        "id": 1,
-        "es": "En su búsqueda de la novela, americana, occidental, planetaria.",
-        "en": "In his search for the novel, American, Western, planetary.",
-        "cn": "在他寻找小说时，美国的、西方的、行星的。",
-        "audio": "./assets/audios/story_8_s1.mp3"
-      },
-      {
-        "id": 2,
-        "es": "a través de Fiesta, la primera gran obra del Hemingway.",
-        "en": "through Fiesta, Hemingway's first great work.",
-        "cn": "通过海明威的第一部伟大作品《嘉年华》。",
-        "audio": "./assets/audios/story_8_s2.mp3"
-      }
-    ],
-    "vocabulary": [
-      {
-        "word": "mejor",
-        "pos": "voc.",
-        "cn": "更好的",
-        "en": "better",
-        "example": "En su búsqueda de la novela, americana, occidental, planetaria.",
-        "audio": "./assets/audios/vocab_story_8_1.mp3"
-      },
-      {
-        "word": "cultura",
-        "pos": "voc.",
-        "cn": "文化",
-        "en": "culture",
-        "example": "a través de Fiesta, la primera gran obra del Hemingway.",
-        "audio": "./assets/audios/vocab_story_8_2.mp3"
-      }
-    ],
-    "grammar": {
-      "point": "核心词汇「mejor」在文中的表达",
-      "detail": "「mejor」在本文语境下表示“更好的”，是地道西语新闻常用表达。"
-    },
-    "quiz": {
-      "question": "西语单词「mejor」在文中的中文含义是？",
-      "options": [
-        "A. 更好的",
-        "B. 另一个意思",
-        "C. 错误含义"
-      ],
-      "correct_index": 0,
-      "explanation": "「mejor」在此处意为：更好的。"
-    },
     "audio_full_normal": "./assets/audios/story_8_normal.mp3",
     "audio_full_slow": "./assets/audios/story_8_slow.mp3"
   },
   {
     "id": "story_9",
     "tag": "生活 / 资讯",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "title": {
-      "es": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Steven Spielberg por la dirección\"",
-      "en": "The PP describes the King's Christmas speech as \"comforting\" while Frente Amplio congratulates \"Steven Spielberg for his direction\"",
-      "cn": "09. 人民党将国王的圣诞演讲描述为“令人欣慰”，而阵线则祝贺“史蒂文·斯皮尔伯格的指导”"
+      "es": "Repunte de la gripe en varias comunidades: suben las hospitalizaciones y se recomienda recuperar el uso de mascarilla",
+      "en": "Resurgence of flu in several communities: hospitalizations increase and it is recommended to recover the use of masks",
+      "cn": "09. 多个社区流感死灰复燃：住院人数增加，建议恢复使用口罩"
     },
-    "intro": "国王的讲话是在与各政党就最终方案进行磋商前三天发表的。",
+    "intro": "在安达卢西亚和巴伦西亚社区等社区，已经发布了建议使用口罩的命令。",
     "sentences": [
       {
         "id": 1,
-        "es": "El discurso del monarca se produce a tan solo tres días de las consultas con los partidos políticos de cara a la eventual investidura del líder del PP, Alberto Núñez Feijóo, como nuevo presidente del Gobierno.",
-        "en": "The monarch's speech takes place just three days before the consultations with the political parties regarding the eventual investiture of the leader of the PP, Alberto Núñez Feijóo, as the new President of the Government.",
-        "cn": "国王发表讲话的三天前，我们将与各政党就最终任命人民党领导人阿尔贝托·努涅斯·费霍 (Alberto Núñez Feijóo) 担任新政府主席事宜进行磋商。",
+        "es": "En comunidades como Andalucía y la Comunidad Valenciana se han publicado órdenes que recomiendan el uso de mascarilla.",
+        "en": "In communities such as Andalusia and the Valencian Community, orders have been published that recommend the use of a mask.",
+        "cn": "在安达卢西亚和巴伦西亚社区等社区，已经发布了建议使用口罩的命令。",
         "audio": "./assets/audios/story_9_s1.mp3"
       },
       {
         "id": 2,
-        "es": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Steven Spielberg por la dirección\"",
-        "en": "The PP describes the King's Christmas speech as \"comforting\" while Frente Amplio congratulates \"Steven Spielberg for his direction\"",
-        "cn": "人民党将国王的圣诞演讲描述为“令人欣慰”，而阵线则祝贺“史蒂文·斯皮尔伯格的指导”",
+        "es": "Repunte de la gripe en varias comunidades: suben las hospitalizaciones y se recomienda recuperar el uso de mascarilla",
+        "en": "Resurgence of flu in several communities: hospitalizations increase and it is recommended to recover the use of masks",
+        "cn": "多个社区流感死灰复燃：住院人数增加，建议恢复使用口罩",
         "audio": "./assets/audios/story_9_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "califica",
+        "word": "repunte",
         "pos": "voc.",
-        "cn": "有资格",
-        "en": "qualify",
-        "example": "El discurso del monarca se produce a tan solo tres días de las consultas con los partidos políticos de cara a la eventual investidura del líder del PP, Alberto Núñez Feijóo, como nuevo presidente del Gobierno.",
+        "cn": "好转",
+        "en": "upturn",
+        "example": "En comunidades como Andalucía y la Comunidad Valenciana se han publicado órdenes que recomiendan el uso de mascarilla.",
         "audio": "./assets/audios/vocab_story_9_1.mp3"
       },
       {
-        "word": "reconfortante",
+        "word": "gripe",
         "pos": "voc.",
-        "cn": "安慰的",
-        "en": "comforting",
-        "example": "El PP califica de \"reconfortante\" el discurso de Navidad del Rey mientras Frente Amplio felicita a \"Steven Spielberg por la dirección\"",
+        "cn": "流感",
+        "en": "flu",
+        "example": "Repunte de la gripe en varias comunidades: suben las hospitalizaciones y se recomienda recuperar el uso de mascarilla",
         "audio": "./assets/audios/vocab_story_9_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「califica」在文中的表达",
-      "detail": "「califica」在本文语境下表示“有资格”，是地道西语新闻常用表达。"
+      "point": "核心词汇「repunte」在文中的表达",
+      "detail": "「repunte」在本文语境下表示“好转”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「califica」在文中的中文含义是？",
+      "question": "西语单词「repunte」在文中的中文含义是？",
       "options": [
-        "A. 有资格",
+        "A. 好转",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「califica」在此处意为：有资格。"
+      "explanation": "「repunte」在此处意为：好转。"
     },
     "audio_full_normal": "./assets/audios/story_9_normal.mp3",
     "audio_full_slow": "./assets/audios/story_9_slow.mp3"
@@ -552,60 +552,60 @@ const DAILY_STORIES = [
   {
     "id": "story_10",
     "tag": "生活 / 资讯",
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "title": {
-      "es": "Las diez frases clave del discurso de Navidad de Felipe VI",
-      "en": "The ten key phrases from Felipe VI's Christmas speech",
-      "cn": "10. 费利佩六世圣诞演讲中的十个关键词"
+      "es": "Los contagios de gripe siguen propagándose por Madrid con el doble de ingresos entre los mayores de 80 años que hace una semana",
+      "en": "Flu infections continue to spread in Madrid with double the number of admissions among those over 80 years of age than a week ago",
+      "cn": "10. 流感感染在马德里继续蔓延，80岁以上的入院人数比一周前增加了一倍"
     },
-    "intro": "国王同时记得阿达穆斯和乌尔达的事故，以及休达的危机和森林火灾",
+    "intro": "感染率为每10万居民76.14例。在老年人口中，有 d",
     "sentences": [
       {
         "id": 1,
-        "es": "El Rey recuerda a los accidentes de Adamuz y Urda, así como la crisis de Ceuta y los incendios forestales, a la par que pide que en la nueva legislatura prevalezcan \"el respeto y la concordia\".",
-        "en": "The King remembers the accidents in Adamuz and Urda, as well as the crisis in Ceuta and the forest fires, while asking that \"respect and harmony\" prevail in the new legislature.",
-        "cn": "国王记得阿达穆兹和乌尔达的事故，以及休达的危机和森林火灾，同时要求新立法机构盛行“尊重与和谐”。",
+        "es": "La tasa de contagios se sitúa en 76,14 casos por cada 100.",
+        "en": "The infection rate stands at 76.14 cases per 100.",
+        "cn": "感染率为每100人76.14例。",
         "audio": "./assets/audios/story_10_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Las diez frases clave del discurso de Navidad de Felipe VI",
-        "en": "The ten key phrases from Felipe VI's Christmas speech",
-        "cn": "费利佩六世圣诞演讲中的十个关键词",
+        "es": "000 habitantes.",
+        "en": "000 inhabitants.",
+        "cn": "000 名居民。",
         "audio": "./assets/audios/story_10_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "frases",
+        "word": "contagios",
         "pos": "voc.",
-        "cn": "短语",
-        "en": "phrases",
-        "example": "El Rey recuerda a los accidentes de Adamuz y Urda, así como la crisis de Ceuta y los incendios forestales, a la par que pide que en la nueva legislatura prevalezcan \"el respeto y la concordia\".",
+        "cn": "感染",
+        "en": "infections",
+        "example": "La tasa de contagios se sitúa en 76,14 casos por cada 100.",
         "audio": "./assets/audios/vocab_story_10_1.mp3"
       },
       {
-        "word": "clave",
+        "word": "gripe",
         "pos": "voc.",
-        "cn": "线索",
-        "en": "clue",
-        "example": "Las diez frases clave del discurso de Navidad de Felipe VI",
+        "cn": "流感",
+        "en": "flu",
+        "example": "000 habitantes.",
         "audio": "./assets/audios/vocab_story_10_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「frases」在文中的表达",
-      "detail": "「frases」在本文语境下表示“短语”，是地道西语新闻常用表达。"
+      "point": "核心词汇「contagios」在文中的表达",
+      "detail": "「contagios」在本文语境下表示“感染”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「frases」在文中的中文含义是？",
+      "question": "西语单词「contagios」在文中的中文含义是？",
       "options": [
-        "A. 短语",
+        "A. 感染",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「frases」在此处意为：短语。"
+      "explanation": "「contagios」在此处意为：感染。"
     },
     "audio_full_normal": "./assets/audios/story_10_normal.mp3",
     "audio_full_slow": "./assets/audios/story_10_slow.mp3"
