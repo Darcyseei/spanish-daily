@@ -3,11 +3,11 @@ const DAILY_STORIES = [
   {
     "id": "story_1",
     "tag": "八卦 / 名人",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "title": {
-      "es": "Tu horóscopo diario: miércoles 30 de diciembre de 2026",
-      "en": "Your daily horoscope: Wednesday, December 30, 2026",
-      "cn": "01. 您的每日星座运势：2026 年 12 月 30 日星期三"
+      "es": "Tu horóscopo diario: jueves 31 de diciembre de 2026",
+      "en": "Your daily horoscope: Thursday, December 31, 2026",
+      "cn": "01. 您的每日星座运势：2026 年 12 月 31 日，星期四"
     },
     "intro": "在 20minutos.es 中查看昨天、今天和明天的星座运势",
     "sentences": [
@@ -20,9 +20,9 @@ const DAILY_STORIES = [
       },
       {
         "id": 2,
-        "es": "Tu horóscopo diario: miércoles 30 de diciembre de 2026",
-        "en": "Your daily horoscope: Wednesday, December 30, 2026",
-        "cn": "您的每日星座运势：2026 年 12 月 30 日星期三",
+        "es": "Tu horóscopo diario: jueves 31 de diciembre de 2026",
+        "en": "Your daily horoscope: Thursday, December 31, 2026",
+        "cn": "您的每日星座运势：2026 年 12 月 31 日，星期四",
         "audio": "./assets/audios/story_1_s2.mp3"
       }
     ],
@@ -40,7 +40,7 @@ const DAILY_STORIES = [
         "pos": "voc.",
         "cn": "日记",
         "en": "diary",
-        "example": "Tu horóscopo diario: miércoles 30 de diciembre de 2026",
+        "example": "Tu horóscopo diario: jueves 31 de diciembre de 2026",
         "audio": "./assets/audios/vocab_story_1_2.mp3"
       }
     ],
@@ -64,60 +64,60 @@ const DAILY_STORIES = [
   {
     "id": "story_2",
     "tag": "八卦 / 名人",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "title": {
-      "es": "Russell Brand quiere tener un vis a vis con su mujer, pero la normativa penitenciaria se lo impide",
-      "en": "Russell Brand wants to have a meeting with his wife, but prison regulations prevent him from doing so",
-      "cn": "02. 拉塞尔·布兰德 (Russell Brand) 想与妻子会面，但监狱规定不允许他这样做"
+      "es": "Rocío Carrasco, rotunda sobre su 'no' familia: \"No quiero pertenecer a ellos, solo quiero que me dejen en paz\"",
+      "en": "Rocío Carrasco, adamant about her 'no' family: \"I don't want to belong to them, I just want them to leave me alone\"",
+      "cn": "02. 罗西奥·卡拉斯科 (Rocío Carrasco) 对她的“不”家庭态度坚决：“我不想属于他们，我只是希望他们别打扰我”"
     },
-    "intro": "这位英国演员因强奸和三起性侵犯罪被判十年半徒刑，目前正在服刑。",
+    "intro": "歌手罗西奥·胡拉多的女儿向《RNE》保证，她不希望任何人有任何不好的事情，但她的家庭是一个“选举产生的家庭”。",
     "sentences": [
       {
         "id": 1,
-        "es": "El actor británico cumple una condena de diez años y medio de cárcel por una violación y tres agresiones sexuales.",
-        "en": "The British actor is serving a ten and a half year prison sentence for rape and three sexual assaults.",
-        "cn": "这位英国演员因强奸和三起性侵犯罪被判十年半徒刑，目前正在服刑。",
+        "es": "La hija de la cantante Rocío Jurado asegura en RNE que no desea nada malo a nadie, pero que la suya es una \"familia elegida\".",
+        "en": "The daughter of the singer Rocío Jurado assures on RNE that she does not wish anything bad on anyone, but that hers is a \"chosen family.\"",
+        "cn": "歌手罗西奥·胡拉多 (Rocío Jurado) 的女儿向 RNE 保证，她不希望任何人有任何不好的事情，但她的家庭是一个“选择的家庭”。",
         "audio": "./assets/audios/story_2_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Russell Brand quiere tener un vis a vis con su mujer, pero la normativa penitenciaria se lo impide",
-        "en": "Russell Brand wants to have a meeting with his wife, but prison regulations prevent him from doing so",
-        "cn": "拉塞尔·布兰德 (Russell Brand) 想与妻子会面，但监狱规定不允许他这样做",
+        "es": "Rocío Carrasco, rotunda sobre su 'no' familia: \"No quiero pertenecer a ellos, solo quiero que me dejen en paz\"",
+        "en": "Rocío Carrasco, adamant about her 'no' family: \"I don't want to belong to them, I just want them to leave me alone\"",
+        "cn": "罗西奥·卡拉斯科 (Rocío Carrasco) 对她的“不”家庭态度坚决：“我不想属于他们，我只是希望他们别打扰我”",
         "audio": "./assets/audios/story_2_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "russell",
+        "word": "rocío",
         "pos": "voc.",
-        "cn": "罗素",
-        "en": "russell",
-        "example": "El actor británico cumple una condena de diez años y medio de cárcel por una violación y tres agresiones sexuales.",
+        "cn": "露",
+        "en": "dew",
+        "example": "La hija de la cantante Rocío Jurado asegura en RNE que no desea nada malo a nadie, pero que la suya es una \"familia elegida\".",
         "audio": "./assets/audios/vocab_story_2_1.mp3"
       },
       {
-        "word": "brand",
+        "word": "carrasco",
         "pos": "voc.",
-        "cn": "品牌",
-        "en": "brand",
-        "example": "Russell Brand quiere tener un vis a vis con su mujer, pero la normativa penitenciaria se lo impide",
+        "cn": "卡拉斯科",
+        "en": "carrasco",
+        "example": "Rocío Carrasco, rotunda sobre su 'no' familia: \"No quiero pertenecer a ellos, solo quiero que me dejen en paz\"",
         "audio": "./assets/audios/vocab_story_2_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「russell」在文中的表达",
-      "detail": "「russell」在本文语境下表示“罗素”，是地道西语新闻常用表达。"
+      "point": "核心词汇「rocío」在文中的表达",
+      "detail": "「rocío」在本文语境下表示“露”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「russell」在文中的中文含义是？",
+      "question": "西语单词「rocío」在文中的中文含义是？",
       "options": [
-        "A. 罗素",
+        "A. 露",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「russell」在此处意为：罗素。"
+      "explanation": "「rocío」在此处意为：露。"
     },
     "audio_full_normal": "./assets/audios/story_2_normal.mp3",
     "audio_full_slow": "./assets/audios/story_2_slow.mp3"
@@ -125,60 +125,60 @@ const DAILY_STORIES = [
   {
     "id": "story_3",
     "tag": "八卦 / 名人",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "title": {
-      "es": "Marta Peñate responde a las críticas por opinar sobre precio de la vivienda: \"¿No me puedo quejar porque tengo dinero?\"",
-      "en": "Marta Peñate responds to criticism for giving her opinion on housing prices: \"Can't I complain because I have money?\"",
-      "cn": "03. 玛尔塔·佩纳特(Marta Peñate)回应因发表自己对房价的看法而受到的批评：“我不能因为我有钱而抱怨吗？”"
+      "es": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
+      "en": "Patti Smith, the artist who married literature with Rock & roll, turns 80 in full creative lucidity",
+      "cn": "03. 将文学与摇滚乐结合起来的艺术家帕蒂·史密斯 (Patti Smith) 80 岁了，创作依然清晰"
     },
-    "intro": "“幸存者全明星”获奖者证明了年轻人获得个人住房的困难",
+    "intro": "这位歌手的生活令人兴奋，她有一个被收养的女儿，和音乐家弗雷德·史密斯有两个女儿，还有一份活跃的工作",
     "sentences": [
       {
         "id": 1,
-        "es": "La ganadora de 'Supervivientes All Stars' ha reivindicado las dificultades de los jóvenes para acceder a una vivienda pese a su buena situación económica.",
-        "en": "The winner of 'Survivors All Stars' has claimed the difficulties of young people in accessing housing despite their good economic situation.",
-        "cn": "“幸存者全明星”的获胜者声称，尽管年轻人的经济状况良好，但他们在获得住房方面仍存在困难。",
+        "es": "La cantante tiene una apasionante vida, con una hija que dio en adopción, dos con el músico Fred Smith, una labor activista y altruista y un pasado unido a los grandes del rock.",
+        "en": "The singer has an exciting life, with a daughter that she gave up for adoption, two with the musician Fred Smith, an activist and altruistic work and a past linked to the greats of rock.",
+        "cn": "这位歌手的生活令人兴奋，她有一个被收养的女儿，与音乐家弗雷德·史密斯 (Fred Smith) 育有两个女儿，她是一名积极分子和无私的工作人员，她的过去与摇滚巨星息息相关。",
         "audio": "./assets/audios/story_3_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Marta Peñate responde a las críticas por opinar sobre precio de la vivienda: \"¿No me puedo quejar porque tengo dinero?\"",
-        "en": "Marta Peñate responds to criticism for giving her opinion on housing prices: \"Can't I complain because I have money?\"",
-        "cn": "玛尔塔·佩纳特(Marta Peñate)回应因发表自己对房价的看法而受到的批评：“我不能因为我有钱而抱怨吗？”",
+        "es": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
+        "en": "Patti Smith, the artist who married literature with Rock & roll, turns 80 in full creative lucidity",
+        "cn": "将文学与摇滚乐结合起来的艺术家帕蒂·史密斯 (Patti Smith) 80 岁了，创作依然清晰",
         "audio": "./assets/audios/story_3_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "marta",
+        "word": "patti",
         "pos": "voc.",
-        "cn": "貂",
-        "en": "marten",
-        "example": "La ganadora de 'Supervivientes All Stars' ha reivindicado las dificultades de los jóvenes para acceder a una vivienda pese a su buena situación económica.",
+        "cn": "小馅饼",
+        "en": "patty",
+        "example": "La cantante tiene una apasionante vida, con una hija que dio en adopción, dos con el músico Fred Smith, una labor activista y altruista y un pasado unido a los grandes del rock.",
         "audio": "./assets/audios/vocab_story_3_1.mp3"
       },
       {
-        "word": "peñate",
+        "word": "smith",
         "pos": "voc.",
-        "cn": "佩尼亚特",
-        "en": "peñate",
-        "example": "Marta Peñate responde a las críticas por opinar sobre precio de la vivienda: \"¿No me puedo quejar porque tengo dinero?\"",
+        "cn": "史密斯",
+        "en": "Smith",
+        "example": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
         "audio": "./assets/audios/vocab_story_3_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「marta」在文中的表达",
-      "detail": "「marta」在本文语境下表示“貂”，是地道西语新闻常用表达。"
+      "point": "核心词汇「patti」在文中的表达",
+      "detail": "「patti」在本文语境下表示“小馅饼”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「marta」在文中的中文含义是？",
+      "question": "西语单词「patti」在文中的中文含义是？",
       "options": [
-        "A. 貂",
+        "A. 小馅饼",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「marta」在此处意为：貂。"
+      "explanation": "「patti」在此处意为：小馅饼。"
     },
     "audio_full_normal": "./assets/audios/story_3_normal.mp3",
     "audio_full_slow": "./assets/audios/story_3_slow.mp3"
@@ -186,60 +186,60 @@ const DAILY_STORIES = [
   {
     "id": "story_4",
     "tag": "体育 / 赛事",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "title": {
-      "es": "La montaña rusa de Carlos Alcaraz, de tocar fondo a la gloria: seis títulos y nuevos récords en un año marcado por una dura lesión",
-      "en": "Carlos Alcaraz's roller coaster, from hitting rock bottom to glory: six titles and new records in a year marked by a tough injury",
-      "cn": "04. 卡洛斯·阿尔卡拉斯的过山车，从谷底到辉煌：在重伤的一年里六次夺冠并创造新纪录"
+      "es": "Alcaraz aplasta a Zverev en la final de consolación del Six Kings Slam para cerrar 2026 con un gran tenis",
+      "en": "Alcaraz crushes Zverev in the consolation final of the Six Kings Slam to close 2026 with great tennis",
+      "cn": "04. 阿尔卡拉斯在六王大满贯安慰决赛中击败兹维列夫，以精彩的网球结束 2026 年"
     },
-    "intro": "穆尔西亚人在遭受迄今为止最严重的伤病的一个赛季中继续增加他的数据。",
+    "intro": "这位西班牙网球选手在半决赛中输给了洛伦佐·穆塞蒂，他以两盘击败了世界排名第一的选手，并取得了胜利。",
     "sentences": [
       {
         "id": 1,
-        "es": "El murciano siguió incrementando sus números en una temporada donde sufrió su lesión más importante hasta la fecha.",
-        "en": "The Murcian continued to increase his numbers in a season where he suffered his most important injury to date.",
-        "cn": "穆尔西亚人在遭受迄今为止最严重的伤病的一个赛季中继续增加他的数据。",
+        "es": "El tenista español, que había caído en semifinales ante Lorenzo Musetti, derrotó al número uno del mundo en dos sets y poco más de una hora de partido.",
+        "en": "The Spanish tennis player, who had fallen in the semifinals against Lorenzo Musetti, defeated the world number one in two sets and just over an hour of play.",
+        "cn": "这位在半决赛中输给洛伦佐·穆塞蒂的西班牙网球选手，在仅仅一个多小时的比赛中，以两盘击败了世界排名第一的选手。",
         "audio": "./assets/audios/story_4_s1.mp3"
       },
       {
         "id": 2,
-        "es": "La montaña rusa de Carlos Alcaraz, de tocar fondo a la gloria: seis títulos y nuevos récords en un año marcado por una dura lesión",
-        "en": "Carlos Alcaraz's roller coaster, from hitting rock bottom to glory: six titles and new records in a year marked by a tough injury",
-        "cn": "卡洛斯·阿尔卡拉斯的过山车，从谷底到辉煌：在重伤的一年里六次夺冠并创造新纪录",
+        "es": "Alcaraz aplasta a Zverev en la final de consolación del Six Kings Slam para cerrar 2026 con un gran tenis",
+        "en": "Alcaraz crushes Zverev in the consolation final of the Six Kings Slam to close 2026 with great tennis",
+        "cn": "阿尔卡拉斯在六王大满贯安慰决赛中击败兹维列夫，以精彩的网球结束 2026 年",
         "audio": "./assets/audios/story_4_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "montaña",
+        "word": "alcaraz",
         "pos": "voc.",
-        "cn": "山",
-        "en": "mountain",
-        "example": "El murciano siguió incrementando sus números en una temporada donde sufrió su lesión más importante hasta la fecha.",
+        "cn": "阿尔卡拉斯",
+        "en": "alcaraz",
+        "example": "El tenista español, que había caído en semifinales ante Lorenzo Musetti, derrotó al número uno del mundo en dos sets y poco más de una hora de partido.",
         "audio": "./assets/audios/vocab_story_4_1.mp3"
       },
       {
-        "word": "carlos",
+        "word": "aplasta",
         "pos": "voc.",
-        "cn": "卡洛斯",
-        "en": "Carlos",
-        "example": "La montaña rusa de Carlos Alcaraz, de tocar fondo a la gloria: seis títulos y nuevos récords en un año marcado por una dura lesión",
+        "cn": "压垮",
+        "en": "crushes",
+        "example": "Alcaraz aplasta a Zverev en la final de consolación del Six Kings Slam para cerrar 2026 con un gran tenis",
         "audio": "./assets/audios/vocab_story_4_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「montaña」在文中的表达",
-      "detail": "「montaña」在本文语境下表示“山”，是地道西语新闻常用表达。"
+      "point": "核心词汇「alcaraz」在文中的表达",
+      "detail": "「alcaraz」在本文语境下表示“阿尔卡拉斯”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「montaña」在文中的中文含义是？",
+      "question": "西语单词「alcaraz」在文中的中文含义是？",
       "options": [
-        "A. 山",
+        "A. 阿尔卡拉斯",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「montaña」在此处意为：山。"
+      "explanation": "「alcaraz」在此处意为：阿尔卡拉斯。"
     },
     "audio_full_normal": "./assets/audios/story_4_normal.mp3",
     "audio_full_slow": "./assets/audios/story_4_slow.mp3"
@@ -247,60 +247,60 @@ const DAILY_STORIES = [
   {
     "id": "story_5",
     "tag": "体育 / 赛事",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "title": {
-      "es": "Salen a la luz los mensajes de Óscar Freire a su exmujer: \"Te voy a hacer la vida imposible, eres una egoísta, solo quieres el dinero\"",
-      "en": "Óscar Freire's messages to his ex-wife come to light: \"I'm going to make your life impossible, you're selfish, you only want the money\"",
-      "cn": "05. 奥斯卡·弗莱雷对前妻的留言曝光：“我会让你的生活变得不可能，你很自私，你只想要钱”"
+      "es": "Lorenzo Musetti se lleva los seis millones de dólares del Six Kings Slam tras imponerse en la final a Novak Djokovic",
+      "en": "Lorenzo Musetti wins the six million dollars from the Six Kings Slam after beating Novak Djokovic in the final",
+      "cn": "05. 洛伦佐·穆塞蒂在决赛中击败诺瓦克·德约科维奇，赢得六大满贯六百万美元奖金"
     },
-    "intro": "自上周四以来，这位前自行车手在与前任发生冲突后一直被关进临时监狱。",
+    "intro": "这位意大利网球运动员在最赚钱的网球友谊赛决赛中击败了塞尔维亚人，尽管他以",
     "sentences": [
       {
         "id": 1,
-        "es": "El exciclista se encuentra en prisión provisional desde el pasado jueves, tras protagonizar un enfrentamiento con su exmujer, con la que atraviesa un complicado proceso de divorcio, y el hombre que se encontraba con ella.",
-        "en": "The former cyclist has been in provisional prison since last Thursday, after starring in a confrontation with his ex-wife, with whom he is going through a complicated divorce process, and the man who was with her.",
-        "cn": "这位前自行车手自上周四以来一直被关进临时监狱，此前他与正在经历复杂离婚程序的前妻以及与她在一起的男子发生了冲突。",
+        "es": "El tenista italiano se impuso al serbio en la final del torneo amistoso más lucrativo del tenis a pesar de ingresar como sustituto de última hora.",
+        "en": "The Italian tennis player beat the Serbian in the final of the most lucrative friendly tournament in tennis despite entering as a last-minute substitute.",
+        "cn": "这位意大利网球运动员尽管在最后一刻替补出场，但还是在这场最赚钱的网球友谊赛的决赛中击败了塞尔维亚人。",
         "audio": "./assets/audios/story_5_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Salen a la luz los mensajes de Óscar Freire a su exmujer: \"Te voy a hacer la vida imposible, eres una egoísta, solo quieres el dinero\"",
-        "en": "Óscar Freire's messages to his ex-wife come to light: \"I'm going to make your life impossible, you're selfish, you only want the money\"",
-        "cn": "奥斯卡·弗莱雷对前妻的留言曝光：“我会让你的生活变得不可能，你很自私，你只想要钱”",
+        "es": "Lorenzo Musetti se lleva los seis millones de dólares del Six Kings Slam tras imponerse en la final a Novak Djokovic",
+        "en": "Lorenzo Musetti wins the six million dollars from the Six Kings Slam after beating Novak Djokovic in the final",
+        "cn": "洛伦佐·穆塞蒂在决赛中击败诺瓦克·德约科维奇，赢得六大满贯六百万美元奖金",
         "audio": "./assets/audios/story_5_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "salen",
+        "word": "lorenzo",
         "pos": "voc.",
-        "cn": "他们出来了",
-        "en": "they come out",
-        "example": "El exciclista se encuentra en prisión provisional desde el pasado jueves, tras protagonizar un enfrentamiento con su exmujer, con la que atraviesa un complicado proceso de divorcio, y el hombre que se encontraba con ella.",
+        "cn": "洛伦佐",
+        "en": "Lorenzo",
+        "example": "El tenista italiano se impuso al serbio en la final del torneo amistoso más lucrativo del tenis a pesar de ingresar como sustituto de última hora.",
         "audio": "./assets/audios/vocab_story_5_1.mp3"
       },
       {
-        "word": "mensajes",
+        "word": "musetti",
         "pos": "voc.",
-        "cn": "消息",
-        "en": "messages",
-        "example": "Salen a la luz los mensajes de Óscar Freire a su exmujer: \"Te voy a hacer la vida imposible, eres una egoísta, solo quieres el dinero\"",
+        "cn": "穆塞蒂",
+        "en": "musetti",
+        "example": "Lorenzo Musetti se lleva los seis millones de dólares del Six Kings Slam tras imponerse en la final a Novak Djokovic",
         "audio": "./assets/audios/vocab_story_5_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「salen」在文中的表达",
-      "detail": "「salen」在本文语境下表示“他们出来了”，是地道西语新闻常用表达。"
+      "point": "核心词汇「lorenzo」在文中的表达",
+      "detail": "「lorenzo」在本文语境下表示“洛伦佐”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「salen」在文中的中文含义是？",
+      "question": "西语单词「lorenzo」在文中的中文含义是？",
       "options": [
-        "A. 他们出来了",
+        "A. 洛伦佐",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「salen」在此处意为：他们出来了。"
+      "explanation": "「lorenzo」在此处意为：洛伦佐。"
     },
     "audio_full_normal": "./assets/audios/story_5_normal.mp3",
     "audio_full_slow": "./assets/audios/story_5_slow.mp3"
@@ -308,60 +308,60 @@ const DAILY_STORIES = [
   {
     "id": "story_6",
     "tag": "体育 / 赛事",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "title": {
-      "es": "La antideportiva reacción de los canteranos del PSG tras eliminar al Barça de LaLiga Futures: el árbitro tuvo que intervenir",
-      "en": "The unsportsmanlike reaction of the PSG youth players after eliminating Barça from LaLiga Futures: the referee had to intervene",
-      "cn": "06. 西甲未来淘汰巴萨后巴黎圣日尔曼青年球员的不符合体育精神的反应：裁判不得不干预"
+      "es": "Un 2026 inolvidable para el fútbol español: el año de la segunda estrella y el dominio y la consagración de un equipo insuperable",
+      "en": "An unforgettable 2026 for Spanish football: the year of the second star and the dominance and consecration of an unbeatable team",
+      "cn": "06. 对于西班牙足球来说，难忘的2026年：第二颗球星的一年，以及一支不可战胜的球队的统治和奉献"
     },
-    "intro": "库勒队在第 XXX 届西甲未来国际锦标赛四分之一决赛中以 2-1 落败，对手是",
+    "intro": "7月19日，西班牙队历史上第二次夺得世界杯冠军，创下传奇纪录",
     "sentences": [
       {
         "id": 1,
-        "es": "El conjunto culé cayó 2-1 en los cuartos de final de la XXX edición del Torneo Internacional LaLiga Futures, que enfrentará en semifinales a Juventus y Real Madrid y PSG y Betis.",
-        "en": "The culé team fell 2-1 in the quarterfinals of the XXX edition of the LaLiga Futures International Tournament, which will face Juventus and Real Madrid and PSG and Betis in the semifinals.",
-        "cn": "库勒队在第 XXX 届西甲未来国际锦标赛四分之一决赛中以 2-1 落败，半决赛将对阵尤文图斯和皇家马德里，以及巴黎圣日耳曼和贝蒂斯。",
+        "es": "La selección española conquistó el 19 de julio la segunda Copa del Mundo de su historia, con unos registros legendarios y un fútbol insuperable.",
+        "en": "On July 19, the Spanish team won the second World Cup in its history, with legendary records and unsurpassed football.",
+        "cn": "7月19日，西班牙队以传奇的战绩和无与伦比的足球夺得了历史上第二座世界杯冠军。",
         "audio": "./assets/audios/story_6_s1.mp3"
       },
       {
         "id": 2,
-        "es": "La antideportiva reacción de los canteranos del PSG tras eliminar al Barça de LaLiga Futures: el árbitro tuvo que intervenir",
-        "en": "The unsportsmanlike reaction of the PSG youth players after eliminating Barça from LaLiga Futures: the referee had to intervene",
-        "cn": "西甲未来淘汰巴萨后巴黎圣日尔曼青年球员的不符合体育精神的反应：裁判不得不干预",
+        "es": "Un 2026 inolvidable para el fútbol español: el año de la segunda estrella y el dominio y la consagración de un equipo insuperable",
+        "en": "An unforgettable 2026 for Spanish football: the year of the second star and the dominance and consecration of an unbeatable team",
+        "cn": "对于西班牙足球来说，难忘的2026年：第二颗球星的一年，以及一支不可战胜的球队的统治和奉献",
         "audio": "./assets/audios/story_6_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "antideportiva",
+        "word": "inolvidable",
         "pos": "voc.",
-        "cn": "缺乏体育精神的",
-        "en": "unsportsmanlike",
-        "example": "El conjunto culé cayó 2-1 en los cuartos de final de la XXX edición del Torneo Internacional LaLiga Futures, que enfrentará en semifinales a Juventus y Real Madrid y PSG y Betis.",
+        "cn": "难忘",
+        "en": "unforgettable",
+        "example": "La selección española conquistó el 19 de julio la segunda Copa del Mundo de su historia, con unos registros legendarios y un fútbol insuperable.",
         "audio": "./assets/audios/vocab_story_6_1.mp3"
       },
       {
-        "word": "reacción",
+        "word": "fútbol",
         "pos": "voc.",
-        "cn": "反应",
-        "en": "reaction",
-        "example": "La antideportiva reacción de los canteranos del PSG tras eliminar al Barça de LaLiga Futures: el árbitro tuvo que intervenir",
+        "cn": "足球",
+        "en": "soccer",
+        "example": "Un 2026 inolvidable para el fútbol español: el año de la segunda estrella y el dominio y la consagración de un equipo insuperable",
         "audio": "./assets/audios/vocab_story_6_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「antideportiva」在文中的表达",
-      "detail": "「antideportiva」在本文语境下表示“缺乏体育精神的”，是地道西语新闻常用表达。"
+      "point": "核心词汇「inolvidable」在文中的表达",
+      "detail": "「inolvidable」在本文语境下表示“难忘”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「antideportiva」在文中的中文含义是？",
+      "question": "西语单词「inolvidable」在文中的中文含义是？",
       "options": [
-        "A. 缺乏体育精神的",
+        "A. 难忘",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「antideportiva」在此处意为：缺乏体育精神的。"
+      "explanation": "「inolvidable」在此处意为：难忘。"
     },
     "audio_full_normal": "./assets/audios/story_6_normal.mp3",
     "audio_full_slow": "./assets/audios/story_6_slow.mp3"
@@ -369,60 +369,60 @@ const DAILY_STORIES = [
   {
     "id": "story_7",
     "tag": "文化 / 艺术",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "title": {
-      "es": "'Sinfónico' de Pablo Alborán arrebata a Quevedo el último número 1 del año",
-      "en": "'Symphonic' by Pablo Alborán snatches the last number 1 of the year from Quevedo",
-      "cn": "07. 巴勃罗·阿尔博兰 (Pablo Alborán) 的《交响曲》从克维多 (Quevedo) 手中夺走了今年最后一个第一名"
+      "es": "Descienden las visitas a los museos estatales por segundo año consecutivo: han recibido a 2.726.944 visitantes",
+      "en": "Visits to state museums decrease for the second consecutive year: they have received 2,726,944 visitors",
+      "cn": "07. 州立博物馆的参观人数连续第二年下降：共接待游客 2,726,944 人次"
     },
-    "intro": "这是这位来自马拉加的歌手自 20 年职业生涯开始以来第八次登上 Promusicae 排行榜专辑第一名。",
+    "intro": "参观人数最多的仍然是马德里的国家考古博物馆。",
     "sentences": [
       {
         "id": 1,
-        "es": "Es el octavo número 1 en discos para el cantante malagueño en la lista de Promusicae desde el inicio de su carrera en 2010.",
-        "en": "It is the eighth number 1 album for the Malaga singer on the Promusicae list since the start of his career in 2010.",
-        "cn": "这是这位马拉加歌手自 2010 年开始职业生涯以来第八张登上 Promusicae 排行榜第一名的专辑。",
+        "es": "El más visitado ha sido, un año más, el Arqueológico Nacional, en Madrid.",
+        "en": "The most visited has been, once again, the National Archaeological Museum, in Madrid.",
+        "cn": "参观人数最多的仍然是马德里的国家考古博物馆。",
         "audio": "./assets/audios/story_7_s1.mp3"
       },
       {
         "id": 2,
-        "es": "'Sinfónico' de Pablo Alborán arrebata a Quevedo el último número 1 del año",
-        "en": "'Symphonic' by Pablo Alborán snatches the last number 1 of the year from Quevedo",
-        "cn": "巴勃罗·阿尔博兰 (Pablo Alborán) 的《交响曲》从克维多 (Quevedo) 手中夺走了今年最后一个第一名",
+        "es": "Descienden las visitas a los museos estatales por segundo año consecutivo: han recibido a 2.726.944 visitantes",
+        "en": "Visits to state museums decrease for the second consecutive year: they have received 2,726,944 visitors",
+        "cn": "州立博物馆的参观人数连续第二年下降：共接待游客 2,726,944 人次",
         "audio": "./assets/audios/story_7_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "sinfónico",
+        "word": "descienden",
         "pos": "voc.",
-        "cn": "交响乐的",
-        "en": "symphonic",
-        "example": "Es el octavo número 1 en discos para el cantante malagueño en la lista de Promusicae desde el inicio de su carrera en 2010.",
+        "cn": "他们下降",
+        "en": "they descend",
+        "example": "El más visitado ha sido, un año más, el Arqueológico Nacional, en Madrid.",
         "audio": "./assets/audios/vocab_story_7_1.mp3"
       },
       {
-        "word": "pablo",
+        "word": "visitas",
         "pos": "voc.",
-        "cn": "巴勃罗",
-        "en": "Pablo",
-        "example": "'Sinfónico' de Pablo Alborán arrebata a Quevedo el último número 1 del año",
+        "cn": "访问",
+        "en": "visits",
+        "example": "Descienden las visitas a los museos estatales por segundo año consecutivo: han recibido a 2.726.944 visitantes",
         "audio": "./assets/audios/vocab_story_7_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「sinfónico」在文中的表达",
-      "detail": "「sinfónico」在本文语境下表示“交响乐的”，是地道西语新闻常用表达。"
+      "point": "核心词汇「descienden」在文中的表达",
+      "detail": "「descienden」在本文语境下表示“他们下降”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「sinfónico」在文中的中文含义是？",
+      "question": "西语单词「descienden」在文中的中文含义是？",
       "options": [
-        "A. 交响乐的",
+        "A. 他们下降",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「sinfónico」在此处意为：交响乐的。"
+      "explanation": "「descienden」在此处意为：他们下降。"
     },
     "audio_full_normal": "./assets/audios/story_7_normal.mp3",
     "audio_full_slow": "./assets/audios/story_7_slow.mp3"
@@ -430,60 +430,60 @@ const DAILY_STORIES = [
   {
     "id": "story_8",
     "tag": "文化 / 艺术",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "title": {
-      "es": "La Nobel de Literatura Elfriede Jelinek anuncia su último texto largo para pasar a ser una 'autora aficionada'",
-      "en": "Nobel Prize winner Elfriede Jelinek announces her last long text to become an 'amateur author'",
-      "cn": "08. 诺贝尔奖获得者埃尔弗里德·耶利内克宣布她最后一篇长文成为“业余作家”"
+      "es": "¿Cuál es el origen de la pandereta?",
+      "en": "What is the origin of the tambourine?",
+      "cn": "08. 手鼓的起源是什么？"
     },
-    "intro": "这位奥地利作家呼应了人们对丈夫去世的哀悼、日益增长的仇外心理和拒绝移民的情绪。",
+    "intro": "虽然我们将它与圣诞节联系在一起，但它的起源可以追溯到基督教诞生前的几千年。",
     "sentences": [
       {
         "id": 1,
-        "es": "La autora austríaca se hace eco del duelo por la muerte de su marido, de la creciente xenofobia y del rechazo a la inmigración en Europa.",
-        "en": "The Austrian author echoes the mourning for the death of her husband, the growing xenophobia and the rejection of immigration in Europe.",
-        "cn": "这位奥地利作家呼应了人们对她丈夫去世的哀悼、日益增长的仇外心理以及欧洲拒绝移民的情况。",
+        "es": "Aunque lo asociamos con la Navidad, su origen se remonta a varios milenios antes del nacimiento del cristianismo.",
+        "en": "Although we associate it with Christmas, its origin dates back to several millennia before the birth of Christianity.",
+        "cn": "虽然我们将它与圣诞节联系在一起，但它的起源可以追溯到基督教诞生前的几千年。",
         "audio": "./assets/audios/story_8_s1.mp3"
       },
       {
         "id": 2,
-        "es": "La Nobel de Literatura Elfriede Jelinek anuncia su último texto largo para pasar a ser una 'autora aficionada'",
-        "en": "Nobel Prize winner Elfriede Jelinek announces her last long text to become an 'amateur author'",
-        "cn": "诺贝尔奖获得者埃尔弗里德·耶利内克宣布她最后一篇长文成为“业余作家”",
+        "es": "¿Cuál es el origen de la pandereta?",
+        "en": "What is the origin of the tambourine?",
+        "cn": "手鼓的起源是什么？",
         "audio": "./assets/audios/story_8_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "nobel",
+        "word": "origen",
         "pos": "voc.",
-        "cn": "诺贝尔",
-        "en": "nobel",
-        "example": "La autora austríaca se hace eco del duelo por la muerte de su marido, de la creciente xenofobia y del rechazo a la inmigración en Europa.",
+        "cn": "起源",
+        "en": "origin",
+        "example": "Aunque lo asociamos con la Navidad, su origen se remonta a varios milenios antes del nacimiento del cristianismo.",
         "audio": "./assets/audios/vocab_story_8_1.mp3"
       },
       {
-        "word": "literatura",
+        "word": "pandereta",
         "pos": "voc.",
-        "cn": "文学",
-        "en": "literature",
-        "example": "La Nobel de Literatura Elfriede Jelinek anuncia su último texto largo para pasar a ser una 'autora aficionada'",
+        "cn": "手鼓",
+        "en": "tambourine",
+        "example": "¿Cuál es el origen de la pandereta?",
         "audio": "./assets/audios/vocab_story_8_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「nobel」在文中的表达",
-      "detail": "「nobel」在本文语境下表示“诺贝尔”，是地道西语新闻常用表达。"
+      "point": "核心词汇「origen」在文中的表达",
+      "detail": "「origen」在本文语境下表示“起源”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「nobel」在文中的中文含义是？",
+      "question": "西语单词「origen」在文中的中文含义是？",
       "options": [
-        "A. 诺贝尔",
+        "A. 起源",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「nobel」在此处意为：诺贝尔。"
+      "explanation": "「origen」在此处意为：起源。"
     },
     "audio_full_normal": "./assets/audios/story_8_normal.mp3",
     "audio_full_slow": "./assets/audios/story_8_slow.mp3"
@@ -491,60 +491,60 @@ const DAILY_STORIES = [
   {
     "id": "story_9",
     "tag": "生活 / 资讯",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "title": {
-      "es": "Felipe VI designa como candidato a la Presidencia del Gobierno a Feijóo y el debate de investidura será los días 12 y 13 de enero",
-      "en": "Felipe VI appoints Feijóo as a candidate for the Presidency of the Government and the investiture debate will be on January 12 and 13",
-      "cn": "09. 费利佩六世任命费霍为政府主席候选人，授职辩论将于 1 月 12 日至 13 日举行"
+      "es": "España propone que solo Cataluña acoja la sede de la gigafactoría de IA europea y aparca el proyecto de una 'doble sede' junto a Madrid",
+      "en": "Spain proposes that only Catalonia host the headquarters of the European AI gigafactory and parks the project of a 'double headquarters' next to Madrid",
+      "cn": "09. 西班牙提议仅加泰罗尼亚设立欧洲人工智能超级工厂总部并将“双总部”项目停放在马德里旁边"
     },
-    "intro": "莫纳已证实，人民党领导人得到了其议会团体 Vox 和 UPN 的支持",
+    "intro": "预计该基础设施可容纳数千个下一代处理器，以便能够训练大型模型。",
     "sentences": [
       {
         "id": 1,
-        "es": "El líder del PP cuenta con los apoyos de su grupo parlamentario, de Vox y de UPN, tal y como ha podido constatar el monarca de lo que le han trasladado los líderes políticos este lunes y martes.",
-        "en": "The leader of the PP has the support of his parliamentary group, Vox and UPN, as the monarch has been able to verify from what the political leaders have conveyed to him this Monday and Tuesday.",
-        "cn": "人民党领导人得到了其议会团体 Vox 和 UPN 的支持，君主已经从政治领导人周一和周二向他传达的信息中得到了证实。",
+        "es": "Se prevé que la infraestructura pueda alojar miles de procesadores de última generación para poder entrenar grandes modelos de inteligencia artificial.",
+        "en": "The infrastructure is expected to be able to host thousands of next-generation processors to train large artificial intelligence models.",
+        "cn": "该基础设施预计将能够容纳数千个下一代处理器来训练大型人工智能模型。",
         "audio": "./assets/audios/story_9_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Felipe VI designa como candidato a la Presidencia del Gobierno a Feijóo y el debate de investidura será los días 12 y 13 de enero",
-        "en": "Felipe VI appoints Feijóo as a candidate for the Presidency of the Government and the investiture debate will be on January 12 and 13",
-        "cn": "费利佩六世任命费霍为政府主席候选人，授职辩论将于 1 月 12 日至 13 日举行",
+        "es": "España propone que solo Cataluña acoja la sede de la gigafactoría de IA europea y aparca el proyecto de una 'doble sede' junto a Madrid",
+        "en": "Spain proposes that only Catalonia host the headquarters of the European AI gigafactory and parks the project of a 'double headquarters' next to Madrid",
+        "cn": "西班牙提议仅加泰罗尼亚设立欧洲人工智能超级工厂总部并将“双总部”项目停放在马德里旁边",
         "audio": "./assets/audios/story_9_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "felipe",
+        "word": "españa",
         "pos": "voc.",
-        "cn": "菲利普",
-        "en": "Philip",
-        "example": "El líder del PP cuenta con los apoyos de su grupo parlamentario, de Vox y de UPN, tal y como ha podido constatar el monarca de lo que le han trasladado los líderes políticos este lunes y martes.",
+        "cn": "西班牙",
+        "en": "Spain",
+        "example": "Se prevé que la infraestructura pueda alojar miles de procesadores de última generación para poder entrenar grandes modelos de inteligencia artificial.",
         "audio": "./assets/audios/vocab_story_9_1.mp3"
       },
       {
-        "word": "designa",
+        "word": "propone",
         "pos": "voc.",
-        "cn": "指定",
-        "en": "designates",
-        "example": "Felipe VI designa como candidato a la Presidencia del Gobierno a Feijóo y el debate de investidura será los días 12 y 13 de enero",
+        "cn": "提议",
+        "en": "proposes",
+        "example": "España propone que solo Cataluña acoja la sede de la gigafactoría de IA europea y aparca el proyecto de una 'doble sede' junto a Madrid",
         "audio": "./assets/audios/vocab_story_9_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「felipe」在文中的表达",
-      "detail": "「felipe」在本文语境下表示“菲利普”，是地道西语新闻常用表达。"
+      "point": "核心词汇「españa」在文中的表达",
+      "detail": "「españa」在本文语境下表示“西班牙”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「felipe」在文中的中文含义是？",
+      "question": "西语单词「españa」在文中的中文含义是？",
       "options": [
-        "A. 菲利普",
+        "A. 西班牙",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「felipe」在此处意为：菲利普。"
+      "explanation": "「españa」在此处意为：西班牙。"
     },
     "audio_full_normal": "./assets/audios/story_9_normal.mp3",
     "audio_full_slow": "./assets/audios/story_9_slow.mp3"
@@ -552,60 +552,60 @@ const DAILY_STORIES = [
   {
     "id": "story_10",
     "tag": "生活 / 资讯",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "title": {
-      "es": "Feijóo espera acordar con Vox \"unas bases en política exterior\" aunque discrepen en \"hechos concretos\" como el ataque a Cuba",
-      "en": "Feijóo hopes to agree with Vox on \"foreign policy bases\" even though they disagree on \"concrete facts\" such as the attack on Cuba",
-      "cn": "10. Feijóo 希望在“外交政策基础”上与 Vox 达成一致，尽管他们在“具体事实”（例如对古巴的袭击）上存在分歧"
+      "es": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
+      "en": "The PP and Vox agreement, on uncertain ground: Feijóo pushes to govern together and Abascal does not rule out \"law by law\" support",
+      "cn": "10. PP 和 Vox 协议的基础不确定：Feijóo 推动共同治理，Abascal 不排除“依法治国”的支持"
     },
-    "intro": "关于阿尔贝托·努涅斯·费霍被指定为政府总统候选人的突发新闻。",
+    "intro": "就职前两周，费约保证阿巴斯卡在辩论中的支持，但他们尚未达成协议",
     "sentences": [
       {
         "id": 1,
-        "es": "Última hora sobre la designación de Alberto Núñez Feijóo como candidato a la presidencia del Gobierno.",
-        "en": "Breaking news on the designation of Alberto Núñez Feijóo as a candidate for the presidency of the Government.",
-        "cn": "关于阿尔贝托·努涅斯·费霍被指定为政府总统候选人的突发新闻。",
+        "es": "A dos semanas de la investidura, Feijóo se garantiza el apoyo de Abascal en el debate pero aún no han cerrado el acuerdo programático; el presidente de Vox asegura que todos los escenarios están abiertos.",
+        "en": "Two weeks before the investiture, Feijóo guarantees Abascal's support in the debate but they have not yet closed the programmatic agreement; The president of Vox assures that all scenarios are open.",
+        "cn": "就职前两周，费约保证阿巴斯卡在辩论中的支持，但他们尚未达成纲领性协议； Vox 总裁保证所有场景都是开放的。",
         "audio": "./assets/audios/story_10_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Feijóo espera acordar con Vox \"unas bases en política exterior\" aunque discrepen en \"hechos concretos\" como el ataque a Cuba",
-        "en": "Feijóo hopes to agree with Vox on \"foreign policy bases\" even though they disagree on \"concrete facts\" such as the attack on Cuba",
-        "cn": "Feijóo 希望在“外交政策基础”上与 Vox 达成一致，尽管他们在“具体事实”（例如对古巴的袭击）上存在分歧",
+        "es": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
+        "en": "The PP and Vox agreement, on uncertain ground: Feijóo pushes to govern together and Abascal does not rule out \"law by law\" support",
+        "cn": "PP 和 Vox 协议的基础不确定：Feijóo 推动共同治理，Abascal 不排除“依法治国”的支持",
         "audio": "./assets/audios/story_10_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "feijóo",
+        "word": "acuerdo",
         "pos": "voc.",
-        "cn": "费乔",
-        "en": "feijoo",
-        "example": "Última hora sobre la designación de Alberto Núñez Feijóo como candidato a la presidencia del Gobierno.",
+        "cn": "协议",
+        "en": "agreement",
+        "example": "A dos semanas de la investidura, Feijóo se garantiza el apoyo de Abascal en el debate pero aún no han cerrado el acuerdo programático; el presidente de Vox asegura que todos los escenarios están abiertos.",
         "audio": "./assets/audios/vocab_story_10_1.mp3"
       },
       {
-        "word": "espera",
+        "word": "terreno",
         "pos": "voc.",
-        "cn": "等待",
-        "en": "wait",
-        "example": "Feijóo espera acordar con Vox \"unas bases en política exterior\" aunque discrepen en \"hechos concretos\" como el ataque a Cuba",
+        "cn": "土地",
+        "en": "land",
+        "example": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
         "audio": "./assets/audios/vocab_story_10_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「feijóo」在文中的表达",
-      "detail": "「feijóo」在本文语境下表示“费乔”，是地道西语新闻常用表达。"
+      "point": "核心词汇「acuerdo」在文中的表达",
+      "detail": "「acuerdo」在本文语境下表示“协议”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「feijóo」在文中的中文含义是？",
+      "question": "西语单词「acuerdo」在文中的中文含义是？",
       "options": [
-        "A. 费乔",
+        "A. 协议",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「feijóo」在此处意为：费乔。"
+      "explanation": "「acuerdo」在此处意为：协议。"
     },
     "audio_full_normal": "./assets/audios/story_10_normal.mp3",
     "audio_full_slow": "./assets/audios/story_10_slow.mp3"
