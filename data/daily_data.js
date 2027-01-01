@@ -3,11 +3,11 @@ const DAILY_STORIES = [
   {
     "id": "story_1",
     "tag": "八卦 / 名人",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": {
-      "es": "Tu horóscopo diario: jueves 31 de diciembre de 2026",
-      "en": "Your daily horoscope: Thursday, December 31, 2026",
-      "cn": "01. 您的每日星座运势：2026 年 12 月 31 日，星期四"
+      "es": "Tu horóscopo diario: viernes 1 de enero de 2027",
+      "en": "Your daily horoscope: Friday, January 1, 2027",
+      "cn": "01. 您的每日星座运势：2027 年 1 月 1 日星期五"
     },
     "intro": "在 20minutos.es 中查看昨天、今天和明天的星座运势",
     "sentences": [
@@ -20,9 +20,9 @@ const DAILY_STORIES = [
       },
       {
         "id": 2,
-        "es": "Tu horóscopo diario: jueves 31 de diciembre de 2026",
-        "en": "Your daily horoscope: Thursday, December 31, 2026",
-        "cn": "您的每日星座运势：2026 年 12 月 31 日，星期四",
+        "es": "Tu horóscopo diario: viernes 1 de enero de 2027",
+        "en": "Your daily horoscope: Friday, January 1, 2027",
+        "cn": "您的每日星座运势：2027 年 1 月 1 日星期五",
         "audio": "./assets/audios/story_1_s2.mp3"
       }
     ],
@@ -40,7 +40,7 @@ const DAILY_STORIES = [
         "pos": "voc.",
         "cn": "日记",
         "en": "diary",
-        "example": "Tu horóscopo diario: jueves 31 de diciembre de 2026",
+        "example": "Tu horóscopo diario: viernes 1 de enero de 2027",
         "audio": "./assets/audios/vocab_story_1_2.mp3"
       }
     ],
@@ -64,60 +64,60 @@ const DAILY_STORIES = [
   {
     "id": "story_2",
     "tag": "八卦 / 名人",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": {
-      "es": "Rocío Carrasco, rotunda sobre su 'no' familia: \"No quiero pertenecer a ellos, solo quiero que me dejen en paz\"",
-      "en": "Rocío Carrasco, adamant about her 'no' family: \"I don't want to belong to them, I just want them to leave me alone\"",
-      "cn": "02. 罗西奥·卡拉斯科 (Rocío Carrasco) 对她的“不”家庭态度坚决：“我不想属于他们，我只是希望他们别打扰我”"
+      "es": "Federico de Dinamarca da una entrevista sobre cocina en Navidad: \"Organizo las cenas como mi padre, he heredado su alegría\"",
+      "en": "Federico from Denmark gives an interview about cooking at Christmas: \"I organize dinners like my father, I have inherited his joy\"",
+      "cn": "02. 丹麦的弗雷德里克王子接受采访，谈论圣诞节烹饪：“我像我父亲一样筹备晚餐，我继承了他的快乐。”"
     },
-    "intro": "歌手罗西奥·胡拉多的女儿向《RNE》保证，她不希望任何人有任何不好的事情，但她的家庭是一个“选举产生的家庭”。",
+    "intro": "国王记得他的父亲是一个品味高雅的人，他迫使他和他的兄弟至少尝试一下",
     "sentences": [
       {
         "id": 1,
-        "es": "La hija de la cantante Rocío Jurado asegura en RNE que no desea nada malo a nadie, pero que la suya es una \"familia elegida\".",
-        "en": "The daughter of the singer Rocío Jurado assures on RNE that she does not wish anything bad on anyone, but that hers is a \"chosen family.\"",
-        "cn": "歌手罗西奥·胡拉多 (Rocío Jurado) 的女儿向 RNE 保证，她不希望任何人有任何不好的事情，但她的家庭是一个“选择的家庭”。",
+        "es": "El rey recuerda a su progenitor como alguien con gusto exquisito, que les obligaba a su hermano y a él a probar al menos dos bocados de cada plato.",
+        "en": "The king remembers his father as someone with exquisite taste, who forced him and his brother to try at least two bites of each dish.",
+        "cn": "国王记得他的父亲是一个品味高雅的人，他强迫他和他的兄弟每道菜至少尝两口。",
         "audio": "./assets/audios/story_2_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Rocío Carrasco, rotunda sobre su 'no' familia: \"No quiero pertenecer a ellos, solo quiero que me dejen en paz\"",
-        "en": "Rocío Carrasco, adamant about her 'no' family: \"I don't want to belong to them, I just want them to leave me alone\"",
-        "cn": "罗西奥·卡拉斯科 (Rocío Carrasco) 对她的“不”家庭态度坚决：“我不想属于他们，我只是希望他们别打扰我”",
+        "es": "Federico de Dinamarca da una entrevista sobre cocina en Navidad: \"Organizo las cenas como mi padre, he heredado su alegría\"",
+        "en": "Federico from Denmark gives an interview about cooking at Christmas: \"I organize dinners like my father, I have inherited his joy\"",
+        "cn": "来自丹麦的费德里科接受采访谈圣诞节烹饪：“我像父亲一样组织晚餐，我继承了他的快乐”",
         "audio": "./assets/audios/story_2_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "rocío",
+        "word": "federico",
         "pos": "voc.",
-        "cn": "露",
-        "en": "dew",
-        "example": "La hija de la cantante Rocío Jurado asegura en RNE que no desea nada malo a nadie, pero que la suya es una \"familia elegida\".",
+        "cn": "费德里科",
+        "en": "federico",
+        "example": "El rey recuerda a su progenitor como alguien con gusto exquisito, que les obligaba a su hermano y a él a probar al menos dos bocados de cada plato.",
         "audio": "./assets/audios/vocab_story_2_1.mp3"
       },
       {
-        "word": "carrasco",
+        "word": "dinamarca",
         "pos": "voc.",
-        "cn": "卡拉斯科",
-        "en": "carrasco",
-        "example": "Rocío Carrasco, rotunda sobre su 'no' familia: \"No quiero pertenecer a ellos, solo quiero que me dejen en paz\"",
+        "cn": "丹麦",
+        "en": "Denmark",
+        "example": "Federico de Dinamarca da una entrevista sobre cocina en Navidad: \"Organizo las cenas como mi padre, he heredado su alegría\"",
         "audio": "./assets/audios/vocab_story_2_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「rocío」在文中的表达",
-      "detail": "「rocío」在本文语境下表示“露”，是地道西语新闻常用表达。"
+      "point": "核心词汇「federico」在文中的表达",
+      "detail": "「federico」在本文语境下表示“费德里科”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「rocío」在文中的中文含义是？",
+      "question": "西语单词「federico」在文中的中文含义是？",
       "options": [
-        "A. 露",
+        "A. 费德里科",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「rocío」在此处意为：露。"
+      "explanation": "「federico」在此处意为：费德里科。"
     },
     "audio_full_normal": "./assets/audios/story_2_normal.mp3",
     "audio_full_slow": "./assets/audios/story_2_slow.mp3"
@@ -125,60 +125,60 @@ const DAILY_STORIES = [
   {
     "id": "story_3",
     "tag": "八卦 / 名人",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": {
-      "es": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
-      "en": "Patti Smith, the artist who married literature with Rock & roll, turns 80 in full creative lucidity",
-      "cn": "03. 将文学与摇滚乐结合起来的艺术家帕蒂·史密斯 (Patti Smith) 80 岁了，创作依然清晰"
+      "es": "Laura Moure y Brian Pérez protagonizan un emotivo reencuentro tras su relevo en 'La ruleta de la suerte'",
+      "en": "Laura Moure and Brian Pérez star in an emotional reunion after their replacement in 'The Wheel of Luck'",
+      "cn": "03. 劳拉·摩尔 (Laura Moure) 和布莱恩·佩雷斯 (Brian Pérez) 在《幸运之轮》中接替后，再次重逢。"
     },
-    "intro": "这位歌手的生活令人兴奋，她有一个被收养的女儿，和音乐家弗雷德·史密斯有两个女儿，还有一份活跃的工作",
+    "intro": "两人都分享了几张在马德里会面的照片，表明他们保持着密切的关系。",
     "sentences": [
       {
         "id": 1,
-        "es": "La cantante tiene una apasionante vida, con una hija que dio en adopción, dos con el músico Fred Smith, una labor activista y altruista y un pasado unido a los grandes del rock.",
-        "en": "The singer has an exciting life, with a daughter that she gave up for adoption, two with the musician Fred Smith, an activist and altruistic work and a past linked to the greats of rock.",
-        "cn": "这位歌手的生活令人兴奋，她有一个被收养的女儿，与音乐家弗雷德·史密斯 (Fred Smith) 育有两个女儿，她是一名积极分子和无私的工作人员，她的过去与摇滚巨星息息相关。",
+        "es": "Ambos han compartido varias fotografías de su encuentro en Madrid, donde han demostrado que mantienen una estrecha relación pese a no compartir plató.",
+        "en": "Both have shared several photographs of their meeting in Madrid, where they have shown that they maintain a close relationship despite not sharing a set.",
+        "cn": "两人都分享了几张在马德里会面的照片，表明尽管没有共用一套照片，但他们仍保持着密切的关系。",
         "audio": "./assets/audios/story_3_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
-        "en": "Patti Smith, the artist who married literature with Rock & roll, turns 80 in full creative lucidity",
-        "cn": "将文学与摇滚乐结合起来的艺术家帕蒂·史密斯 (Patti Smith) 80 岁了，创作依然清晰",
+        "es": "Laura Moure y Brian Pérez protagonizan un emotivo reencuentro tras su relevo en 'La ruleta de la suerte'",
+        "en": "Laura Moure and Brian Pérez star in an emotional reunion after their replacement in 'The Wheel of Luck'",
+        "cn": "劳拉·摩尔 (Laura Moure) 和布莱恩·佩雷斯 (Brian Pérez) 在《幸运之轮》中接替后，再次重逢。",
         "audio": "./assets/audios/story_3_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "patti",
+        "word": "laura",
         "pos": "voc.",
-        "cn": "小馅饼",
-        "en": "patty",
-        "example": "La cantante tiene una apasionante vida, con una hija que dio en adopción, dos con el músico Fred Smith, una labor activista y altruista y un pasado unido a los grandes del rock.",
+        "cn": "劳拉",
+        "en": "Laura",
+        "example": "Ambos han compartido varias fotografías de su encuentro en Madrid, donde han demostrado que mantienen una estrecha relación pese a no compartir plató.",
         "audio": "./assets/audios/vocab_story_3_1.mp3"
       },
       {
-        "word": "smith",
+        "word": "moure",
         "pos": "voc.",
-        "cn": "史密斯",
-        "en": "Smith",
-        "example": "Patti Smith, la artista que casó literatura con Rock & roll, cumple 80 años en plena lucidez creativa",
+        "cn": "莫雷",
+        "en": "moure",
+        "example": "Laura Moure y Brian Pérez protagonizan un emotivo reencuentro tras su relevo en 'La ruleta de la suerte'",
         "audio": "./assets/audios/vocab_story_3_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「patti」在文中的表达",
-      "detail": "「patti」在本文语境下表示“小馅饼”，是地道西语新闻常用表达。"
+      "point": "核心词汇「laura」在文中的表达",
+      "detail": "「laura」在本文语境下表示“劳拉”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「patti」在文中的中文含义是？",
+      "question": "西语单词「laura」在文中的中文含义是？",
       "options": [
-        "A. 小馅饼",
+        "A. 劳拉",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「patti」在此处意为：小馅饼。"
+      "explanation": "「laura」在此处意为：劳拉。"
     },
     "audio_full_normal": "./assets/audios/story_3_normal.mp3",
     "audio_full_slow": "./assets/audios/story_3_slow.mp3"
@@ -186,7 +186,7 @@ const DAILY_STORIES = [
   {
     "id": "story_4",
     "tag": "体育 / 赛事",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": {
       "es": "Alcaraz aplasta a Zverev en la final de consolación del Six Kings Slam para cerrar 2026 con un gran tenis",
       "en": "Alcaraz crushes Zverev in the consolation final of the Six Kings Slam to close 2026 with great tennis",
@@ -247,7 +247,7 @@ const DAILY_STORIES = [
   {
     "id": "story_5",
     "tag": "体育 / 赛事",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": {
       "es": "Lorenzo Musetti se lleva los seis millones de dólares del Six Kings Slam tras imponerse en la final a Novak Djokovic",
       "en": "Lorenzo Musetti wins the six million dollars from the Six Kings Slam after beating Novak Djokovic in the final",
@@ -308,7 +308,7 @@ const DAILY_STORIES = [
   {
     "id": "story_6",
     "tag": "体育 / 赛事",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": {
       "es": "Un 2026 inolvidable para el fútbol español: el año de la segunda estrella y el dominio y la consagración de un equipo insuperable",
       "en": "An unforgettable 2026 for Spanish football: the year of the second star and the dominance and consecration of an unbeatable team",
@@ -369,60 +369,60 @@ const DAILY_STORIES = [
   {
     "id": "story_7",
     "tag": "文化 / 艺术",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": {
-      "es": "Descienden las visitas a los museos estatales por segundo año consecutivo: han recibido a 2.726.944 visitantes",
-      "en": "Visits to state museums decrease for the second consecutive year: they have received 2,726,944 visitors",
-      "cn": "07. 州立博物馆的参观人数连续第二年下降：共接待游客 2,726,944 人次"
+      "es": "Shakira, la latina más taquillera de todos los tiempos: más de 4 millones y nuevas fechas",
+      "en": "Shakira, the highest-grossing Latina of all time: more than 4 million and new dates",
+      "cn": "07. 夏奇拉 (Shakira)，史上票房收入最高的拉丁裔美女：超过 400 万张，还有新约会对象"
     },
-    "intro": "参观人数最多的仍然是马德里的国家考古博物馆。",
+    "intro": "这位哥伦比亚歌手将“Las mujeres ya no Llorn 世界巡演”巩固为拉丁艺人票房收入最高的巡演",
     "sentences": [
       {
         "id": 1,
-        "es": "El más visitado ha sido, un año más, el Arqueológico Nacional, en Madrid.",
-        "en": "The most visited has been, once again, the National Archaeological Museum, in Madrid.",
-        "cn": "参观人数最多的仍然是马德里的国家考古博物馆。",
+        "es": "La cantante colombiana consolida 'Las mujeres ya no lloran world tour' como la gira de una artista latina más taquillera de todos los tiempos.",
+        "en": "The Colombian singer consolidates 'Women No Longer Cry World Tour' as the highest-grossing tour by a Latin artist of all time.",
+        "cn": "这位哥伦比亚歌手将“Women No Longer Cry 世界巡演”巩固为拉丁艺人有史以来票房最高的巡演。",
         "audio": "./assets/audios/story_7_s1.mp3"
       },
       {
         "id": 2,
-        "es": "Descienden las visitas a los museos estatales por segundo año consecutivo: han recibido a 2.726.944 visitantes",
-        "en": "Visits to state museums decrease for the second consecutive year: they have received 2,726,944 visitors",
-        "cn": "州立博物馆的参观人数连续第二年下降：共接待游客 2,726,944 人次",
+        "es": "Shakira, la latina más taquillera de todos los tiempos: más de 4 millones y nuevas fechas",
+        "en": "Shakira, the highest-grossing Latina of all time: more than 4 million and new dates",
+        "cn": "夏奇拉 (Shakira)，史上票房收入最高的拉丁裔美女：超过 400 万张，还有新约会对象",
         "audio": "./assets/audios/story_7_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "descienden",
+        "word": "shakira",
         "pos": "voc.",
-        "cn": "他们下降",
-        "en": "they descend",
-        "example": "El más visitado ha sido, un año más, el Arqueológico Nacional, en Madrid.",
+        "cn": "夏奇拉",
+        "en": "shakira",
+        "example": "La cantante colombiana consolida 'Las mujeres ya no lloran world tour' como la gira de una artista latina más taquillera de todos los tiempos.",
         "audio": "./assets/audios/vocab_story_7_1.mp3"
       },
       {
-        "word": "visitas",
+        "word": "latina",
         "pos": "voc.",
-        "cn": "访问",
-        "en": "visits",
-        "example": "Descienden las visitas a los museos estatales por segundo año consecutivo: han recibido a 2.726.944 visitantes",
+        "cn": "拉丁",
+        "en": "latin",
+        "example": "Shakira, la latina más taquillera de todos los tiempos: más de 4 millones y nuevas fechas",
         "audio": "./assets/audios/vocab_story_7_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「descienden」在文中的表达",
-      "detail": "「descienden」在本文语境下表示“他们下降”，是地道西语新闻常用表达。"
+      "point": "核心词汇「shakira」在文中的表达",
+      "detail": "「shakira」在本文语境下表示“夏奇拉”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「descienden」在文中的中文含义是？",
+      "question": "西语单词「shakira」在文中的中文含义是？",
       "options": [
-        "A. 他们下降",
+        "A. 夏奇拉",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「descienden」在此处意为：他们下降。"
+      "explanation": "「shakira」在此处意为：夏奇拉。"
     },
     "audio_full_normal": "./assets/audios/story_7_normal.mp3",
     "audio_full_slow": "./assets/audios/story_7_slow.mp3"
@@ -430,60 +430,60 @@ const DAILY_STORIES = [
   {
     "id": "story_8",
     "tag": "文化 / 艺术",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": {
-      "es": "¿Cuál es el origen de la pandereta?",
-      "en": "What is the origin of the tambourine?",
-      "cn": "08. 手鼓的起源是什么？"
+      "es": "12 curiosas tradiciones de Fin de Año para atraer la buena suerte por todo el mundo",
+      "en": "12 curious New Year's Eve traditions to attract good luck around the world",
+      "cn": "08. 12 个令人好奇的除夕传统，为世界各地带来好运"
     },
-    "intro": "虽然我们将它与圣诞节联系在一起，但它的起源可以追溯到基督教诞生前的几千年。",
+    "intro": "从跳七浪到空着行李箱行走，无数迷信伴随着新年的到来，",
     "sentences": [
       {
         "id": 1,
-        "es": "Aunque lo asociamos con la Navidad, su origen se remonta a varios milenios antes del nacimiento del cristianismo.",
-        "en": "Although we associate it with Christmas, its origin dates back to several millennia before the birth of Christianity.",
-        "cn": "虽然我们将它与圣诞节联系在一起，但它的起源可以追溯到基督教诞生前的几千年。",
+        "es": "Desde saltar siete olas hasta pasear con una maleta vacía, numerosas supersticiones acompañan la llegada del Año Nuevo en diferentes culturas.",
+        "en": "From jumping seven waves to walking with an empty suitcase, numerous superstitions accompany the arrival of the New Year in different cultures.",
+        "cn": "从跳七浪到空着行李箱行走，不同文化中新年的到来伴随着无数的迷信。",
         "audio": "./assets/audios/story_8_s1.mp3"
       },
       {
         "id": 2,
-        "es": "¿Cuál es el origen de la pandereta?",
-        "en": "What is the origin of the tambourine?",
-        "cn": "手鼓的起源是什么？",
+        "es": "12 curiosas tradiciones de Fin de Año para atraer la buena suerte por todo el mundo",
+        "en": "12 curious New Year's Eve traditions to attract good luck around the world",
+        "cn": "12 个令人好奇的除夕传统，为世界各地带来好运",
         "audio": "./assets/audios/story_8_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "origen",
+        "word": "curiosas",
         "pos": "voc.",
-        "cn": "起源",
-        "en": "origin",
-        "example": "Aunque lo asociamos con la Navidad, su origen se remonta a varios milenios antes del nacimiento del cristianismo.",
+        "cn": "好奇的",
+        "en": "curious",
+        "example": "Desde saltar siete olas hasta pasear con una maleta vacía, numerosas supersticiones acompañan la llegada del Año Nuevo en diferentes culturas.",
         "audio": "./assets/audios/vocab_story_8_1.mp3"
       },
       {
-        "word": "pandereta",
+        "word": "tradiciones",
         "pos": "voc.",
-        "cn": "手鼓",
-        "en": "tambourine",
-        "example": "¿Cuál es el origen de la pandereta?",
+        "cn": "传统",
+        "en": "traditions",
+        "example": "12 curiosas tradiciones de Fin de Año para atraer la buena suerte por todo el mundo",
         "audio": "./assets/audios/vocab_story_8_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「origen」在文中的表达",
-      "detail": "「origen」在本文语境下表示“起源”，是地道西语新闻常用表达。"
+      "point": "核心词汇「curiosas」在文中的表达",
+      "detail": "「curiosas」在本文语境下表示“好奇的”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「origen」在文中的中文含义是？",
+      "question": "西语单词「curiosas」在文中的中文含义是？",
       "options": [
-        "A. 起源",
+        "A. 好奇的",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「origen」在此处意为：起源。"
+      "explanation": "「curiosas」在此处意为：好奇的。"
     },
     "audio_full_normal": "./assets/audios/story_8_normal.mp3",
     "audio_full_slow": "./assets/audios/story_8_slow.mp3"
@@ -491,60 +491,60 @@ const DAILY_STORIES = [
   {
     "id": "story_9",
     "tag": "生活 / 资讯",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": {
-      "es": "España propone que solo Cataluña acoja la sede de la gigafactoría de IA europea y aparca el proyecto de una 'doble sede' junto a Madrid",
-      "en": "Spain proposes that only Catalonia host the headquarters of the European AI gigafactory and parks the project of a 'double headquarters' next to Madrid",
-      "cn": "09. 西班牙提议仅加泰罗尼亚设立欧洲人工智能超级工厂总部并将“双总部”项目停放在马德里旁边"
+      "es": "Feijóo abrirá el día 7 de enero una ronda de contactos con los grupos en busca de \"puntos de encuentro\" antes de la investidura",
+      "en": "On January 7, Feijóo will open a round of contacts with the groups in search of \"meeting points\" before the investiture",
+      "cn": "09. 1 月 7 日，Feijóo 将与各团体展开一轮接触，以寻找授职前的“会面点”"
     },
-    "intro": "预计该基础设施可容纳数千个下一代处理器，以便能够训练大型模型。",
+    "intro": "他将给除比尔杜之外的议会团体写一封信，“不会因不谴责这些年来而与他们联系”",
     "sentences": [
       {
         "id": 1,
-        "es": "Se prevé que la infraestructura pueda alojar miles de procesadores de última generación para poder entrenar grandes modelos de inteligencia artificial.",
-        "en": "The infrastructure is expected to be able to host thousands of next-generation processors to train large artificial intelligence models.",
-        "cn": "该基础设施预计将能够容纳数千个下一代处理器来训练大型人工智能模型。",
+        "es": "Se va a dirigir por carta a los grupos parlamentarios excepto a Bildu, que \"no será contactado por no condenar los años de sufrimiento que padeció nuestro país por culpa del terrorismo\".",
+        "en": "He will write a letter to the parliamentary groups except Bildu, which \"will not be contacted for not condemning the years of suffering that our country suffered due to terrorism.\"",
+        "cn": "他将给除比尔杜之外的议会团体写一封信，“不会因为不谴责我国多年来因恐怖主义而遭受的苦难而联系他们”。",
         "audio": "./assets/audios/story_9_s1.mp3"
       },
       {
         "id": 2,
-        "es": "España propone que solo Cataluña acoja la sede de la gigafactoría de IA europea y aparca el proyecto de una 'doble sede' junto a Madrid",
-        "en": "Spain proposes that only Catalonia host the headquarters of the European AI gigafactory and parks the project of a 'double headquarters' next to Madrid",
-        "cn": "西班牙提议仅加泰罗尼亚设立欧洲人工智能超级工厂总部并将“双总部”项目停放在马德里旁边",
+        "es": "Feijóo abrirá el día 7 de enero una ronda de contactos con los grupos en busca de \"puntos de encuentro\" antes de la investidura",
+        "en": "On January 7, Feijóo will open a round of contacts with the groups in search of \"meeting points\" before the investiture",
+        "cn": "1 月 7 日，Feijóo 将与各团体展开一轮接触，以寻找授职前的“会面点”",
         "audio": "./assets/audios/story_9_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "españa",
+        "word": "feijóo",
         "pos": "voc.",
-        "cn": "西班牙",
-        "en": "Spain",
-        "example": "Se prevé que la infraestructura pueda alojar miles de procesadores de última generación para poder entrenar grandes modelos de inteligencia artificial.",
+        "cn": "费乔",
+        "en": "feijoo",
+        "example": "Se va a dirigir por carta a los grupos parlamentarios excepto a Bildu, que \"no será contactado por no condenar los años de sufrimiento que padeció nuestro país por culpa del terrorismo\".",
         "audio": "./assets/audios/vocab_story_9_1.mp3"
       },
       {
-        "word": "propone",
+        "word": "abrirá",
         "pos": "voc.",
-        "cn": "提议",
-        "en": "proposes",
-        "example": "España propone que solo Cataluña acoja la sede de la gigafactoría de IA europea y aparca el proyecto de una 'doble sede' junto a Madrid",
+        "cn": "将打开",
+        "en": "will open",
+        "example": "Feijóo abrirá el día 7 de enero una ronda de contactos con los grupos en busca de \"puntos de encuentro\" antes de la investidura",
         "audio": "./assets/audios/vocab_story_9_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「españa」在文中的表达",
-      "detail": "「españa」在本文语境下表示“西班牙”，是地道西语新闻常用表达。"
+      "point": "核心词汇「feijóo」在文中的表达",
+      "detail": "「feijóo」在本文语境下表示“费乔”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「españa」在文中的中文含义是？",
+      "question": "西语单词「feijóo」在文中的中文含义是？",
       "options": [
-        "A. 西班牙",
+        "A. 费乔",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「españa」在此处意为：西班牙。"
+      "explanation": "「feijóo」在此处意为：费乔。"
     },
     "audio_full_normal": "./assets/audios/story_9_normal.mp3",
     "audio_full_slow": "./assets/audios/story_9_slow.mp3"
@@ -552,60 +552,60 @@ const DAILY_STORIES = [
   {
     "id": "story_10",
     "tag": "生活 / 资讯",
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "title": {
-      "es": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
-      "en": "The PP and Vox agreement, on uncertain ground: Feijóo pushes to govern together and Abascal does not rule out \"law by law\" support",
-      "cn": "10. PP 和 Vox 协议的基础不确定：Feijóo 推动共同治理，Abascal 不排除“依法治国”的支持"
+      "es": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
+      "en": "The PSOE confirms that it will attend Feijóo's round of contacts and demands that he reveal what he is negotiating with Vox",
+      "cn": "10. 西班牙社会党确认将参加 Feijóo 的一轮接触，并要求他透露与 Vox 的谈判内容"
     },
-    "intro": "就职前两周，费约保证阿巴斯卡在辩论中的支持，但他们尚未达成协议",
+    "intro": "阿卡迪西班牙认为，人民党领导人在没有公开他与阿巴斯的协议的情况下出席授职典礼，这“令人难以置信”",
     "sentences": [
       {
         "id": 1,
-        "es": "A dos semanas de la investidura, Feijóo se garantiza el apoyo de Abascal en el debate pero aún no han cerrado el acuerdo programático; el presidente de Vox asegura que todos los escenarios están abiertos.",
-        "en": "Two weeks before the investiture, Feijóo guarantees Abascal's support in the debate but they have not yet closed the programmatic agreement; The president of Vox assures that all scenarios are open.",
-        "cn": "就职前两周，费约保证阿巴斯卡在辩论中的支持，但他们尚未达成纲领性协议； Vox 总裁保证所有场景都是开放的。",
+        "es": "Arcadi España ve \"increíble\" que el líder del PP se presente a la investidura sin hacer público su pacto con los de Abascal.",
+        "en": "Arcadi Spain sees it as \"incredible\" that the leader of the PP appears for the investiture without making public his pact with Abascal's party.",
+        "cn": "阿卡迪西班牙认为，人民党领导人在没有公开他与阿巴斯卡尔政党的协议的情况下出席授职典礼，这“令人难以置信”。",
         "audio": "./assets/audios/story_10_s1.mp3"
       },
       {
         "id": 2,
-        "es": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
-        "en": "The PP and Vox agreement, on uncertain ground: Feijóo pushes to govern together and Abascal does not rule out \"law by law\" support",
-        "cn": "PP 和 Vox 协议的基础不确定：Feijóo 推动共同治理，Abascal 不排除“依法治国”的支持",
+        "es": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
+        "en": "The PSOE confirms that it will attend Feijóo's round of contacts and demands that he reveal what he is negotiating with Vox",
+        "cn": "西班牙社会党确认将参加 Feijóo 的一轮接触，并要求他透露与 Vox 的谈判内容",
         "audio": "./assets/audios/story_10_s2.mp3"
       }
     ],
     "vocabulary": [
       {
-        "word": "acuerdo",
+        "word": "confirma",
         "pos": "voc.",
-        "cn": "协议",
-        "en": "agreement",
-        "example": "A dos semanas de la investidura, Feijóo se garantiza el apoyo de Abascal en el debate pero aún no han cerrado el acuerdo programático; el presidente de Vox asegura que todos los escenarios están abiertos.",
+        "cn": "确认",
+        "en": "confirm",
+        "example": "Arcadi España ve \"increíble\" que el líder del PP se presente a la investidura sin hacer público su pacto con los de Abascal.",
         "audio": "./assets/audios/vocab_story_10_1.mp3"
       },
       {
-        "word": "terreno",
+        "word": "acudirá",
         "pos": "voc.",
-        "cn": "土地",
-        "en": "land",
-        "example": "El acuerdo de PP y Vox, en terreno incierto: Feijóo empuja para gobernar juntos y Abascal no descarta un apoyo \"ley a ley\"",
+        "cn": "会来",
+        "en": "will come",
+        "example": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
         "audio": "./assets/audios/vocab_story_10_2.mp3"
       }
     ],
     "grammar": {
-      "point": "核心词汇「acuerdo」在文中的表达",
-      "detail": "「acuerdo」在本文语境下表示“协议”，是地道西语新闻常用表达。"
+      "point": "核心词汇「confirma」在文中的表达",
+      "detail": "「confirma」在本文语境下表示“确认”，是地道西语新闻常用表达。"
     },
     "quiz": {
-      "question": "西语单词「acuerdo」在文中的中文含义是？",
+      "question": "西语单词「confirma」在文中的中文含义是？",
       "options": [
-        "A. 协议",
+        "A. 确认",
         "B. 另一个意思",
         "C. 错误含义"
       ],
       "correct_index": 0,
-      "explanation": "「acuerdo」在此处意为：协议。"
+      "explanation": "「confirma」在此处意为：确认。"
     },
     "audio_full_normal": "./assets/audios/story_10_normal.mp3",
     "audio_full_slow": "./assets/audios/story_10_slow.mp3"
